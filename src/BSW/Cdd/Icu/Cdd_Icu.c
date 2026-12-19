@@ -21,7 +21,11 @@ void Cdd_Icu_Init(void)
         Cdd_Icu_Results[i].DutyPermille = 0U;
         Cdd_Icu_Results[i].FrequencyHz = 0U;
     }
-    /* 通道捕获已在 Init_Package.c 的 Icu_Init_Package() 中启动 */
+    /* 开启输入捕获 */
+    Icu_StartSignalMeasurement(IcuConf_IcuChannel_PWM_T1);
+    Icu_StartSignalMeasurement(IcuConf_IcuChannel_PWM_T2);
+    Icu_StartSignalMeasurement(IcuConf_IcuChannel_PWM_S);
+    Icu_StartSignalMeasurement(IcuConf_IcuChannel_PWM_P);
 }
 
 uint8 Cdd_Icu_ReadDuty(Cdd_Icu_SignalType Signal, Cdd_Icu_DutyType *ResultPtr)

@@ -65,7 +65,7 @@ define DEM_ONLY_CLEAR_ALL_DTCS 2 */
 #define DEM_DEBOUNCE_TIME_BASED_SUPPORT STD_ON
 
 /* DemDevErrorDetect Range: true or false */
-#define DEM_DEV_ERROR_DETECT STD_ON
+#define DEM_DEV_ERROR_DETECT STD_OFF
 
 /* DemEnvironmentDataCapture type: Enum
 define DEM_CAPTURE_ASYNCHRONOUS_TO_REPORTING 1

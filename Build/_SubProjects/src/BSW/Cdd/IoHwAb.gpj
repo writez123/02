@@ -1,4 +1,5 @@
 #!gbuild
 [Subproject]
-..\..\..\..\..\src\BSW\Cdd\IoHwAb\Adc_Api.c
-..\..\..\..\..\src\BSW\Cdd\IoHwAb\MCAL_Test.c
+IoHwAb\Adc.gpj
+IoHwAb\Dio.gpj
+IoHwAb\Smu.gpj

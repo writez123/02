@@ -83,34 +83,6 @@ extern "C" {
 #define ADC_START_SEC_CODE
 #include "Adc_MemMap.h"
 
-/**
- * @brief         ADC Notification functions.
- * @details       ADC Notification functions defined inside the Plugin.
- *
- */
-ADC_TEXT_SECTION extern void IoHwAb_Adc_Notification_Adc0HW(void); /**< @brief for Group - 0 */
-
-/**
- * @brief         ADC Notification functions.
- * @details       ADC Notification functions defined inside the Plugin.
- *
- */
-ADC_TEXT_SECTION extern void IoHwAb_Adc_Notification_Adc0SW(void); /**< @brief for Group - 1 */
-
-/**
- * @brief         ADC Notification functions.
- * @details       ADC Notification functions defined inside the Plugin.
- *
- */
-ADC_TEXT_SECTION extern void IoHwAb_Adc_Notification_Adc1HW(void); /**< @brief for Group - 2 */
-
-/**
- * @brief         ADC Notification functions.
- * @details       ADC Notification functions defined inside the Plugin.
- *
- */
-ADC_TEXT_SECTION extern void IoHwAb_Adc_Notification_Adc1SW(void); /**< @brief for Group - 3 */
-
 
 
 #define ADC_STOP_SEC_CODE
@@ -744,7 +716,7 @@ ADC_DATA_SECTION static const Adc_GroupConfigurationType Adc_GroupsCfg[] =
         ADC_TRANSFER_TYPE_INTERRUPT,
 #if (STD_ON == ADC_GRP_NOTIF_CAPABILITY)
         /**< @brief Notification function */
-        &IoHwAb_Adc_Notification_Adc0HW,
+        NULL_PTR,
 #endif /* (STD_ON == ADC_GRP_NOTIF_CAPABILITY) */
         /**< @brief Group Streaming Buffer Mode */
         ADC_STREAM_BUFFER_LINEAR,
@@ -825,7 +797,7 @@ ADC_DATA_SECTION static const Adc_GroupConfigurationType Adc_GroupsCfg[] =
         ADC_TRANSFER_TYPE_INTERRUPT,
 #if (STD_ON == ADC_GRP_NOTIF_CAPABILITY)
         /**< @brief Notification function */
-        &IoHwAb_Adc_Notification_Adc0SW,
+        NULL_PTR,
 #endif /* (STD_ON == ADC_GRP_NOTIF_CAPABILITY) */
         /**< @brief Group Streaming Buffer Mode */
         ADC_STREAM_BUFFER_LINEAR,
@@ -906,7 +878,7 @@ ADC_DATA_SECTION static const Adc_GroupConfigurationType Adc_GroupsCfg[] =
         ADC_TRANSFER_TYPE_INTERRUPT,
 #if (STD_ON == ADC_GRP_NOTIF_CAPABILITY)
         /**< @brief Notification function */
-        &IoHwAb_Adc_Notification_Adc1HW,
+        NULL_PTR,
 #endif /* (STD_ON == ADC_GRP_NOTIF_CAPABILITY) */
         /**< @brief Group Streaming Buffer Mode */
         ADC_STREAM_BUFFER_LINEAR,
@@ -987,7 +959,7 @@ ADC_DATA_SECTION static const Adc_GroupConfigurationType Adc_GroupsCfg[] =
         ADC_TRANSFER_TYPE_INTERRUPT,
 #if (STD_ON == ADC_GRP_NOTIF_CAPABILITY)
         /**< @brief Notification function */
-        &IoHwAb_Adc_Notification_Adc1SW,
+        NULL_PTR,
 #endif /* (STD_ON == ADC_GRP_NOTIF_CAPABILITY) */
         /**< @brief Group Streaming Buffer Mode */
         ADC_STREAM_BUFFER_LINEAR,

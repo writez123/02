@@ -96,7 +96,7 @@ extern "C"{
 
 /*  Buffers Descriptors for EB Channels (if any) */
 SPI_DATA_SECTION VAR_ALIGN(static Spi_ChannelbufferType Buffer_PBSpiChannel_SA47321, 4)
-SPI_DATA_SECTION VAR_ALIGN(static Spi_ChannelbufferType Buffer_PBSpiChannel_SA52632GIF, 4)
+SPI_DATA_SECTION VAR_ALIGN(static Spi_ChannelbufferType Buffer_PBSpiChannel_SZ9310, 4)
 
 
 #if ((SPI_DMA_USED == STD_ON) && (SPI_ASYNC_DRIVER == STD_ON))
@@ -139,14 +139,14 @@ SPI_DATA_SECTION static const Spi_ChnlCfgType Spi_ChannelConfig_SpiChannel_SA473
     &g_SPI_tChnJobSeqHwState.aChnlStats[0]
 };
 
-/* SpiChannelConfig_PB Channel Configuration of SpiChannel_SA52632GIF*/
-SPI_DATA_SECTION static const Spi_ChnlCfgType Spi_ChannelConfig_SpiChannel_SA52632GIF =
+/* SpiChannelConfig_PB Channel Configuration of SpiChannel_SZ9310*/
+SPI_DATA_SECTION static const Spi_ChnlCfgType Spi_ChannelConfig_SpiChannel_SZ9310 =
 {
-    /* SpiChannel_SA52632GIF*/
+    /* SpiChannel_SZ9310*/
     EB,
     (uint32)0x55u,
     8190U,
-    &Buffer_PBSpiChannel_SA52632GIF,
+    &Buffer_PBSpiChannel_SZ9310,
     SPI_SPURIOUS_CORE_ID_U32,
     &g_SPI_tChnJobSeqHwState.aChnlStats[1]
 };
@@ -159,9 +159,9 @@ SPI_DATA_SECTION static const Spi_ChannelsCfgType Spi_aChannelConfigList[2] =
         &Spi_ChannelConfig_SpiChannel_SA47321
     },
 
-    /* SpiChannel_SA52632GIF */
+    /* SpiChannel_SZ9310 */
     {
-        &Spi_ChannelConfig_SpiChannel_SA52632GIF
+        &Spi_ChannelConfig_SpiChannel_SZ9310
     }
 };
 
@@ -171,7 +171,7 @@ SPI_DATA_SECTION static const Spi_ChannelsCfgType Spi_aChannelConfigList[2] =
 /* Channel to Job Assignment */
 
 SPI_DATA_SECTION static const Spi_ChannelType SpiJob_SA47321_ChnlsArray_PB[1] = {SpiConf_SpiChannel_SpiChannel_SA47321};
-SPI_DATA_SECTION static const Spi_ChannelType SpiJob_SA52632GIF_ChnlsArray_PB[1] = {SpiConf_SpiChannel_SpiChannel_SA52632GIF};
+SPI_DATA_SECTION static const Spi_ChannelType SpiJob_SZ9310_ChnlsArray_PB[1] = {SpiConf_SpiChannel_SpiChannel_SZ9310};
 
 
 
@@ -183,7 +183,7 @@ SPI_DATA_SECTION static const Spi_DeviceAttrType Spi_ExternalDeviceConfig_SA4732
             SPI_SPURIOUS_CORE_ID_U32,
             (uint32)(FCSPI_TRCTRL_CPOL_LOW_U32 |     /* Clock Polarity (Idle State) */
             FCSPI_TRCTRL_CPHA_TRAILING_U32 |         /* Clock Phase */
-            FCSPI_TRCTRL_PRESCALE_1_U32 |            /* Baudrate: Should=2000000.0, Is=2000000, Error=0.0% */
+            FCSPI_TRCTRL_PRESCALE_1_U32 |            /* Baudrate: Should=5000000.0, Is=5000000, Error=0.0% */
             FCSPI_TRCTRL_BYSW_DIS_U32  |             /* Byte Swap Enable or Disable */
             (uint32)(FCSPI_TRCTRL_PCS0_EN_U32 |      /* Chip Select Pin Via Peripheral Engine*/
                     FCSPI_TRCTRL_CONT_EN_U32)        /* Enable continuous chip select */
@@ -192,7 +192,7 @@ SPI_DATA_SECTION static const Spi_DeviceAttrType Spi_ExternalDeviceConfig_SA4732
             ( ((uint32)(0) << 24u) |                 /* TimeClk2Cs: Should=50ns, Is=50, Error=0.0% */
             ((uint32)(1) << 16u) |                   /* TimeCs2Clk: Should=100ns, Is=100, Error=0.0% */
             ((uint32)(6) << 8u) |                    /* TimeCs2Cs: Should=350ns, Is=350, Error=0.0% */
-            ((uint32)(8))
+            ((uint32)(2))
             ),
 
             /* CFG1 register configuration */
@@ -200,23 +200,23 @@ SPI_DATA_SECTION static const Spi_DeviceAttrType Spi_ExternalDeviceConfig_SA4732
             | FCSPI_CFG1_PINCFG_SIN_INPUT_SOUT_OUTPUT_U32 | FCSPI_CFG1_MATCFG_DIS_U32 | FCSPI_CFG1_MASTER_EN_U32
 };
 
-/* External device Configuration of SA52632GIF*/
-SPI_DATA_SECTION static const Spi_DeviceAttrType Spi_ExternalDeviceConfig_SA52632GIF =
+/* External device Configuration of SZ9310*/
+SPI_DATA_SECTION static const Spi_DeviceAttrType Spi_ExternalDeviceConfig_SZ9310 =
 {
-            /* SA52632GIF */
+            /* SZ9310 */
             SPI_SPURIOUS_CORE_ID_U32,
-            (uint32)(FCSPI_TRCTRL_CPOL_LOW_U32 |     /* Clock Polarity (Idle State) */
-            FCSPI_TRCTRL_CPHA_TRAILING_U32 |         /* Clock Phase */
-            FCSPI_TRCTRL_PRESCALE_1_U32 |            /* Baudrate: Should=2000000.0, Is=2000000, Error=0.0% */
+            (uint32)(FCSPI_TRCTRL_CPOL_HIGH_U32 |     /* Clock Polarity (Idle State) */
+            FCSPI_TRCTRL_CPHA_LEADING_U32 |         /* Clock Phase */
+            FCSPI_TRCTRL_PRESCALE_1_U32 |            /* Baudrate: Should=5000000.0, Is=5000000, Error=0.0% */
             FCSPI_TRCTRL_BYSW_DIS_U32  |             /* Byte Swap Enable or Disable */
             (uint32)(FCSPI_TRCTRL_PCS1_EN_U32 |      /* Chip Select Pin Via Peripheral Engine*/
                     FCSPI_TRCTRL_CONT_DIS_U32)        /* Disable continuous chip select */
             ) & FCSPI_TRCTRL_RWBITS_MASK_U32,
 
-            ( ((uint32)(0) << 24u) |                 /* TimeClk2Cs: Should=25ns, Is=50, Error=100.0% */
-            ((uint32)(2) << 16u) |                   /* TimeCs2Clk: Should=130ns, Is=150, Error=15.38% */
-            ((uint32)(63) << 8u) |                    /* TimeCs2Cs: Should=3200ns, Is=3200, Error=0.0% */
-            ((uint32)(8))
+            ( ((uint32)(9) << 24u) |                 /* TimeClk2Cs: Should=500ns, Is=500, Error=0.0% */
+            ((uint32)(9) << 16u) |                   /* TimeCs2Clk: Should=500ns, Is=500, Error=0.0% */
+            ((uint32)(19) << 8u) |                    /* TimeCs2Cs: Should=1000ns, Is=1000, Error=0.0% */
+            ((uint32)(2))
             ),
 
             /* CFG1 register configuration */
@@ -232,9 +232,9 @@ SPI_DATA_SECTION static const Spi_ExDevicesAttrsType Spi_aExternalDeviceConfigLi
         &Spi_ExternalDeviceConfig_SA47321
     },
 
-    /* SA52632GIF */
+    /* SZ9310 */
     {
-        &Spi_ExternalDeviceConfig_SA52632GIF
+        &Spi_ExternalDeviceConfig_SZ9310
     }
 };
 
@@ -263,12 +263,12 @@ SPI_DATA_SECTION static const Spi_JobCfgType Spi_JobConfig_SpiJob_SA47321 =
 #endif
 };
 
-/* Job Configuration of SpiJob_SA52632GIF*/
-SPI_DATA_SECTION static const Spi_JobCfgType Spi_JobConfig_SpiJob_SA52632GIF =
+/* Job Configuration of SpiJob_SZ9310*/
+SPI_DATA_SECTION static const Spi_JobCfgType Spi_JobConfig_SpiJob_SZ9310 =
 {
-    /* SpiJob_SA52632GIF */
+    /* SpiJob_SZ9310 */
     (Spi_ChannelType)1u,
-    SpiJob_SA52632GIF_ChnlsArray_PB,                                            /* List of Channels */
+    SpiJob_SZ9310_ChnlsArray_PB,                                            /* List of Channels */
     NULL_PTR,                                                        /* job end notify callback */
     NULL_PTR,                                                        /* Start Notification */
     (sint8)0,                                                        /* Priority */
@@ -277,8 +277,8 @@ SPI_DATA_SECTION static const Spi_JobCfgType Spi_JobConfig_SpiJob_SA52632GIF =
     CSIB1,                                                          /* Virtual FCSPI Hardware Module index */
     FCSPI_2_OFFSET,                                                 /* FCSpi device HW unit offset */
     /* External Device Settings */
-    SPI_SA52632GIF,                                        /* External Device */
-    &Spi_aExternalDeviceConfigList[SPI_SA52632GIF]      /* pcExternalDeviceConfig - pointer to the external device configuration */
+    SPI_SZ9310,                                        /* External Device */
+    &Spi_aExternalDeviceConfigList[SPI_SZ9310]      /* pcExternalDeviceConfig - pointer to the external device configuration */
 #if (SPI_SUP_CONT_EN_SECOND_EDGE_SAMPLE == STD_OFF)
     ,FALSE                   /* If this job is CONT = 1 and SCK_PHA = 1 */
 #endif
@@ -292,9 +292,9 @@ SPI_DATA_SECTION static const Spi_JobsCfgType Spi_aJobConfigList[2] =
         &Spi_JobConfig_SpiJob_SA47321
     },
 
-    /* SpiJob_SA52632GIF */
+    /* SpiJob_SZ9310 */
     {
-        &Spi_JobConfig_SpiJob_SA52632GIF
+        &Spi_JobConfig_SpiJob_SZ9310
     }
 };
 
@@ -302,7 +302,7 @@ SPI_DATA_SECTION static const Spi_JobsCfgType Spi_aJobConfigList[2] =
 
 /* Job to Sequence Assignment */
 SPI_DATA_SECTION static const Spi_JobType SpiSequence_SA47321_JobsArray_PB[1] = {SpiConf_SpiJob_SpiJob_SA47321};
-SPI_DATA_SECTION static const Spi_JobType SpiSequence_SA52632GIF_JobsArray_PB[1] = {SpiConf_SpiJob_SpiJob_SA52632GIF};
+SPI_DATA_SECTION static const Spi_JobType SpiSequence_SZ9310_JobsArray_PB[1] = {SpiConf_SpiJob_SpiJob_SZ9310};
 
 
 
@@ -318,13 +318,13 @@ SPI_DATA_SECTION static const Spi_SeqCfgType Spi_SequenceConfig_SpiSequence_SA47
     (uint8)FALSE                     /* Interruptible */
 };
 
-/* Sequence Configuration of SpiSequence_SA52632GIF */
-SPI_DATA_SECTION static const Spi_SeqCfgType Spi_SequenceConfig_SpiSequence_SA52632GIF =
+/* Sequence Configuration of SpiSequence_SZ9310 */
+SPI_DATA_SECTION static const Spi_SeqCfgType Spi_SequenceConfig_SpiSequence_SZ9310 =
 {
-    /* SpiSequence_SA52632GIF */
+    /* SpiSequence_SZ9310 */
     (Spi_JobType)1u,
     SPI_SPURIOUS_CORE_ID_U32,
-    SpiSequence_SA52632GIF_JobsArray_PB,                     /* the jobs array of a sequence */
+    SpiSequence_SZ9310_JobsArray_PB,                     /* the jobs array of a sequence */
     NULL_PTR,                          /* sequence end notify callack */
     (uint8)FALSE                     /* Interruptible */
 };
@@ -337,9 +337,9 @@ SPI_DATA_SECTION static const Spi_SeqsCfgType Spi_aSequenceConfigList[2] =
         &Spi_SequenceConfig_SpiSequence_SA47321
     },
 
-    /* SpiSequence_SA52632GIF */
+    /* SpiSequence_SZ9310 */
     {
-        &Spi_SequenceConfig_SpiSequence_SA52632GIF
+        &Spi_SequenceConfig_SpiSequence_SZ9310
     }
 };
 
@@ -356,13 +356,13 @@ SPI_DATA_SECTION static const Spi_ChnlAttrsType Spi_ChnlAttrsConfig_SpiChannel_S
     SPI_DATA_RW_16_BITS_PER_UNIT                                                         /* u8DataWidth */
 };
 
-/* FCSpiChannelAttributesConfig_PB Channel Attribute Configuration of SpiChannel_SA52632GIF*/
-SPI_DATA_SECTION static const Spi_ChnlAttrsType Spi_ChnlAttrsConfig_SpiChannel_SA52632GIF =
+/* FCSpiChannelAttributesConfig_PB Channel Attribute Configuration of SpiChannel_SZ9310*/
+SPI_DATA_SECTION static const Spi_ChnlAttrsType Spi_ChnlAttrsConfig_SpiChannel_SZ9310 =
 {
     SPI_SPURIOUS_CORE_ID_U32,
-    (uint32)(FCSPI_TRCTRL_MSB_U32 | FCSPI_TRCTRL_WIDTH_1_U32 | ((uint32)(23))),            /* Channel attribution on TCR register */
+    (uint32)(FCSPI_TRCTRL_MSB_U32 | FCSPI_TRCTRL_WIDTH_1_U32 | ((uint32)(15))),            /* Channel attribution on TCR register */
     (uint32)(((uint32)(0) << 16) | ((uint32)(3))),                                        /* FIFO Watermark */
-    SPI_DATA_RW_32_BITS_PER_UNIT                                                         /* u8DataWidth */
+    SPI_DATA_RW_16_BITS_PER_UNIT                                                         /* u8DataWidth */
 };
 
 /* Spi_aChnlAttrsConfigList_ Job Configuration of Spi*/
@@ -373,9 +373,9 @@ SPI_DATA_SECTION static const Spi_ChannelsAttrsType Spi_aChnlAttrsConfigList[2] 
         &Spi_ChnlAttrsConfig_SpiChannel_SA47321
     },
 
-    /* SpiChannel_SA52632GIF */
+    /* SpiChannel_SZ9310 */
     {
-        &Spi_ChnlAttrsConfig_SpiChannel_SA52632GIF
+        &Spi_ChnlAttrsConfig_SpiChannel_SZ9310
     }
 };
 
@@ -397,8 +397,8 @@ SPI_DATA_SECTION static const Spi_HwUnitCfgType Spi_HwUnitConfig_SpiHwUnit_SA473
 #endif
 };
 
-/* Array of FCSpi Unit configurations SpiHwUnit_SA52632GIF */
-SPI_DATA_SECTION static const Spi_HwUnitCfgType Spi_HwUnitConfig_SpiHwUnit_SA52632GIF =
+/* Array of FCSpi Unit configurations SpiHwUnit_SZ9310 */
+SPI_DATA_SECTION static const Spi_HwUnitCfgType Spi_HwUnitConfig_SpiHwUnit_SZ9310 =
 {
     FCSPI_2_OFFSET,
     SPI_SPURIOUS_CORE_ID_U32,                   /* SpiCoreUse */
@@ -420,9 +420,9 @@ SPI_DATA_SECTION static const Spi_HwUnitsConfigType Spi_aHwUnitConfigList[2U] =
     &Spi_HwUnitConfig_SpiHwUnit_SA47321
     },
 
-    /* SpiHwUnit_SA52632GIF */
+    /* SpiHwUnit_SZ9310 */
     {
-    &Spi_HwUnitConfig_SpiHwUnit_SA52632GIF
+    &Spi_HwUnitConfig_SpiHwUnit_SZ9310
     }
 };
 

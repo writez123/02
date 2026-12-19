@@ -54,7 +54,10 @@ primaryTarget=arm_standalone.tgt
 	-I../src/BSW/Cdd/Fvm
 	-I../src/BSW/Cdd/Icu
 	-I../src/BSW/Cdd/Init
-	-I../src/BSW/Cdd/IoHwAb
+	-I../src/BSW/Cdd/IoHwAb/Adc
+	-I../src/BSW/Cdd/IoHwAb/Diag
+	-I../src/BSW/Cdd/IoHwAb/Dio
+	-I../src/BSW/Cdd/IoHwAb/Smu
 	-I../src/BSW/Cdd/Pmic
 	-I../src/BSW/Cdd/PreDriver
 	-I../src/BSW/Cdd/Printf

@@ -1,20 +1,8 @@
-#ifndef _IOHWAB_H_
-#define _IOHWAB_H_
+#ifndef _DIAG_CFG_H_
+#define _DIAG_CFG_H_
 
 #define  ERROR_S16				0x7FFF
 #define  ERROR_U16				0xFFFFU
-
-#define ADC_IPHA            ADC0_HW_GRP_RES[0]      //ADC0_SE1  (PTE5)
-#define ADC_IPHB            ADC1_HW_GRP_RES[0]      //ADC1_SE1  (PTD0)
-#define ADC_IPHC            ADC1_HW_GRP_RES[1]      //ADC1_SE5  (PTD1)
-#define ADC_MR_SIN1         ADC0_HW_GRP_RES[1]      //ADC0_SE4  (PTE4)
-#define ADC_MR_SIN2         ADC0_HW_GRP_RES[2]      //ADC0_SE12 (PTE9)
-#define ADC_MR_COS1         ADC1_HW_GRP_RES[2]      //ADC1_SE4  (PTE11)
-#define ADC_MR_COS2         ADC1_HW_GRP_RES[3]      //ADC1_SE12 (PTC10)
-#define ADC_MOSFET_TEMP     ADC0_SW_GRP_RES[1]      //ADC0_SE28 (PTA16)
-#define ADC_VREF_OP         ADC0_SW_GRP_RES[0]      //ADC0_SE25 (PTE6)
-#define ADC_VSENSOR_MCU     ADC0_SW_GRP_RES[2]      //ADC0_SE10 (PTD16)
-#define ADC_VBUS_MUC        ADC1_SW_GRP_RES[0]      //ADC1_SE14 (PTC12)
 
 /*Determine if the voltage is too high:Greater than 18V (1024 times)*/
 #define  IOHWAB_BATVOLT_VBUS_HIGH 				18432U

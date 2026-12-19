@@ -31,8 +31,9 @@
 *******************************************************************************/
 #include "Rte_CpCddIoHwAb.h"
 /* Start of user include file section */
-#include "Dio_Cfg.h"
-#include "Dio.h"
+#include "Dio_Api.h"
+#include "Adc_Api.h"
+#include "Temp_Api.h"
 /* End of user include file section */
 
 /********************************************************************************
@@ -691,15 +692,17 @@ void RCtCddIoHwAb_10ms(void)
 {
 
     /* Local Data Declaration */
-
+    uint8 IoHwAb_Ig_u8p0 = 0;
+    uint16 IoHwAb_BusVolt_u16p10 = 0;
     /*********************************************************************************************************************
     * DO NOT REMOVE THIS COMMENT!           << Start of runnable implementation >>             DO NOT REMOVE THIS COMMENT!
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
-    uint8 IoHwAb_Ig_u8p0 = 0;
+    Adc_SW_Conversion(); //ADC软件触发转换一次
+    IoHwAb_BusVolt_u16p10 = Adc_Api_GetBusVolt_u16p10();
     IoHwAb_Ig_u8p0 = IoHwAb_Get_IgSt();
 
-    	/* SR Write port by dataSendPoints */
+    /* SR Write port by dataSendPoints */
     (void)Rte_Write_PpIoHwAbOutput_IoHwAb_IgSt_u8p0(IoHwAb_Ig_u8p0);
 
     /*********************************************************************************************************************

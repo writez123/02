@@ -190,10 +190,6 @@ DIO_DATA_SECTION const uint32 DioConf_DioChannel_DRIVEROUT_MCU_CoreInfo[3] = {0x
 */
 DIO_DATA_SECTION const uint32 DioConf_DioChannel_DRIVER_FAULTn_CoreInfo[3] = {0x0,0x0,0x0};
 /**
-* @brief          CoreConfiguration of channel in configuration DioChannel_3.
-*/
-DIO_DATA_SECTION const uint32 DioConf_DioChannel_DioChannel_3_CoreInfo[3] = {0x0,0x0,0x0};
-/**
 * @brief          Data structure for configuration DioConfig.
 */
 DIO_DATA_SECTION const Dio_ConfigType Dio_Config =
@@ -232,7 +228,6 @@ DIO_DATA_SECTION const Dio_CoreConfigInfoType Dio_CoreConfigInfo[DioConf_DioChan
     {DioConf_DioPort_PTD, DioConf_DioChannel_PMIC_CLK, DioConf_DioChannel_PMIC_CLK_CoreInfo},
     {DioConf_DioPort_PTE, DioConf_DioChannel_DRIVEROUT_MCU, DioConf_DioChannel_DRIVEROUT_MCU_CoreInfo},
     {DioConf_DioPort_PTE, DioConf_DioChannel_DRIVER_FAULTn, DioConf_DioChannel_DRIVER_FAULTn_CoreInfo},
-    {DioConf_DioPort_PTE, DioConf_DioChannel_DioChannel_3, DioConf_DioChannel_DioChannel_3_CoreInfo},
 };
 
 

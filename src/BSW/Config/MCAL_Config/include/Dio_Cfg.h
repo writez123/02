@@ -151,7 +151,7 @@ extern "C" {
  * Reason: These macros have the same first 30 characters,but they are differrent in follow characters.Modern compiler will recognize the difference. */
 #define MAX_CONFIGURED_DIO_CHANNEL_GROUPS  ((uint8)0) 
 
-#define DioConf_DioChannel_CoreConfigInfo_NUM  (24u) 
+#define DioConf_DioChannel_CoreConfigInfo_NUM  (23u) 
 
 /**
 * @brief          Symbolic name for the configuration s_DioConfigChannels.
@@ -346,12 +346,6 @@ extern "C" {
 */
 #define  DioConf_DioChannel_DRIVER_FAULTn ((uint16)0x008eU)
 
-/**
-* @brief          Symbolic name for the channel DioChannel_3.
-*
-*/
-#define  DioConf_DioChannel_DioChannel_3 ((uint16)0x0080U)
-
 
 
 
@@ -387,7 +381,6 @@ extern "C" {
 
 #define DIO_PORT_E_8_USED
 #define DIO_PORT_E_14_USED
-#define DIO_PORT_E_0_USED
 
 /* PRQA S 0791 -- */
 

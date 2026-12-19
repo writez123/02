@@ -169,7 +169,7 @@ extern "C"{
 
 
 #define SpiConf_SpiChannel_SpiChannel_SA47321    ((Spi_ChannelType)0)
-#define SpiConf_SpiChannel_SpiChannel_SA52632GIF    ((Spi_ChannelType)1)
+#define SpiConf_SpiChannel_SpiChannel_SZ9310    ((Spi_ChannelType)1)
 /**
 * @brief Defines the maximum number of supported channels.
 * @details Defines the maximum number of supported channels
@@ -179,7 +179,7 @@ extern "C"{
 
 
 #define SpiConf_SpiJob_SpiJob_SA47321   ((Spi_JobType)0)
-#define SpiConf_SpiJob_SpiJob_SA52632GIF   ((Spi_JobType)1)
+#define SpiConf_SpiJob_SpiJob_SZ9310   ((Spi_JobType)1)
 
 /**
 * @brief Total number of Jobs configured.
@@ -190,7 +190,7 @@ extern "C"{
 
 
 #define SpiConf_SpiSequence_SpiSequence_SA47321   ((Spi_SequenceType)0)
-#define SpiConf_SpiSequence_SpiSequence_SA52632GIF   ((Spi_SequenceType)1)
+#define SpiConf_SpiSequence_SpiSequence_SZ9310   ((Spi_SequenceType)1)
 
 /**
 * @brief Total number of Sequences configured.
@@ -295,7 +295,7 @@ extern "C"{
 * @details Reference to the external device used by this job.
 */
 #define SPI_SA47321  ((Spi_ExternalDeviceType)0u)
-#define SPI_SA52632GIF  ((Spi_ExternalDeviceType)1u)
+#define SPI_SZ9310  ((Spi_ExternalDeviceType)1u)
 
 
 

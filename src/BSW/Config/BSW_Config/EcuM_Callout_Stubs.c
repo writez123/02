@@ -60,6 +60,7 @@
 #include "J1939Nm.h"
 #include "J1939Dcm.h"
 #include "J1939Tp.h"
+#include "Init_Package.h"
 
 /** DO NOT CHANGE THIS COMMENT!
  * <USERBLOCK User Includes>
@@ -334,9 +335,7 @@ EcuM_AL_DriverInitBswM
          * <USERBLOCK EcuM_AL_DriverInitBswM EcuMDriverInitListBswM_1>
          */
         /* custom code.... */
-        ADC_Init_Package();
-        Icu_Init_Package();
-        SMU_Init();
+        Cdd_Init_Package();
         Pmic_Init();
         /** DO NOT CHANGE THIS COMMENT!
          * </USERBLOCK>

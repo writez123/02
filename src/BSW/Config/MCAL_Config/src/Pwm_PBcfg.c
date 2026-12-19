@@ -102,7 +102,7 @@ PWM_DATA_SECTION static const Pwm_Ftu_ModuleConfigType Pwm_FtuConfigModules[PWM_
         ((uint32)0),
 
         /** @brief FTU_1_DEADTIME register */
-        (FTU_DEADTIME_DTPS(1U) | ((uint32) 40U)),
+        (FTU_DEADTIME_DTPS(1U) | ((uint32) 60U)),
 
         /** @brief  Edge alignment for the current channel  */
         ( PWM_CENTER_ALIGNED ),
