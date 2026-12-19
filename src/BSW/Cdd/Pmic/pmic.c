@@ -236,7 +236,8 @@ void Refresh_Window_Watchdog_SPI(void)
 /* ================================================================
  *  函数名称:   Refresh_Window_Watchdog_WWD
  *
- *  函数描述:   系统硬件喂狗，每1ms调用一次
+ *  函数描述:   窗口看门狗硬件喂狗，每1ms任务周期调用一次，
+ *              按 CPDDPMIC_WWD_FEED_PERIOD_MS(100ms) 周期输出一次合法的WDI触发脉冲
  *
  *  输入变量:   无
  *
@@ -247,31 +248,33 @@ void Refresh_Window_Watchdog_SPI(void)
  * ================================================================ */
 void Refresh_Window_Watchdog_WWD(void)                         
 {
-    static uint8 WWD_Time_Cnt_u8p0 = 0U;
+    /* 本函数每1ms调用一次；运行配置 TMIN=50ms、TMARGIN=200ms，
+       因此每 CPDDPMIC_WWD_FEED_PERIOD_MS(100ms) 输出一次 WDI 高脉冲再拉低，
+       由下降沿触发一次合法的窗口看门狗服务。 */
+    static uint16 WWD_Time_Cnt_u16p0 = 0U;
     if(1U == EN_Refresh_Window_Watchdog_u8p0)
     {      
-        if(WWD_Time_Cnt_u8p0 == 0U)
+        if(WWD_Time_Cnt_u16p0 == 0U)
         {
             Dio_WriteChannel(DioConf_DioChannel_MCU_WDTIN, 1U);    
         }
-        else if(WWD_Time_Cnt_u8p0 == 1U)
+        else if(WWD_Time_Cnt_u16p0 == 1U)
         {
             Dio_WriteChannel(DioConf_DioChannel_MCU_WDTIN, 0U);
-
         }
         else 
         {
             ;
         }
-        WWD_Time_Cnt_u8p0++;
-        if(WWD_Time_Cnt_u8p0 == 2U)
+        WWD_Time_Cnt_u16p0++;
+        if(WWD_Time_Cnt_u16p0 >= CPDDPMIC_WWD_FEED_PERIOD_MS)
         {
-            WWD_Time_Cnt_u8p0 = 0U;
+            WWD_Time_Cnt_u16p0 = 0U;
         }
     }
     else
     {
-        WWD_Time_Cnt_u8p0 = 0U;
+        WWD_Time_Cnt_u16p0 = 0U;
         Dio_WriteChannel(DioConf_DioChannel_MCU_WDTIN, 1U);
     }
 }
@@ -1015,7 +1018,7 @@ void Pmic_Init(void)
         Go_to_STANDBY();                                       //进入STANDBY 
     }       
 
-   EN_Refresh_Window_Watchdog_u8p0 = 0U;                             //关闭喂狗
+    EN_Refresh_Window_Watchdog_u8p0 = 0U;                             //关闭喂狗
 
     //return Pmic_Init_Return_u8p0;
 
@@ -1121,49 +1124,95 @@ void Pmic_Initval(void)
 }
 
 /* ================================================================
- *  函数名称:   PmiC_Work
+ *  函数名称:   Pmic_Work
  *
- *  函数描述:   PMIC系统正常工作
+ *  函数描述:   PMIC系统正常工作，按步骤完成INIT→NORMAL切换：
+ *              1) 关闭ERR引脚监控，配置WWD为SPI触发模式并等待配置生效(>60us)
+ *              2) 通过WWDSCMD(0x17)完成一次合法窗口看门狗服务
+ *              3) 等待>60us后按DEVCTRL(0x15)->DEVCTRLN(0x16)顺序发Go to NORMAL
+ *              4) 轮询DEVSTAT进入NORMAL后，配置运行态WWD(WDI引脚触发)并使能喂狗
  *
  *  输入变量:   无
  *
- *  输出变量:   无  
+ *  输出变量:   无
  *
- *  返回值  :   无
+ *  返回值  :   PMIC_OK / PMIC_PENDING / PMIC_NOT_OK
  *
  * ================================================================ */
 uint8 Pmic_Work(void)
 {
-
     uint8 Pmic_Work_Return_u8p0 = PMIC_PENDING;
+    uint8 WwdCmd_u8p0 = 0U;
+    static uint8 Pmic_WorkSeqStep = 0U;
 
     if(EN_ON_Once_u8p0 == 1U)
     {
-        Go_to_NORMAL();
+        Pmic_WorkSeqStep = 1U;
+
+        /* Step1: 关闭 ERR 引脚监控(ERREN=0)；WWD 先配置为 SPI 触发模式并给足窗口，
+           用于在 INIT 状态内完成一次合法喂狗，满足 INIT→NORMAL 的前提条件 */
         Unlock_Protect_Register();
-        Pmic_WriteRegister(0x05U,0x08U);                        
-        Pmic_WriteRegister(0x06U,0x98U);                         
+        Pmic_WriteRegister(0x05U,0x00U);   /* SYSPCFG1: bit3 ERREN=0 (ERR monitor off) */
+        Pmic_WriteRegister(0x06U,0x9BU);   /* WDCFG0: WWDEN=1,FWDEN=0,WWDTSEL=1(SPI),WDCYC=1(1ms) */
+        Pmic_WriteRegister(0x07U,0x09U);   /* WDCFG1: WDCYCDIV=0,WDSPLEN=0,FWDETHR=9 */
+        Pmic_WriteRegister(0x09U,0x00U);   /* WWDCFG0: CW=0 -> TMIN=50 cycles=50ms */
+        Pmic_WriteRegister(0x0AU,0x1FU);   /* WWDCFG1: OW=31 -> TMARGIN=1600 cycles=1.6s */
         Lock_Protect_Register();
-        EN_Refresh_Window_Watchdog_u8p0 = 1U;                    
+        EN_Refresh_Window_Watchdog_u8p0 = 0U;
         EN_ON_Once_u8p0 = 0U;
     }
-    else 
+    else
     {
-        Pmic_ReadRegister(0x27U,&Sys_State_u8p0);
+        Pmic_WorkSeqStep++;
 
-        if((Sys_State_u8p0&0x07) == 0x02U)
+        if (Pmic_WorkSeqStep == 2U)
         {
-            Pmic_Work_Return_u8p0 = PMIC_OK;
+            /* Step2: LOCK 后已过 2ms(>60us 配置生效时间)，用 SPI 方式喂一次窗口看门狗 */
+            Pmic_ReadRegister(0x17U,&WwdCmd_u8p0);
+            Pmic_WriteRegister(0x17U, (uint8)(((~(WwdCmd_u8p0>>7U)) & 0x01U)));
+            Pmic_Work_Return_u8p0 = PMIC_PENDING;
+        }
+        else if (Pmic_WorkSeqStep == 3U)
+        {
+            /* Step3: 喂狗后已过 2ms(>60us)，按手册要求先 DEVCTRL(0x15) 后紧接反相的 DEVCTRLN(0x16) */
+            Go_to_NORMAL();
+            Pmic_Work_Return_u8p0 = PMIC_PENDING;
         }
         else
         {
-            Pmic_Work_Return_u8p0 = PMIC_NOT_OK;
-        }
+            Pmic_ReadRegister(0x27U,&Sys_State_u8p0);
 
+            if ((Sys_State_u8p0 & 0x07U) == 0x02U)
+            {
+                /* 已进入 NORMAL：配置窗口看门狗为运行态(WDI 引脚触发)并使能喂狗
+                   WDCFG0=0x99: WWDEN=1,FWDEN=0,WWDTSEL=0(WDI pin),WDCYC=1(1ms tick)
+                   WDCFG1=0x09: WDCYCDIV=0,WDSPLEN=0,FWDETHR=9
+                   WWDCFG0=0x00: TMIN=50 cycles=50ms
+                   WWDCFG1=0x03: TMARGIN=200 cycles=200ms
+                   SYSPCFG1 保持 ERREN=0(ERR监控关闭)，避免无 ERR 信号触发故障 */
+                Unlock_Protect_Register();
+                Pmic_WriteRegister(0x05U,0x00U);
+                Pmic_WriteRegister(0x06U,0x99U);
+                Pmic_WriteRegister(0x07U,0x09U);
+                Pmic_WriteRegister(0x09U,0x00U);
+                Pmic_WriteRegister(0x0AU,0x03U);
+                Lock_Protect_Register();
+                EN_Refresh_Window_Watchdog_u8p0 = 1U;
+                Pmic_Work_Return_u8p0 = PMIC_OK;
+            }
+            else if (Pmic_WorkSeqStep >= 100U)
+            {
+                /* 约 200ms 内仍未进入 NORMAL，判定失败 */
+                Pmic_Work_Return_u8p0 = PMIC_NOT_OK;
+            }
+            else
+            {
+                Pmic_Work_Return_u8p0 = PMIC_PENDING;
+            }
+        }
     }
 
     return Pmic_Work_Return_u8p0;
-
 }
 
 /* ================================================================

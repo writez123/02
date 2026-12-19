@@ -128,6 +128,9 @@
 #define WWD_STATE_FAIL                                  (0x01U)  /* WWD故障 */
 #define WWD_STATE_OK                                    (0x00U)  /* WWD正常 */
 
+/* 运行态窗口看门狗喂狗周期(ms)：运行配置 TMIN=50ms、TMARGIN=200ms，取100ms输出一次WDI触发脉冲 */
+#define CPDDPMIC_WWD_FEED_PERIOD_MS                     (100U)
+
 /* ================================================================
  *  VMON工作状态
  * ================================================================ */
@@ -210,14 +213,14 @@
 #define CPDDPMIC_REG_DEVCFG2_rw                         (0x02U)  /* bit7外部buck调节器状态(EXSEL,只读) bit6外部buck使能状态(BSTEN,只读) bit5降压转换器频率选择状态(FSW,只读) bit4 LDO_uc电流监控使能(CMONEN,rw)*/
 #define CPDDPMIC_REG_PROTCFG_rw                         (0x03U)  /* bit7:0保护密钥(KEY)，写入32bit序列解锁受保护寄存器；AF H KEY=解锁全部，DF H KEY=锁定，其他为部分解锁/锁定 */
 #define CPDDPMIC_REG_SYSPCFG0_rwp                       (0x04U)  /* bit7:1保留 bit0 LDO_STBY使能(STBYEN) 0=禁用 1=使能 */
-#define CPDDPMIC_REG_SYSPCFG1_rwp                       (0x05U)  /* bit7:5 SS2引脚拉低延时(SS2DEL) bit4 ERR引脚监控使能(ERRSPLEN) bit3 ERR监控恢复使能(ERRRECEN) bit2 ERR恢复延时使能(ERRRECTIM) bit1:0 ERR恢复延时时间(ERRREC) */
+#define CPDDPMIC_REG_SYSPCFG1_rwp                       (0x05U)  /* bit7:5 SS2引脚拉低延时(SS2DEL) bit4 SLEEP下ERR监控使能(ERRSLPEN) bit3 ERR引脚监控使能(ERREN) bit2 ERR监控恢复使能(ERRRECEN) bit1:0 ERR恢复延时时间(ERRRECTIM) */
 #define CPDDPMIC_REG_WDCFG0_rwp                         (0x06U)  /* bit7:4窗口看门狗错误阈值(WWDETHR) bit3窗口看门狗使能(WWDEN) bit2功能看门狗使能(FWDEN) bit1窗口看门狗触发源选择(WWDTSEL) bit0看门狗周期时间(WDCYC) 0=0.1ms 1=1ms tick period */
 #define CPDDPMIC_REG_WDCFG1_rwp                         (0x07U)  /* bit7保留 bit6看门狗周期10倍分频使能(WDCYCDIV) bit5保留 bit4 SLEEP状态看门狗使能(WDSPLEN) bit3:0功能看门狗错误计数器阈值(FWDETHR) */
 #define CPDDPMIC_REG_FWDCFG_rwp                         (0x08U)  /* bit7:5保留 bit4:0功能看门狗心跳周期(WIDHBTP)，以50个看门狗周期(WDCFG0.WDCYC)为倍数定义，范围50wd~1600wd cycles */
 #define CPDDPMIC_REG_WWDCFG0_rwp                        (0x09U)  /* bit7:5保留 bit4:0窗口看门狗T_WIN下限，以50个看门狗周期为倍数，范围50wd~1600wd cycles */
 #define CPDDPMIC_REG_WWDCFG1_rwp                        (0x0AU)  /* bit7:5保留 bit4:0窗口看门狗T_MARGIN上限，以50个看门狗周期为倍数，范围50wd~1600wd cycles */
 #define CPDDPMIC_REG_RSYSPCFG0_r                        (0x0BU)  /* bit7:1保留 bit0 LDO_STBY使能状态(STBYEN) 0=禁用 1=使能 */
-#define CPDDPMIC_REG_RSYSPCFG1_r                        (0x0CU)  /* bit7:5 SS2拉低延时状态(SS2DEL) bit4 ERR监控使能状态(ERRSPLEN) bit3 ERR恢复使能状态(ERRECEN) bit2 ERR恢复延时使能状态(ERRRECTIM) bit1:0 ERR恢复延时状态(ERRREC) */
+#define CPDDPMIC_REG_RSYSPCFG1_r                        (0x0CU)  /* bit7:5 SS2拉低延时状态(SS2DEL) bit4 SLEEP下ERR监控使能状态(ERRSLPEN) bit3 ERR引脚监控使能状态(ERREN) bit2 ERR恢复使能状态(ERRRECEN) bit1:0 ERR恢复延时状态(ERRRECTIM) */
 #define CPDDPMIC_REG_RWDCFG0_r                          (0x0DU)  /* bit7:4窗口看门狗错误阈值状态(WWDETHR) bit3窗口看门狗使能状态(WWDEN) bit2功能看门狗使能状态(FWDEN) bit1窗口看门狗触发选择状态(WWDTSEL) bit0看门狗周期时间状态(WDCYC) */
 #define CPDDPMIC_REG_RWDCFG1_r                          (0x0EU)  /* bit7保留 bit6看门狗周期10倍分频状态(WDCYCDIV) bit5保留 bit4 SLEEP状态看门狗使能状态(WDSPLEN) bit3:0功能看门狗错误阈值状态(FWDETHR) */
 #define CPDDPMIC_REG_RFWDCFG_r                          (0x0FU)  /* bit7:5保留 bit4:0功能看门狗心跳周期状态(WIDHBTP) */

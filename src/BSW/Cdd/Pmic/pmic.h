@@ -161,7 +161,7 @@ void Lock_Protect_Register(void);
 void Refresh_Window_Watchdog_SPI(void);
 
 /**
- * @brief 窗口看门狗硬件喂狗 1ms
+ * @brief 窗口看门狗硬件喂狗（1ms任务周期调用，按窗口周期输出WDI触发脉冲）
  */
 void Refresh_Window_Watchdog_WWD(void);
 

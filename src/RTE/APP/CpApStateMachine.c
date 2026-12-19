@@ -1521,8 +1521,6 @@ static void StateMachine_Func(void)
             StateMachine_State = STATEMACHINE_FAULTED_HARD_STOP;
             break;
     }
-
-
 }
 
 

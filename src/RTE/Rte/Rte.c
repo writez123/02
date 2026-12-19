@@ -3285,8 +3285,10 @@ TASK(OsTask_Trusted_SWC_75_50ms_Core0)
 #include "Os_MemMap.h"
 #define OS_START_SEC_CODE
 #include "Os_MemMap.h"
+uint32 OsTask_Trusted_SWC_55_100ms_Core0_cnt = 0;
 TASK(OsTask_Trusted_SWC_55_100ms_Core0)
 {
+    OsTask_Trusted_SWC_55_100ms_Core0_cnt++;
     /* Position:0 */
     /* SWC:CtApComOutput */
     (void)RCtApComOutput_100ms();
