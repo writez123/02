@@ -1,0 +1,11 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\src\BSW\Libraries\E2E\E2E.c
+..\..\..\..\..\src\BSW\Libraries\E2E\E2E_P01.c
+..\..\..\..\..\src\BSW\Libraries\E2E\E2E_P02.c
+..\..\..\..\..\src\BSW\Libraries\E2E\E2E_P04.c
+..\..\..\..\..\src\BSW\Libraries\E2E\E2E_P05.c
+..\..\..\..\..\src\BSW\Libraries\E2E\E2E_P06.c
+..\..\..\..\..\src\BSW\Libraries\E2E\E2E_P07.c
+..\..\..\..\..\src\BSW\Libraries\E2E\E2E_P11.c
+..\..\..\..\..\src\BSW\Libraries\E2E\E2E_P22.c

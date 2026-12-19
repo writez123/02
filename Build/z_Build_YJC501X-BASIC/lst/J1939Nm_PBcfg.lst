@@ -1,0 +1,1165 @@
+                                                                      Page 1
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+Command Line: C:\ghs\comp_202314\asarm.exe -annotate_call_return -elf -b0 -I..\src\ASW\Handwritten\NvMBuffer -I..\src\BSW\Cdd\Fvm -I..\src\BSW\Cdd\Icu -I..\src\BSW\Cdd\Init -I..\src\BSW\Cdd\IoHwAb -I..\src\BSW\Cdd\Pmic -I..\src\BSW\Cdd\PreDriver -I..\src\BSW\Cdd\Printf -I..\src\BSW\Cdd\Sent -I..\src\BSW\Cdd\WdgInterface -I..\src\BSW\Communication\CAN\CanIf -I..\src\BSW\Communication\CAN\CanNm -I..\src\BSW\Communication\CAN\CanSM -I..\src\BSW\Communication\CAN\CanTp -I..\src\BSW\Communication\CAN\CanTSyn -I..\src\BSW\Communication\CAN\J1939Dcm -I..\src\BSW\Communication\CAN\J1939Nm -I..\src\BSW\Communication\CAN\J1939Tp -I..\src\BSW\Communication\Common\Com -I..\src\BSW\Communication\Common\Dcm -I..\src\BSW\Communication\Common\NmIf -I..\src\BSW\Communication\Common\PDUR -I..\src\BSW\Communication\Common\SecOC -I..\src\BSW\Communication\Common\Xcp -I..\src\BSW\Config\BSW_Config -I..\src\BSW\Config\BSW_Config\FC7240Fxx -I..\src\BSW\Config\MCAL_Config\include -I..\src\BSW\Crypto\CryInterface -I..\src\BSW\Crypto\CRYPTO -I..\src\BSW\Crypto\CRYPTO\AES -I..\src\BSW\Crypto\CRYPTO\dh -I..\src\BSW\Crypto\CRYPTO\Hash\sha256 -I..\src\BSW\Crypto\CRYPTO\MAC\CMAC -I..\src\BSW\Crypto\CRYPTO\RandomGen\CTR_DRBG -I..\src\BSW\Crypto\CRYPTO\RSA -I..\src\BSW\Crypto\CSM -I..\src\BSW\Libraries\Crc -I..\src\BSW\Libraries\E2E -I..\src\BSW\Libraries\IStd -I..\src\BSW\MCAL\Adc\include -I..\src\BSW\MCAL\Base\include -I..\src\BSW\MCAL\Base\include\MemMap -I..\src\BSW\MCAL\Can\include -I..\src\BSW\MCAL\Common\include -I..\src\BSW\MCAL\Dio\include -I..\src\BSW\MCAL\Fee\include -I..\src\BSW\MCAL\Fls\include -I..\src\BSW\MCAL\Gpt\include -I..\src\BSW\MCAL\Icu\include -I..\src\BSW\MCAL\Mcu\include -I..\src\BSW\MCAL\Port\include -I..\src\BSW\MCAL\Pwm\include -I..\src\BSW\MCAL\Rte\include -I..\src\BSW\MCAL\Spi\include -I..\src\BSW\MCAL\TrgSel\include -I..\src\BSW\Memory\EEIf -I..\src\BSW\Memory\MemIf -I..\src\BSW\Memory\NvM -I..\src\BSW\SystemServices\BswM -I..\src\BSW\SystemServices\ComM -I..\src\BSW\SystemServices\Dem -I..\src\BSW\SystemServices\Det -I..\src\BSW\SystemServices\EcuM -I..\src\BSW\SystemServices\RTOS\Extend\inc -I..\src\BSW\SystemServices\RTOS\Kernel\inc -I..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\inc -I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc -I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc\ghs -I..\src\BSW\SystemServices\StbM -I..\src\BSW\SystemServices\WdgIf -I..\src\BSW\SystemServices\WdgM -I..\src\CommmonInclude -I..\src\CPU -I..\src\RTE\APP -I..\src\RTE\Rte -I..\src\RTE\StaticCode -IC:\ghs\comp_202314\lib\thumba2 -cpu=cortexm7 -fpu=vfpv5_d16 -fpu=single -thumb_divide -patch_dbo=E:\02_WuHanFD\02_GitLibrary\02_app_basic_git\06_DTF006(DFG)\yjc501-basic -Template\Build\z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.dbo -source=J1939Nm_PBcfg.c -comp -o z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.o -list=z_Build_YJC501X-BASIC\lst\J1939Nm_PBcfg.lst z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s 
+Original File: z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+Source File: J1939Nm_PBcfg.c
+Directory: E:\02_WuHanFD\02_GitLibrary\02_app_basic_git\06_DTF006(DFG)\yjc501-basic -Template\Build
+Host OS: Windows
+EASE: Copyright (C) 1983-2023 Green Hills Software.  All Rights Reserved.
+Release: Compiler v2023.1.4
+Build Directory: [Directory] merry:/export/comp_autobuild/v2023.1_co_2023-01-31/win64-cross-linux86-comp
+Revision: [VCInfo] http://toolsvc/branches/release-branch-2023-1-comp/src@731791 (built by auto-compiler)
+Revision Date: Wed Feb 01 11:08:58 2023
+
+Release Date: Wed Feb 01 11:00:00 2023
+
+                       1 ;Driver Command: ccarm -c -MD -I..\src\ASW\Handwritten\NvMBuffer
+                       2 ;		-I..\src\BSW\Cdd\Fvm -I..\src\BSW\Cdd\Icu -I..\src\BSW\Cdd\Init
+                       3 ;		-I..\src\BSW\Cdd\IoHwAb -I..\src\BSW\Cdd\Pmic
+                       4 ;		-I..\src\BSW\Cdd\PreDriver -I..\src\BSW\Cdd\Printf
+                       5 ;		-I..\src\BSW\Cdd\Sent -I..\src\BSW\Cdd\WdgInterface
+                       6 ;		-I..\src\BSW\Communication\CAN\CanIf
+                       7 ;		-I..\src\BSW\Communication\CAN\CanNm
+                       8 ;		-I..\src\BSW\Communication\CAN\CanSM
+                       9 ;		-I..\src\BSW\Communication\CAN\CanTp
+                      10 ;		-I..\src\BSW\Communication\CAN\CanTSyn
+                      11 ;		-I..\src\BSW\Communication\CAN\J1939Dcm
+                      12 ;		-I..\src\BSW\Communication\CAN\J1939Nm
+                      13 ;		-I..\src\BSW\Communication\CAN\J1939Tp
+                      14 ;		-I..\src\BSW\Communication\Common\Com
+                      15 ;		-I..\src\BSW\Communication\Common\Dcm
+                      16 ;		-I..\src\BSW\Communication\Common\NmIf
+                      17 ;		-I..\src\BSW\Communication\Common\PDUR
+                      18 ;		-I..\src\BSW\Communication\Common\SecOC
+                      19 ;		-I..\src\BSW\Communication\Common\Xcp
+                      20 ;		-I..\src\BSW\Config\BSW_Config
+                      21 ;		-I..\src\BSW\Config\BSW_Config\FC7240Fxx
+                      22 ;		-I..\src\BSW\Config\MCAL_Config\include
+                      23 ;		-I..\src\BSW\Crypto\CryInterface -I..\src\BSW\Crypto\CRYPTO
+                      24 ;		-I..\src\BSW\Crypto\CRYPTO\AES -I..\src\BSW\Crypto\CRYPTO\dh
+                      25 ;		-I..\src\BSW\Crypto\CRYPTO\Hash\sha256
+                      26 ;		-I..\src\BSW\Crypto\CRYPTO\MAC\CMAC
+                      27 ;		-I..\src\BSW\Crypto\CRYPTO\RandomGen\CTR_DRBG
+                      28 ;		-I..\src\BSW\Crypto\CRYPTO\RSA -I..\src\BSW\Crypto\CSM
+                      29 ;		-I..\src\BSW\Libraries\Crc -I..\src\BSW\Libraries\E2E
+                      30 ;		-I..\src\BSW\Libraries\IStd -I..\src\BSW\MCAL\Adc\include
+                      31 ;		-I..\src\BSW\MCAL\Base\include
+                      32 ;		-I..\src\BSW\MCAL\Base\include\MemMap
+                      33 ;		-I..\src\BSW\MCAL\Can\include -I..\src\BSW\MCAL\Common\include
+                      34 ;		-I..\src\BSW\MCAL\Dio\include -I..\src\BSW\MCAL\Fee\include
+                      35 ;		-I..\src\BSW\MCAL\Fls\include -I..\src\BSW\MCAL\Gpt\include
+                      36 ;		-I..\src\BSW\MCAL\Icu\include -I..\src\BSW\MCAL\Mcu\include
+                      37 ;		-I..\src\BSW\MCAL\Port\include -I..\src\BSW\MCAL\Pwm\include
+                      38 ;		-I..\src\BSW\MCAL\Rte\include -I..\src\BSW\MCAL\Spi\include
+                      39 ;		-I..\src\BSW\MCAL\TrgSel\include -I..\src\BSW\Memory\EEIf
+                      40 ;		-I..\src\BSW\Memory\MemIf -I..\src\BSW\Memory\NvM
+                      41 ;		-I..\src\BSW\SystemServices\BswM -I..\src\BSW\SystemServices\ComM
+                      42 ;		-I..\src\BSW\SystemServices\Dem -I..\src\BSW\SystemServices\Det
+                      43 ;		-I..\src\BSW\SystemServices\EcuM
+                      44 ;		-I..\src\BSW\SystemServices\RTOS\Extend\inc
+                      45 ;		-I..\src\BSW\SystemServices\RTOS\Kernel\inc
+                      46 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\inc
+                      47 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc
+                      48 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc\ghs
+                      49 ;		-I..\src\BSW\SystemServices\StbM
+                      50 ;		-I..\src\BSW\SystemServices\WdgIf
+
+                                                                      Page 2
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+                      51 ;		-I..\src\BSW\SystemServices\WdgM -I..\src\CommmonInclude
+                      52 ;		-I..\src\CPU -I..\src\RTE\APP -I..\src\RTE\Rte
+                      53 ;		-I..\src\RTE\StaticCode -bsp generic -cpu=cortexm7 -fsingle
+                      54 ;		-fpu=vfpv5_d16 -align8 -littleendian -G -Onone
+                      55 ;		--incorrect_pragma_warnings -Wimplicit-int -Wshadow -Wtrigraphs
+                      56 ;		--unsigned_chars --unsigned_fields --no_commons --ghstd=last
+                      57 ;		--no_exceptions --prototype_errors -keeptempfiles -list
+                      58 ;		-object_dir=z_Build_YJC501X-BASIC\objs
+                      59 ;		-list_dir=z_Build_YJC501X-BASIC/lst -DDEBUG -D__TARGET_USE_FPU
+                      60 ;		-DOS_ENABLE_FPU -DENABLE_I_D_CACHE -preprocess_assembly_files
+                      61 ;		--gnu_asm -dwarf2 -DUART_PRINTF -filetype.c
+                      62 ;		..\src\BSW\Config\BSW_Config\J1939Nm_PBcfg.c -o
+                      63 ;		z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.o
+                      64 ;Source File:   ..\src\BSW\Config\BSW_Config\J1939Nm_PBcfg.c
+                      65 ;Directory:     
+                      66 ;		E:\02_WuHanFD\02_GitLibrary\02_app_basic_git\06_DTF006(DFG)\yjc501-basic
+                      67 ;		-Template\Build
+                      68 ;Compile Date:  Sat Dec 12 01:12:47 2026
+                      69 ;Host OS:       Win64
+                      70 ;Version:       C-ARM 2023.1.4 RELEASE VERSION
+                      71 ;Release:       Compiler v2023.1.4
+                      72 ;Revision Date: Wed Feb 01 11:14:05 2023
+                      73 ;Release Date:  Wed Feb 01 11:00:00 2023
+                      74 ; ecom  -g -w
+                      75 ;nodesNAMEAdress	nodesNAMEAdress	export
+                      76 ;J1939Nm_Config	J1939Nm_Config	export
+                      77 
+                      78 	.section ".rodata","a"
+                      79 	.align	8
+00000000 01           80 J1939Nm_Config::	.data.b	1
+00000001 0001         81 	.data.b	1,0
+00000003 00           82 	.data.b	0
+00000004 00000000*    83 	.data.w	nodesNAMEAdress
+                      84 	.endo	J1939Nm_Config
+00000008 00c00004     85 nodesNAMEAdress::	.data.b	4,0,192,0
+0000000c 580e0219     86 	.data.b	25,2,14,88
+00000010 00000032     87 	.data.b	50,0,0,0
+00000014 00000000     88 	.space	4
+                      89 	.endo	nodesNAMEAdress
+                      90 	.ghsnote info, 29, 3, 640
+                      91 	.text
+                      92 ..bof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CJ1939Nm_PBcfg...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B1C2F0F..0::
+                      93 ..eof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CJ1939Nm_PBcfg...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B1C2F0F..0::
+                      94 	.section	.debug_abbrev		;off: 0
+                      95 .Ldw_abbr_begin:
+                      96 	.section	.debug_str		;off: 0
+                      97 .Ldw_str_begin:
+                      98 	.section	.debug_info		;off: 0
+                      99 .Ldw_begin:
+00000000 0000016e    100 	.data.b	110,1,0,0
+00000004 0002        101 	.data.b	2,0
+00000006 00000000*   102 	.data.w	.Ldw_abbr_begin
+0000000a 04          103 	.data.b	4
+0000000b 01          104 	.data.b	1
+0000000c 00000000*   105 	.data.w	..bof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CJ1939Nm_PBcfg...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B1C2F0F..0
+00000010 00000000*   106 	.data.w	..eof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CJ1939Nm_PBcfg...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B1C2F0F..0
+                     107 	.section	.debug_str		;off: 0
+00000000 735c2e2e    108 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,74,49,57,51,57,78,109,95,80,66,99,102,103,46,99,0
+00000004 425c6372 
+00000008 435c5753 
+0000000c 69666e6f 
+
+                                                                      Page 3
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+00000010 53425c67 
+00000014 6f435f57 
+00000018 6769666e 
+0000001c 39314a5c 
+00000020 6d4e3933 
+00000024 6342505f 
+00000028 632e6766 
+0000002c 00 
+                     109 	.section	.debug_info		;off: 20
+00000014 00000000*   110 	.data.w	.Ldw_str_begin
+                     111 	.section	.debug_str		;off: 45
+0000002d 305c3a45    112 	.data.b	69,58,92,48,50,95,87,117,72,97,110,70,68,92,48,50,95,71,105,116,76,105,98,114,97,114,121,92,48,50,95,97,112,112,95,98,97,115,105,99,95,103,105,116,92,48,54,95,68,84,70,48,48,54,40,68,70,71,41,92
+00000031 75575f32 
+00000035 466e6148 
+00000039 32305c44 
+0000003d 7469475f 
+00000041 7262694c 
+00000045 5c797261 
+00000049 615f3230 
+0000004d 625f7070 
+00000051 63697361 
+00000055 7469675f 
+00000059 5f36305c 
+0000005d 30465444 
+00000061 44283630 
+00000065 5c294746 
+00000069 35636a79    113 	.data.b	121,106,99,53,48,49,45,98,97,115,105,99,32,45,84,101,109,112,108,97,116,101,92,66,117,105,108,100,0
+0000006d 622d3130 
+00000071 63697361 
+00000075 65542d20 
+00000079 616c706d 
+0000007d 425c6574 
+00000081 646c6975 
+00000085 00 
+                     114 	.section	.debug_info		;off: 24
+00000018 00000000*   115 	.data.w	.Ldw_str_begin+45
+                     116 	.section	.debug_str		;off: 134
+00000086 20534847    117 	.data.b	71,72,83,32,67,32,50,48,50,51,46,49,46,52,32,91,100,117,97,108,93,0
+0000008a 30322043 
+0000008e 312e3332 
+00000092 5b20342e 
+00000096 6c617564 
+0000009a 005d 
+                     118 	.section	.debug_info		;off: 28
+0000001c 00000000*   119 	.data.w	.Ldw_str_begin+134
+00000020 0001        120 	.data.b	1,0
+00000022 00000000*   121 	.data.w	.Ldw_line_begin
+00000026 00000000*   122 	.data.w	.Ldw_macinfo_begin
+0000002a 00          123 	.data.b	0
+                     124 
+                     125 	.section	.debug_abbrev		;off: 0
+00000000 01          126 	.data.b	1
+00000001 11          127 	.data.b	17
+00000002 01          128 	.data.b	1
+00000003 0111        129 	.data.b	17,1
+00000005 0112        130 	.data.b	18,1
+00000007 0e03        131 	.data.b	3,14
+00000009 0e1b        132 	.data.b	27,14
+0000000b 0e25        133 	.data.b	37,14
+0000000d 0513        134 	.data.b	19,5
+0000000f 0610        135 	.data.b	16,6
+
+                                                                      Page 4
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+00000011 0643        136 	.data.b	67,6
+00000013 0b42        137 	.data.b	66,11
+00000015 0000        138 	.data.b	0,0
+                     139 
+                     140 	.section	.debug_line		;off: 0
+                     141 .Ldw_line_begin:
+00000000 0000029a    142 	.data.b	154,2,0,0
+00000004 0002        143 	.data.b	2,0
+00000006 00000294    144 	.data.b	148,2,0,0
+0000000a 01          145 	.data.b	1
+0000000b 00          146 	.data.b	0
+0000000c 00          147 	.data.b	0
+0000000d 04          148 	.data.b	4
+0000000e 0a          149 	.data.b	10
+0000000f 010100      150 	.data.b	0,1,1
+00000012 000101      151 	.data.b	1,1,0
+00000015 010000      152 	.data.b	0,0,1
+00000018 00          153 	.data.b	0
+00000019 735c2e2e    154 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,74,49,57,51,57,78,109,95,80,66,99,102,103,46,99,0
+0000001d 425c6372 
+00000021 435c5753 
+00000025 69666e6f 
+00000029 53425c67 
+0000002d 6f435f57 
+00000031 6769666e 
+00000035 39314a5c 
+00000039 6d4e3933 
+0000003d 6342505f 
+00000041 632e6766 
+00000045 00 
+00000046 000000      155 	.data.b	0,0,0
+00000049 735c2e2e    156 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,109,109,117,110,105,99,97,116,105,111,110,92,67,65,78,92,74,49,57,51,57,78,109,92,74,49,57,51,57,78,109,46,104,0
+0000004d 425c6372 
+00000051 435c5753 
+00000055 756d6d6f 
+00000059 6163696e 
+0000005d 6e6f6974 
+00000061 4e41435c 
+00000065 39314a5c 
+00000069 6d4e3933 
+0000006d 39314a5c 
+00000071 6d4e3933 
+00000075 00682e 
+00000078 000000      157 	.data.b	0,0,0
+0000007b 735c2e2e    158 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,74,49,57,51,57,78,109,95,67,102,103,46,104,0
+0000007f 425c6372 
+00000083 435c5753 
+00000087 69666e6f 
+0000008b 53425c67 
+0000008f 6f435f57 
+00000093 6769666e 
+00000097 39314a5c 
+0000009b 6d4e3933 
+0000009f 6766435f 
+000000a3 00682e 
+000000a6 000000      159 	.data.b	0,0,0
+000000a9 735c2e2e    160 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,83,116,100,95,84,121,112,101,115,46,104,0
+000000ad 435c6372 
+000000b1 6d6d6d6f 
+000000b5 6e496e6f 
+000000b9 64756c63 
+
+                                                                      Page 5
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+000000bd 74535c65 
+000000c1 79545f64 
+000000c5 2e736570 
+000000c9 0068 
+000000cb 000000      161 	.data.b	0,0,0
+000000ce 735c2e2e    162 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,80,108,97,116,102,111,114,109,95,84,121,112,101,115,46,104,0
+000000d2 435c6372 
+000000d6 6d6d6d6f 
+000000da 6e496e6f 
+000000de 64756c63 
+000000e2 6c505c65 
+000000e6 6f667461 
+000000ea 545f6d72 
+000000ee 73657079 
+000000f2 00682e 
+000000f5 000000      163 	.data.b	0,0,0
+000000f8 735c2e2e    164 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,46,104,0
+000000fc 435c6372 
+00000100 6d6d6d6f 
+00000104 6e496e6f 
+00000108 64756c63 
+0000010c 6f435c65 
+00000110 6c69706d 
+00000114 682e7265 
+00000118 00 
+00000119 000000      165 	.data.b	0,0,0
+0000011c 735c2e2e    166 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,95,67,102,103,46,104,0
+00000120 435c6372 
+00000124 6d6d6d6f 
+00000128 6e496e6f 
+0000012c 64756c63 
+00000130 6f435c65 
+00000134 6c69706d 
+00000138 435f7265 
+0000013c 682e6766 
+00000140 00 
+00000141 000000      167 	.data.b	0,0,0
+00000144 735c2e2e    168 	.data.b	46,46,92,115,114,99,92,66,83,87,92,77,67,65,76,92,66,97,115,101,92,105,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,68,101,102,105,110,105,116,105,111,110,46,104,0
+00000148 425c6372 
+0000014c 4d5c5753 
+00000150 5c4c4143 
+00000154 65736142 
+00000158 636e695c 
+0000015c 6564756c 
+00000160 6d6f435c 
+00000164 656c6970 
+00000168 66654472 
+0000016c 74696e69 
+00000170 2e6e6f69 
+00000174 0068 
+00000176 000000      169 	.data.b	0,0,0
+00000179 735c2e2e    170 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,109,109,117,110,105,99,97,116,105,111,110,92,67,111,109,109,111,110,92,78,109,73,102,92,78,109,83,116,97,99,107,95,84,121,112,101,115,46,104,0
+0000017d 425c6372 
+00000181 435c5753 
+00000185 756d6d6f 
+00000189 6163696e 
+0000018d 6e6f6974 
+00000191 6d6f435c 
+00000195 5c6e6f6d 
+00000199 66496d4e 
+0000019d 536d4e5c 
+
+                                                                      Page 6
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+000001a1 6b636174 
+000001a5 7079545f 
+000001a9 682e7365 
+000001ad 00 
+000001ae 000000      171 	.data.b	0,0,0
+000001b1 735c2e2e    172 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,109,109,117,110,105,99,97,116,105,111,110,92,67,65,78,92,74,49,57,51,57,78,109,92,74,49,57,51,57,78,109,95,84,121,112,101,115,46,104,0
+000001b5 425c6372 
+000001b9 435c5753 
+000001bd 756d6d6f 
+000001c1 6163696e 
+000001c5 6e6f6974 
+000001c9 4e41435c 
+000001cd 39314a5c 
+000001d1 6d4e3933 
+000001d5 39314a5c 
+000001d9 6d4e3933 
+000001dd 7079545f 
+000001e1 682e7365 
+000001e5 00 
+000001e6 000000      173 	.data.b	0,0,0
+000001e9 735c2e2e    174 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,83,116,97,99,107,95,84,121,112,101,115,46,104,0
+000001ed 435c6372 
+000001f1 6d6d6d6f 
+000001f5 6e496e6f 
+000001f9 64756c63 
+000001fd 6f435c65 
+00000201 6174536d 
+00000205 545f6b63 
+00000209 73657079 
+0000020d 00682e 
+00000210 000000      175 	.data.b	0,0,0
+00000213 735c2e2e    176 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,67,111,109,83,116,97,99,107,95,67,102,103,46,104,0
+00000217 425c6372 
+0000021b 435c5753 
+0000021f 69666e6f 
+00000223 53425c67 
+00000227 6f435f57 
+0000022b 6769666e 
+0000022f 6d6f435c 
+00000233 63617453 
+00000237 66435f6b 
+0000023b 00682e67 
+0000023f 000000      177 	.data.b	0,0,0
+00000242 735c2e2e    178 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,109,109,117,110,105,99,97,116,105,111,110,92,67,65,78,92,74,49,57,51,57,78,109,92,74,49,57,51,57,78,109,95,77,101,109,77,97,112,46,104,0
+00000246 425c6372 
+0000024a 435c5753 
+0000024e 756d6d6f 
+00000252 6163696e 
+00000256 6e6f6974 
+0000025a 4e41435c 
+0000025e 39314a5c 
+00000262 6d4e3933 
+00000266 39314a5c 
+0000026a 6d4e3933 
+0000026e 6d654d5f 
+00000272 2e70614d 
+00000276 0068 
+00000278 000000      179 	.data.b	0,0,0
+0000027b 735c2e2e    180 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,77,101,109,77,97,112,46,104,0
+0000027f 435c6372 
+00000283 6d6d6d6f 
+
+                                                                      Page 7
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+00000287 6e496e6f 
+0000028b 64756c63 
+0000028f 654d5c65 
+00000293 70614d6d 
+00000297 00682e 
+0000029a 000000      181 	.data.b	0,0,0
+0000029d 00          182 	.data.b	0
+                     183 	.section	.debug_macinfo		;off: 0
+                     184 .Ldw_macinfo_begin:
+                     185 	.section	.debug_info		;off: 43
+0000002b 2a          186 	.data.b	42
+                     187 	.section	.debug_str		;off: 156
+0000009c 69736e75    188 	.data.b	117,110,115,105,103,110,101,100,32,99,104,97,114,0
+000000a0 64656e67 
+000000a4 61686320 
+000000a8 0072 
+                     189 	.section	.debug_info		;off: 44
+0000002c 00000000*   190 	.data.w	.Ldw_str_begin+156
+00000030 08          191 	.data.b	8
+00000031 01          192 	.data.b	1
+                     193 
+                     194 	.section	.debug_abbrev		;off: 23
+00000017 2a          195 	.data.b	42
+00000018 24          196 	.data.b	36
+00000019 00          197 	.data.b	0
+0000001a 0e03        198 	.data.b	3,14
+0000001c 0b3e        199 	.data.b	62,11
+0000001e 0b0b        200 	.data.b	11,11
+00000020 0000        201 	.data.b	0,0
+                     202 
+                     203 	.section	.debug_info		;off: 50
+00000032 2a          204 	.data.b	42
+                     205 	.section	.debug_str		;off: 170
+000000aa 69736e75    206 	.data.b	117,110,115,105,103,110,101,100,32,108,111,110,103,32,108,111,110,103,0
+000000ae 64656e67 
+000000b2 6e6f6c20 
+000000b6 6f6c2067 
+000000ba 00676e 
+                     207 	.section	.debug_info		;off: 51
+00000033 00000000*   208 	.data.w	.Ldw_str_begin+170
+00000037 07          209 	.data.b	7
+00000038 08          210 	.data.b	8
+                     211 
+00000039 2a          212 	.data.b	42
+                     213 	.section	.debug_str		;off: 189
+000000bd 00746e69    214 	.data.b	105,110,116,0
+                     215 	.section	.debug_info		;off: 58
+0000003a 00000000*   216 	.data.w	.Ldw_str_begin+189
+0000003e 05          217 	.data.b	5
+0000003f 04          218 	.data.b	4
+                     219 
+00000040 40          220 	.data.b	64
+00000041 00          221 	.data.b	0
+00000042 01          222 	.data.b	1
+00000043 00000000*   223 	.data.w	.Ldw_begin+172
+                     224 
+                     225 	.section	.debug_abbrev		;off: 34
+00000022 40          226 	.data.b	64
+00000023 01          227 	.data.b	1
+00000024 01          228 	.data.b	1
+00000025 0b09        229 	.data.b	9,11
+
+                                                                      Page 8
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+00000027 0f0b        230 	.data.b	11,15
+00000029 1049        231 	.data.b	73,16
+0000002b 0000        232 	.data.b	0,0
+                     233 
+                     234 	.section	.debug_info		;off: 71
+00000047 38          235 	.data.b	56
+00000048 00000000*   236 	.data.w	.Ldw_begin+57
+0000004c 04          237 	.data.b	4
+0000004d 00          238 	.data.b	0
+0000004e 00          239 	.data.b	0
+                     240 
+                     241 	.section	.debug_abbrev		;off: 45
+0000002d 38          242 	.data.b	56
+0000002e 21          243 	.data.b	33
+0000002f 00          244 	.data.b	0
+00000030 1049        245 	.data.b	73,16
+00000032 0f0b        246 	.data.b	11,15
+00000034 0d22        247 	.data.b	34,13
+00000036 0d2f        248 	.data.b	47,13
+00000038 0000        249 	.data.b	0,0
+                     250 
+                     251 	.section	.debug_info		;off: 79
+0000004f 00          252 	.data.b	0
+                     253 
+00000050 40          254 	.data.b	64
+00000051 00          255 	.data.b	0
+00000052 01          256 	.data.b	1
+00000053 00000000*   257 	.data.w	.Ldw_begin+172
+                     258 
+00000057 38          259 	.data.b	56
+00000058 00000000*   260 	.data.w	.Ldw_begin+57
+0000005c 04          261 	.data.b	4
+0000005d 00          262 	.data.b	0
+0000005e 00          263 	.data.b	0
+                     264 
+0000005f 38          265 	.data.b	56
+00000060 00000000*   266 	.data.w	.Ldw_begin+57
+00000064 04          267 	.data.b	4
+00000065 00          268 	.data.b	0
+00000066 00          269 	.data.b	0
+                     270 
+00000067 00          271 	.data.b	0
+                     272 
+00000068 40          273 	.data.b	64
+00000069 00          274 	.data.b	0
+0000006a 01          275 	.data.b	1
+0000006b 00000000*   276 	.data.w	.Ldw_begin+172
+                     277 
+0000006f 38          278 	.data.b	56
+00000070 00000000*   279 	.data.w	.Ldw_begin+57
+00000074 04          280 	.data.b	4
+00000075 00          281 	.data.b	0
+00000076 00          282 	.data.b	0
+                     283 
+00000077 00          284 	.data.b	0
+                     285 
+00000078 2f          286 	.data.b	47
+00000079 00000000*   287 	.data.w	.Ldw_begin+250
+                     288 
+                     289 	.section	.debug_abbrev		;off: 58
+0000003a 2f          290 	.data.b	47
+
+                                                                      Page 9
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+0000003b 26          291 	.data.b	38
+0000003c 00          292 	.data.b	0
+0000003d 1049        293 	.data.b	73,16
+0000003f 0000        294 	.data.b	0,0
+                     295 
+                     296 	.section	.debug_info		;off: 125
+0000007d 35          297 	.data.b	53
+0000007e 00000000*   298 	.data.w	.Ldw_begin+120
+                     299 
+                     300 	.section	.debug_abbrev		;off: 65
+00000041 35          301 	.data.b	53
+00000042 0f          302 	.data.b	15
+00000043 00          303 	.data.b	0
+00000044 1049        304 	.data.b	73,16
+00000046 0000        305 	.data.b	0,0
+                     306 
+                     307 	.section	.debug_info		;off: 130
+00000082 2f          308 	.data.b	47
+00000083 00000000*   309 	.data.w	.Ldw_begin+125
+                     310 
+00000087 40          311 	.data.b	64
+00000088 00          312 	.data.b	0
+00000089 04          313 	.data.b	4
+0000008a 00000000*   314 	.data.w	.Ldw_begin+130
+                     315 
+0000008e 38          316 	.data.b	56
+0000008f 00000000*   317 	.data.w	.Ldw_begin+57
+00000093 04          318 	.data.b	4
+00000094 00          319 	.data.b	0
+00000095 00          320 	.data.b	0
+                     321 
+00000096 00          322 	.data.b	0
+                     323 
+00000097 40          324 	.data.b	64
+00000098 00          325 	.data.b	0
+00000099 10          326 	.data.b	16
+0000009a 00000000*   327 	.data.w	.Ldw_begin+120
+                     328 
+0000009e 38          329 	.data.b	56
+0000009f 00000000*   330 	.data.w	.Ldw_begin+57
+000000a3 04          331 	.data.b	4
+000000a4 00          332 	.data.b	0
+000000a5 00          333 	.data.b	0
+                     334 
+000000a6 00          335 	.data.b	0
+                     336 
+000000a7 2f          337 	.data.b	47
+000000a8 00000000*   338 	.data.w	.Ldw_begin+317
+                     339 
+000000ac 2d          340 	.data.b	45
+                     341 	.section	.debug_str		;off: 193
+000000c1 6c6f6f62    342 	.data.b	98,111,111,108,101,97,110,0
+000000c5 006e6165 
+                     343 	.section	.debug_info		;off: 173
+000000ad 00000000*   344 	.data.w	.Ldw_str_begin+193
+000000b1 02ab        345 	.data.b	171,2
+000000b3 17          346 	.data.b	23
+000000b4 05          347 	.data.b	5
+000000b5 00000000*   348 	.data.w	.Ldw_begin+43
+                     349 
+                     350 	.section	.debug_abbrev		;off: 72
+
+                                                                      Page 10
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+00000048 2d          351 	.data.b	45
+00000049 16          352 	.data.b	22
+0000004a 00          353 	.data.b	0
+0000004b 0e03        354 	.data.b	3,14
+0000004d 0f3b        355 	.data.b	59,15
+0000004f 0f39        356 	.data.b	57,15
+00000051 0f3a        357 	.data.b	58,15
+00000053 1049        358 	.data.b	73,16
+00000055 0000        359 	.data.b	0,0
+                     360 
+                     361 	.section	.debug_info		;off: 185
+000000b9 2d          362 	.data.b	45
+                     363 	.section	.debug_str		;off: 201
+000000c9 746e6975    364 	.data.b	117,105,110,116,56,0
+000000cd 0038 
+                     365 	.section	.debug_info		;off: 186
+000000ba 00000000*   366 	.data.w	.Ldw_str_begin+201
+000000be 02b2        367 	.data.b	178,2
+000000c0 17          368 	.data.b	23
+000000c1 05          369 	.data.b	5
+000000c2 00000000*   370 	.data.w	.Ldw_begin+43
+                     371 
+000000c6 2d          372 	.data.b	45
+                     373 	.section	.debug_str		;off: 207
+000000cf 746e6975    374 	.data.b	117,105,110,116,54,52,0
+000000d3 003436 
+                     375 	.section	.debug_info		;off: 199
+000000c7 00000000*   376 	.data.w	.Ldw_str_begin+207
+000000cb 02c7        377 	.data.b	199,2
+000000cd 1c          378 	.data.b	28
+000000ce 05          379 	.data.b	5
+000000cf 00000000*   380 	.data.w	.Ldw_begin+50
+                     381 
+000000d3 47          382 	.data.b	71
+000000d4 44          383 	.data.b	68
+000000d5 01          384 	.data.b	1
+000000d6 0a          385 	.data.b	10
+000000d7 10          386 	.data.b	16
+000000d8 01          387 	.data.b	1
+                     388 
+                     389 	.section	.debug_abbrev		;off: 87
+00000057 47          390 	.data.b	71
+00000058 13          391 	.data.b	19
+00000059 01          392 	.data.b	1
+0000005a 0f3b        393 	.data.b	59,15
+0000005c 0f39        394 	.data.b	57,15
+0000005e 0f3a        395 	.data.b	58,15
+00000060 0f0b        396 	.data.b	11,15
+00000062 0b32        397 	.data.b	50,11
+00000064 0000        398 	.data.b	0,0
+                     399 
+                     400 	.section	.debug_info		;off: 217
+000000d9 28          401 	.data.b	40
+                     402 	.section	.debug_str		;off: 214
+000000d6 65646f6e    403 	.data.b	110,111,100,101,78,65,77,69,0
+000000da 454d414e 
+000000de 00 
+                     404 	.section	.debug_info		;off: 218
+000000da 00000000*   405 	.data.w	.Ldw_str_begin+214
+000000de 51          406 	.data.b	81
+000000df 0c          407 	.data.b	12
+
+                                                                      Page 11
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+000000e0 0a          408 	.data.b	10
+000000e1 00000000*   409 	.data.w	.Ldw_begin+198
+000000e5 2302        410 	.data.b	2,35
+000000e7 00          411 	.data.b	0
+000000e8 01          412 	.data.b	1
+                     413 
+                     414 	.section	.debug_abbrev		;off: 102
+00000066 28          415 	.data.b	40
+00000067 0d          416 	.data.b	13
+00000068 00          417 	.data.b	0
+00000069 0e03        418 	.data.b	3,14
+0000006b 0f3b        419 	.data.b	59,15
+0000006d 0f39        420 	.data.b	57,15
+0000006f 0f3a        421 	.data.b	58,15
+00000071 1049        422 	.data.b	73,16
+00000073 0a38        423 	.data.b	56,10
+00000075 0b32        424 	.data.b	50,11
+00000077 0000        425 	.data.b	0,0
+                     426 
+                     427 	.section	.debug_info		;off: 233
+000000e9 28          428 	.data.b	40
+                     429 	.section	.debug_str		;off: 223
+000000df 66657270    430 	.data.b	112,114,101,102,101,114,114,101,100,65,100,100,114,101,115,115,0
+000000e3 65727265 
+000000e7 64644164 
+000000eb 73736572 
+000000ef 00 
+                     431 	.section	.debug_info		;off: 234
+000000ea 00000000*   432 	.data.w	.Ldw_str_begin+223
+000000ee 52          433 	.data.b	82
+000000ef 0b          434 	.data.b	11
+000000f0 0a          435 	.data.b	10
+000000f1 00000000*   436 	.data.w	.Ldw_begin+185
+000000f5 2302        437 	.data.b	2,35
+000000f7 08          438 	.data.b	8
+000000f8 01          439 	.data.b	1
+                     440 
+000000f9 00          441 	.data.b	0
+                     442 
+000000fa 2d          443 	.data.b	45
+                     444 	.section	.debug_str		;off: 240
+000000f0 3339314a    445 	.data.b	74,49,57,51,57,78,109,95,78,111,100,101,78,65,77,69,65,100,114,101,115,115,80,66,99,102,103,84,121,112,101,0
+000000f4 5f6d4e39 
+000000f8 65646f4e 
+000000fc 454d414e 
+00000100 65726441 
+00000104 42507373 
+00000108 54676663 
+0000010c 00657079 
+                     446 	.section	.debug_info		;off: 251
+000000fb 00000000*   447 	.data.w	.Ldw_str_begin+240
+000000ff 53          448 	.data.b	83
+00000100 03          449 	.data.b	3
+00000101 0a          450 	.data.b	10
+00000102 00000000*   451 	.data.w	.Ldw_begin+211
+                     452 
+00000106 47          453 	.data.b	71
+00000107 59          454 	.data.b	89
+00000108 01          455 	.data.b	1
+00000109 0a          456 	.data.b	10
+0000010a 08          457 	.data.b	8
+
+                                                                      Page 12
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+0000010b 01          458 	.data.b	1
+                     459 
+0000010c 28          460 	.data.b	40
+                     461 	.section	.debug_str		;off: 272
+00000110 65646f6e    462 	.data.b	110,111,100,101,67,104,110,108,85,115,101,100,0
+00000114 6c6e6843 
+00000118 64657355 
+0000011c 00 
+                     463 	.section	.debug_info		;off: 269
+0000010d 00000000*   464 	.data.w	.Ldw_str_begin+272
+00000111 5c          465 	.data.b	92
+00000112 0d          466 	.data.b	13
+00000113 0a          467 	.data.b	10
+00000114 00000000*   468 	.data.w	.Ldw_begin+80
+00000118 2302        469 	.data.b	2,35
+0000011a 00          470 	.data.b	0
+0000011b 01          471 	.data.b	1
+                     472 
+0000011c 28          473 	.data.b	40
+                     474 	.section	.debug_str		;off: 285
+0000011d 556e6863    475 	.data.b	99,104,110,85,115,101,65,100,100,114,65,114,98,105,116,114,97,116,105,111,110,0
+00000121 64416573 
+00000125 72417264 
+00000129 72746962 
+0000012d 6f697461 
+00000131 006e 
+                     476 	.section	.debug_info		;off: 285
+0000011d 00000000*   477 	.data.w	.Ldw_str_begin+285
+00000121 5e          478 	.data.b	94
+00000122 0d          479 	.data.b	13
+00000123 0a          480 	.data.b	10
+00000124 00000000*   481 	.data.w	.Ldw_begin+104
+00000128 2302        482 	.data.b	2,35
+0000012a 01          483 	.data.b	1
+0000012b 01          484 	.data.b	1
+                     485 
+0000012c 28          486 	.data.b	40
+                     487 	.section	.debug_str		;off: 307
+00000133 646f4e70    488 	.data.b	112,78,111,100,101,115,78,65,77,69,65,100,114,101,115,115,0
+00000137 414e7365 
+0000013b 6441454d 
+0000013f 73736572 
+00000143 00 
+                     489 	.section	.debug_info		;off: 301
+0000012d 00000000*   490 	.data.w	.Ldw_str_begin+307
+00000131 60          491 	.data.b	96
+00000132 05          492 	.data.b	5
+00000133 0a          493 	.data.b	10
+00000134 00000000*   494 	.data.w	.Ldw_begin+135
+00000138 2302        495 	.data.b	2,35
+0000013a 04          496 	.data.b	4
+0000013b 01          497 	.data.b	1
+                     498 
+0000013c 00          499 	.data.b	0
+                     500 
+0000013d 2d          501 	.data.b	45
+                     502 	.section	.debug_str		;off: 324
+00000144 3339314a    503 	.data.b	74,49,57,51,57,78,109,95,67,111,110,102,105,103,84,121,112,101,0
+00000148 5f6d4e39 
+0000014c 666e6f43 
+00000150 79546769 
+
+                                                                      Page 13
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+00000154 006570 
+                     504 	.section	.debug_info		;off: 318
+0000013e 00000000*   505 	.data.w	.Ldw_str_begin+324
+00000142 61          506 	.data.b	97
+00000143 03          507 	.data.b	3
+00000144 0a          508 	.data.b	10
+00000145 00000000*   509 	.data.w	.Ldw_begin+262
+                     510 
+00000149 06          511 	.data.b	6
+                     512 	.section	.debug_str		;off: 343
+00000157 65646f6e    513 	.data.b	110,111,100,101,115,78,65,77,69,65,100,114,101,115,115,0
+0000015b 4d414e73 
+0000015f 72644145 
+00000163 00737365 
+                     514 	.section	.debug_info		;off: 330
+0000014a 00000000*   515 	.data.w	.Ldw_str_begin+343
+0000014e 26          516 	.data.b	38
+0000014f 01          517 	.data.b	1
+00000150 01          518 	.data.b	1
+00000151 00000000*   519 	.data.w	.Ldw_begin+151
+00000155 01          520 	.data.b	1
+00000156 00          521 	.data.b	0
+00000157 05          522 	.data.b	5
+00000158 03          523 	.data.b	3
+00000159 00000000*   524 	.data.w	nodesNAMEAdress
+                     525 
+                     526 	.section	.debug_abbrev		;off: 121
+00000079 06          527 	.data.b	6
+0000007a 34          528 	.data.b	52
+0000007b 00          529 	.data.b	0
+0000007c 0e03        530 	.data.b	3,14
+0000007e 0f3b        531 	.data.b	59,15
+00000080 0f39        532 	.data.b	57,15
+00000082 0f3a        533 	.data.b	58,15
+00000084 1049        534 	.data.b	73,16
+00000086 0c3f        535 	.data.b	63,12
+00000088 0c3c        536 	.data.b	60,12
+0000008a 0a02        537 	.data.b	2,10
+0000008c 0000        538 	.data.b	0,0
+                     539 
+                     540 	.section	.debug_info		;off: 349
+0000015d 06          541 	.data.b	6
+                     542 	.section	.debug_str		;off: 359
+00000167 3339314a    543 	.data.b	74,49,57,51,57,78,109,95,67,111,110,102,105,103,0
+0000016b 5f6d4e39 
+0000016f 666e6f43 
+00000173 006769 
+                     544 	.section	.debug_info		;off: 350
+0000015e 00000000*   545 	.data.w	.Ldw_str_begin+359
+00000162 37          546 	.data.b	55
+00000163 01          547 	.data.b	1
+00000164 01          548 	.data.b	1
+00000165 00000000*   549 	.data.w	.Ldw_begin+167
+00000169 01          550 	.data.b	1
+0000016a 00          551 	.data.b	0
+0000016b 05          552 	.data.b	5
+0000016c 03          553 	.data.b	3
+0000016d 00000000*   554 	.data.w	J1939Nm_Config
+                     555 
+00000171 00          556 	.data.b	0
+                     557 
+
+                                                                      Page 14
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+                     558 	.section	.debug_macinfo		;off: 0
+00000000 01          559 	.data.b	1
+00000001 00          560 	.data.b	0
+00000002 68675f5f    561 	.data.b	95,95,103,104,115,95,95,32,49,0
+00000006 205f5f73 
+0000000a 0031 
+0000000c 03          562 	.data.b	3
+0000000d 00          563 	.data.b	0
+0000000e 01          564 	.data.b	1
+0000000f 03          565 	.data.b	3
+00000010 1c          566 	.data.b	28
+00000011 02          567 	.data.b	2
+00000012 03          568 	.data.b	3
+00000013 3d          569 	.data.b	61
+00000014 03          570 	.data.b	3
+00000015 03          571 	.data.b	3
+00000016 22          572 	.data.b	34
+00000017 04          573 	.data.b	4
+00000018 03          574 	.data.b	3
+00000019 1d          575 	.data.b	29
+0000001a 05          576 	.data.b	5
+0000001b 03          577 	.data.b	3
+0000001c 2a          578 	.data.b	42
+0000001d 06          579 	.data.b	6
+0000001e 03          580 	.data.b	3
+0000001f 1b          581 	.data.b	27
+00000020 07          582 	.data.b	7
+00000021 04          583 	.data.b	4
+00000022 03          584 	.data.b	3
+00000023 1c          585 	.data.b	28
+00000024 08          586 	.data.b	8
+00000025 04          587 	.data.b	4
+00000026 01          588 	.data.b	1
+00000027 44          589 	.data.b	68
+00000028 4f495f5f    590 	.data.b	95,95,73,79,32,118,111,108,97,116,105,108,101,0
+0000002c 6c6f7620 
+00000030 6c697461 
+00000034 0065 
+00000036 01          591 	.data.b	1
+00000037 6e          592 	.data.b	110
+00000038 434e5546    593 	.data.b	70,85,78,67,40,114,101,116,116,121,112,101,44,109,101,109,99,108,97,115,115,41,32,114,101,116,116,121,112,101,0
+0000003c 74657228 
+00000040 65707974 
+00000044 6d656d2c 
+00000048 73616c63 
+0000004c 72202973 
+00000050 79747465 
+00000054 006570 
+00000057 01          594 	.data.b	1
+00000058 0180        595 	.data.b	128,1
+0000005a 41563250    596 	.data.b	80,50,86,65,82,40,112,116,114,116,121,112,101,44,109,101,109,99,108,97,115,115,44,112,116,114,99,108,97,115,115,41,32,112,116,114,116,121,112,101,32,42,0
+0000005e 74702852 
+00000062 70797472 
+00000066 656d2c65 
+0000006a 616c636d 
+0000006e 702c7373 
+00000072 6c637274 
+00000076 29737361 
+0000007a 72747020 
+0000007e 65707974 
+00000082 002a20 
+
+                                                                      Page 15
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+00000085 01          597 	.data.b	1
+00000086 018c        598 	.data.b	140,1
+00000088 4f433250    599 	.data.b	80,50,67,79,78,83,84,40,112,116,114,116,121,112,101,44,109,101,109,99,108,97,115,115,44,112,116,114,99,108,97,115,115,41,32,99,111,110,115,116,32,112,116,114,116,121,112,101,32,42,0
+0000008c 2854534e 
+00000090 74727470 
+00000094 2c657079 
+00000098 636d656d 
+0000009c 7373616c 
+000000a0 7274702c 
+000000a4 73616c63 
+000000a8 63202973 
+000000ac 74736e6f 
+000000b0 72747020 
+000000b4 65707974 
+000000b8 002a20 
+000000bb 01          600 	.data.b	1
+000000bc 019c        601 	.data.b	156,1
+000000be 534e4f43    602 	.data.b	67,79,78,83,84,80,50,67,79,78,83,84,40,112,116,114,116,121,112,101,44,109,101,109,99,108,97,115,115,44,112,116,114,99,108,97,115,115,41,32,99,111,110,115,116,32,112,116,114,116,121,112,101,32,42,99,111,110,115,116
+000000c2 43325054 
+000000c6 54534e4f 
+000000ca 72747028 
+000000ce 65707974 
+000000d2 6d656d2c 
+000000d6 73616c63 
+000000da 74702c73 
+000000de 616c6372 
+000000e2 20297373 
+000000e6 736e6f63 
+000000ea 74702074 
+000000ee 70797472 
+000000f2 632a2065 
+000000f6 74736e6f 
+000000fa 00          603 	.data.b	0
+000000fb 01          604 	.data.b	1
+000000fc 01b8        605 	.data.b	184,1
+000000fe 534e4f43    606 	.data.b	67,79,78,83,84,40,116,121,112,101,44,109,101,109,99,108,97,115,115,41,32,99,111,110,115,116,32,116,121,112,101,0
+00000102 79742854 
+00000106 6d2c6570 
+0000010a 6c636d65 
+0000010e 29737361 
+00000112 6e6f6320 
+00000116 74207473 
+0000011a 00657079 
+0000011e 04          607 	.data.b	4
+0000011f 01          608 	.data.b	1
+00000120 53          609 	.data.b	83
+00000121 5f555043    610 	.data.b	67,80,85,95,84,89,80,69,95,51,50,32,51,50,0
+00000125 45505954 
+00000129 2032335f 
+0000012d 003233 
+00000130 01          611 	.data.b	1
+00000131 59          612 	.data.b	89
+00000132 5f555043    613 	.data.b	67,80,85,95,84,89,80,69,95,54,52,32,54,52,0
+00000136 45505954 
+0000013a 2034365f 
+0000013e 003436 
+00000141 01          614 	.data.b	1
+00000142 77          615 	.data.b	119
+00000143 5f555043    616 	.data.b	67,80,85,95,84,89,80,69,32,40,67,80,85,95,84,89,80,69,95,51,50,41,0
+00000147 45505954 
+0000014b 50432820 
+
+                                                                      Page 16
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+0000014f 59545f55 
+00000153 335f4550 
+00000157 002932 
+0000015a 01          617 	.data.b	1
+0000015b 018a        618 	.data.b	138,1
+0000015d 45555254    619 	.data.b	84,82,85,69,32,49,85,0
+00000161 00553120 
+00000165 04          620 	.data.b	4
+00000166 01          621 	.data.b	1
+00000167 38          622 	.data.b	56
+00000168 5f445453    623 	.data.b	83,84,68,95,79,78,32,40,49,41,0
+0000016c 28204e4f 
+00000170 002931 
+00000173 01          624 	.data.b	1
+00000174 39          625 	.data.b	57
+00000175 5f445453    626 	.data.b	83,84,68,95,79,70,70,32,40,48,41,0
+00000179 2046464f 
+0000017d 00293028 
+00000181 04          627 	.data.b	4
+00000182 01          628 	.data.b	1
+00000183 3f          629 	.data.b	63
+00000184 3339314a    630 	.data.b	74,49,57,51,57,78,77,95,65,83,83,79,67,73,65,84,69,68,95,87,73,84,72,95,74,49,57,51,57,82,77,32,83,84,68,95,79,70,70,0
+00000188 5f4d4e39 
+0000018c 4f535341 
+00000190 54414943 
+00000194 575f4445 
+00000198 5f485449 
+0000019c 3339314a 
+000001a0 204d5239 
+000001a4 5f445453 
+000001a8 0046464f 
+000001ac 01          631 	.data.b	1
+000001ad 42          632 	.data.b	66
+000001ae 3339314a    633 	.data.b	74,49,57,51,57,78,77,95,68,69,86,95,69,82,82,79,82,95,68,69,84,69,67,84,32,83,84,68,95,79,78,0
+000001b2 5f4d4e39 
+000001b6 5f564544 
+000001ba 4f525245 
+000001be 45445f52 
+000001c2 54434554 
+000001c6 44545320 
+000001ca 004e4f5f 
+000001ce 01          634 	.data.b	1
+000001cf 45          635 	.data.b	69
+000001d0 3339314a    636 	.data.b	74,49,57,51,57,78,77,95,86,69,82,83,73,79,78,73,78,70,79,95,65,80,73,32,83,84,68,95,79,70,70,0
+000001d4 5f4d4e39 
+000001d8 53524556 
+000001dc 494e4f49 
+000001e0 5f4f464e 
+000001e4 20495041 
+000001e8 5f445453 
+000001ec 0046464f 
+000001f0 01          637 	.data.b	1
+000001f1 4c          638 	.data.b	76
+000001f2 3339314a    639 	.data.b	74,49,57,51,57,78,77,95,67,72,65,78,78,69,76,95,78,85,77,66,69,82,95,77,65,88,32,49,117,0
+000001f6 5f4d4e39 
+000001fa 4e414843 
+000001fe 5f4c454e 
+00000202 424d554e 
+00000206 4d5f5245 
+0000020a 31205841 
+0000020e 0075 
+
+                                                                      Page 17
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+00000210 01          640 	.data.b	1
+00000211 53          641 	.data.b	83
+00000212 3339314a    642 	.data.b	74,49,57,51,57,78,77,95,78,79,68,69,95,78,85,77,66,69,82,95,77,65,88,32,49,117,0
+00000216 5f4d4e39 
+0000021a 45444f4e 
+0000021e 4d554e5f 
+00000222 5f524542 
+00000226 2058414d 
+0000022a 007531 
+0000022d 04          643 	.data.b	4
+0000022e 03          644 	.data.b	3
+0000022f 3e          645 	.data.b	62
+00000230 09          646 	.data.b	9
+00000231 04          647 	.data.b	4
+00000232 03          648 	.data.b	3
+00000233 3f          649 	.data.b	63
+00000234 0a          650 	.data.b	10
+00000235 03          651 	.data.b	3
+00000236 1f          652 	.data.b	31
+00000237 0b          653 	.data.b	11
+00000238 03          654 	.data.b	3
+00000239 09          655 	.data.b	9
+0000023a 0c          656 	.data.b	12
+0000023b 04          657 	.data.b	4
+0000023c 04          658 	.data.b	4
+0000023d 04          659 	.data.b	4
+0000023e 04          660 	.data.b	4
+0000023f 01          661 	.data.b	1
+00000240 22          662 	.data.b	34
+00000241 3339314a    663 	.data.b	74,49,57,51,57,78,77,95,83,84,65,82,84,95,83,69,67,95,67,79,78,83,84,95,80,66,67,70,71,95,85,78,83,80,69,67,73,70,73,69,68,32,0
+00000245 5f4d4e39 
+00000249 52415453 
+0000024d 45535f54 
+00000251 4f435f43 
+00000255 5f54534e 
+00000259 46434250 
+0000025d 4e555f47 
+00000261 43455053 
+00000265 45494649 
+00000269 002044 
+0000026c 03          664 	.data.b	3
+0000026d 23          665 	.data.b	35
+0000026e 0d          666 	.data.b	13
+0000026f 01          667 	.data.b	1
+00000270 25          668 	.data.b	37
+00000271 4d4d454d    669 	.data.b	77,69,77,77,65,80,95,69,82,82,79,82,32,0
+00000275 455f5041 
+00000279 524f5252 
+0000027d 0020 
+0000027f 01          670 	.data.b	1
+00000280 01c6        671 	.data.b	198,1
+00000282 4d4d454d    672 	.data.b	77,69,77,77,65,80,95,69,82,82,79,82,95,83,69,67,95,78,79,95,77,65,84,67,72,32,0
+00000286 455f5041 
+0000028a 524f5252 
+0000028e 4345535f 
+00000292 5f4f4e5f 
+00000296 4354414d 
+0000029a 002048 
+0000029d 01          673 	.data.b	1
+0000029e 01ca        674 	.data.b	202,1
+000002a0 3339314a    675 	.data.b	74,49,57,51,57,78,77,95,83,84,65,82,84,95,83,69,67,95,67,79,78,83,84,95,80,66,67,70,71,95,85,78,83,80,69,67,73,70,73,69,68,95,78,79,95,77,65,84,67,72,32,0
+
+                                                                      Page 18
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+000002a4 5f4d4e39 
+000002a8 52415453 
+000002ac 45535f54 
+000002b0 4f435f43 
+000002b4 5f54534e 
+000002b8 46434250 
+000002bc 4e555f47 
+000002c0 43455053 
+000002c4 45494649 
+000002c8 4f4e5f44 
+000002cc 54414d5f 
+000002d0 00204843 
+000002d4 01          676 	.data.b	1
+000002d5 01cb        677 	.data.b	203,1
+000002d7 52415453    678 	.data.b	83,84,65,82,84,95,83,69,67,95,67,79,78,83,84,95,80,66,67,70,71,95,85,78,83,80,69,67,73,70,73,69,68,32,0
+000002db 45535f54 
+000002df 4f435f43 
+000002e3 5f54534e 
+000002e7 46434250 
+000002eb 4e555f47 
+000002ef 43455053 
+000002f3 45494649 
+000002f7 002044 
+000002fa 03          679 	.data.b	3
+000002fb 038f        680 	.data.b	143,3
+000002fd 0e          681 	.data.b	14
+000002fe 04          682 	.data.b	4
+000002ff 04          683 	.data.b	4
+00000300 01          684 	.data.b	1
+00000301 49          685 	.data.b	73
+00000302 3339314a    686 	.data.b	74,49,57,51,57,78,77,95,83,84,79,80,95,83,69,67,95,67,79,78,83,84,95,80,66,67,70,71,95,85,78,83,80,69,67,73,70,73,69,68,32,0
+00000306 5f4d4e39 
+0000030a 504f5453 
+0000030e 4345535f 
+00000312 4e4f435f 
+00000316 505f5453 
+0000031a 47464342 
+0000031e 534e555f 
+00000322 49434550 
+00000326 44454946 
+0000032a 0020 
+0000032c 03          687 	.data.b	3
+0000032d 4a          688 	.data.b	74
+0000032e 0d          689 	.data.b	13
+0000032f 01          690 	.data.b	1
+00000330 25          691 	.data.b	37
+00000331 4d4d454d    692 	.data.b	77,69,77,77,65,80,95,69,82,82,79,82,32,0
+00000335 455f5041 
+00000339 524f5252 
+0000033d 0020 
+0000033f 01          693 	.data.b	1
+00000340 01d8        694 	.data.b	216,1
+00000342 504f5453    695 	.data.b	83,84,79,80,95,83,69,67,95,67,79,78,83,84,95,80,66,67,70,71,95,85,78,83,80,69,67,73,70,73,69,68,32,0
+00000346 4345535f 
+0000034a 4e4f435f 
+0000034e 505f5453 
+00000352 47464342 
+00000356 534e555f 
+0000035a 49434550 
+0000035e 44454946 
+00000362 0020 
+
+                                                                      Page 19
+                                                              z_Build_YJC501X-BASIC\output\J1939Nm_PBcfg.s
+00000364 03          696 	.data.b	3
+00000365 038f        697 	.data.b	143,3
+00000367 0e          698 	.data.b	14
+00000368 04          699 	.data.b	4
+00000369 04          700 	.data.b	4
+0000036a 04          701 	.data.b	4
+0000036b 00          702 	.data.b	0
+                     703 	.section	.debug_abbrev		;off: 142
+0000008e 00          704 	.data.b	0

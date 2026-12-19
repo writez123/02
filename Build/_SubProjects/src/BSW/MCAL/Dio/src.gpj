@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\Dio\src\Dio.c
+..\..\..\..\..\..\src\BSW\MCAL\Dio\src\Dio_Hw.c

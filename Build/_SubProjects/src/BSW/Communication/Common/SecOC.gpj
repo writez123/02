@@ -1,0 +1,3 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\Communication\Common\SecOC\SecOC.c

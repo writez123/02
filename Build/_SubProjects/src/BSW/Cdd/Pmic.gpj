@@ -1,0 +1,3 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\src\BSW\Cdd\Pmic\pmic.c

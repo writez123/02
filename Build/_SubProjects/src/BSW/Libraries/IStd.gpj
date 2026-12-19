@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\src\BSW\Libraries\IStd\ilib_mem.c
+..\..\..\..\..\src\BSW\Libraries\IStd\ilib_memheap.c

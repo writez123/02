@@ -1,0 +1,463 @@
+/**
+ * COPYRIGHT
+ * ---------------------------------------------------------------------------------------------------------------------
+ * Copyright (c) iSOFT INFRASTRUCTURE SOFTWARE CO., LTD. This software is proprietary to
+ * iSOFT INFRASTRUCTURE SOFTWARE CO., LTD., and all rights are reserved by iSOFT INFRASTRUCTURE SOFTWARE CO., LTD.
+ * Without the express written permission of the company, no organization or individual may copy, install, trial,
+ * distribute, or reverse engineer this software. For terms of use and further details, please refer to the End User
+ * License Agreement (EULA) or contact us business@i-soft.com.cn for more assistance.
+ *
+ * This file contains code from iSoft, which is licensed under the LGPL-2.1. However, due to a special exception,
+ * you are not required to comply with the provisions of section 6a of LGPL-2.1. Specifically, you may distribute
+ * your software, including this file, under terms of your choice, including proprietary licenses, without needing to
+ * provide the source code or object code as specified in section 6a. For more details, please refer to the project's
+ * LICENSE and EXCEPTION files and the specific exception statement.
+ * ---------------------------------------------------------------------------------------------------------------------
+ * FILE DESCRIPTION
+ * ---------------------------------------------------------------------------------------------------------------------
+ * @MCU               : FC7240F2MDS
+ * @file              : Rte_Cbk.c
+ * @license           : 
+ * @licenseExpiryDate : 
+ * @date              : 2026-11-02 17:43:58
+ * @customer          : iSoft
+ * @description       : Callback source file
+ * @toolVersion       : 2.2.0.3
+ **********************************************************************************************************************/
+/*******************************************************************************
+**                      Include Section                                       **
+*******************************************************************************/
+#include "Rte_Cbk.h"
+/*******************************************************************************
+**                      Private Variable                                     **
+*******************************************************************************/
+#define RTE_START_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+static const EPS_SG_EPS_Private_EPS2_Private_idt Rte_EPS_SG_EPS_Private_EPS2_Private_SG_EPS_Private_EPS2_Private_0_DEFAULT_Timeout = {0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0};
+#define RTE_STOP_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+#define RTE_START_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+static const EPS_SG_SignalGroup_ACU_YRS_119_idt Rte_EPS_SG_SignalGroup_ACU_YRS_119_SG_SignalGroup_ACU_YRS_119_0_DEFAULT_Timeout = {0,0,0,0};
+#define RTE_STOP_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+#define RTE_START_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+static const EPS_SG_SignalGroup_ESC2_idt Rte_EPS_SG_SignalGroup_ESC2_SG_SignalGroup_ESC2_0_DEFAULT_Timeout = {0,0,0,0};
+#define RTE_STOP_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+#define RTE_START_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+static const EPS_SG_SignalGroup_ESC_WheelSpd_idt Rte_EPS_SG_SignalGroup_ESC_WheelSpd_SG_SignalGroup_ESC_WheelSpd_0_DEFAULT_Timeout = {0,0,0,0,0,0};
+#define RTE_STOP_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+#define RTE_START_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+static const EPS_SG_SignalGroup_HAD_EPS1_idt Rte_EPS_SG_SignalGroup_HAD_EPS1_SG_SignalGroup_HAD_EPS1_0_DEFAULT_Timeout = {0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0};
+#define RTE_STOP_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+#define RTE_START_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+static const EPS_SG_SignalGroup_IBCM3_idt Rte_EPS_SG_SignalGroup_IBCM3_SG_SignalGroup_IBCM3_0_DEFAULT_Timeout = {0};
+#define RTE_STOP_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+#define RTE_START_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+static const EPS_SG_SignalGroup_IC1_idt Rte_EPS_SG_SignalGroup_IC1_SG_SignalGroup_IC1_0_DEFAULT_Timeout = {0};
+#define RTE_STOP_SEC_CONST_UNSPECIFIED
+#include "Rte_MemMap.h"
+
+/*******************************************************************************
+**                      External Variable                                     **
+*******************************************************************************/
+extern Rte_StateType Rte_State;
+
+extern Std_ReturnType Rte_CtApActDmp_PpAppIfOutPut_AppIf_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApActDmp_PpAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CtApActDmp_PpAppIfOutPut_AppIf_SteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApActDmp_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtApActDmp_PpDMSOutput_DMS_StyleSelect_u8p0_status;
+extern Std_ReturnType Rte_CtApActDmp_PpLacCalOutput_LacCal_ActiveDampingFactor_u16p10_status;
+extern Std_ReturnType Rte_CtApActDmp_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CtApActRet_PpAppIfOutPut_AppIf_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApActRet_PpAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CtApActRet_PpAppIfOutPut_AppIf_SteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApActRet_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtApActRet_PpDMSOutput_DMS_StyleSelect_u8p0_status;
+extern Std_ReturnType Rte_CtApActRet_PpLacCalOutput_LacCal_ActiveReturnFactor_u16p10_status;
+extern Std_ReturnType Rte_CtApActRet_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CtApAppIF_PpComInputOutput_ComInput_DMSRequestSelcet_u8p0_status;
+extern Std_ReturnType Rte_CtApAppIF_PpComInputOutput_ComInput_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtApAppIF_PpComInputOutput_ComInput_YawRate_s16p7_status;
+extern Std_ReturnType Rte_CtApAppIF_PpIoHwAbOutput_IoHwAb_BatVolt_u16p10_status;
+extern Std_ReturnType Rte_CtApAppIF_PpIoHwAbOutput_IoHwAb_McuPmsTemp_s16p3_status;
+extern Std_ReturnType Rte_CtApAppIF_PpIoHwAbOutput_IoHwAb_McuScuTemp_s16p3_status;
+extern Std_ReturnType Rte_CtApAppIF_PpIoHwAbOutput_IoHwAb_Mos1Temp_s16p3_status;
+extern Std_ReturnType Rte_CtApAppIF_PpIoHwAbOutput_IoHwAb_Mos2Temp_s16p3_status;
+extern Std_ReturnType Rte_CtApAppIF_PpMotCtrlOutput_MotCtrl_MotorTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApAppIF_PpMotCtrlOutput_MotCtrl_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CtApAppIF_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CtApAppIF_PpTasOutput_Tas_SteeringAngleRate_s16p3_status;
+extern Std_ReturnType Rte_CtApAppIF_PpTasOutput_Tas_SteeringAngleSt_u16p0_status;
+extern Std_ReturnType Rte_CtApAppIF_PpTasOutput_Tas_SteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApAppIF_PpTosOutput_Tos_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApAssCtrl_PpAppIfOutPut_AppIf_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApAssCtrl_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtApAssCtrl_PpDMSOutput_DMS_StyleSelect_u8p0_status;
+extern Std_ReturnType Rte_CtApAssCtrl_PpLacCalOutput_LacCal_HandTorqueOffset_s16p10_status;
+extern Std_ReturnType Rte_CtApAssCtrl_PpLacCalOutput_LacCal_PowerAssistFactor_u16p10_status;
+extern Std_ReturnType Rte_CtApAssCtrl_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CtApBattVoltCtrl_PpAppIfOutPut_AppIf_BatVolt_u16p10_status;
+extern Std_ReturnType Rte_CtApBattVoltCtrl_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CtApComInput_PpLacStateOutput_LacState_LacState_u8p0_status;
+extern Std_ReturnType Rte_CtApComInput_PpStateMachineOutput_StateMachine_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_AngleCtrlRequstSt_InterCom_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_AngleCtrlRequstSt_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_AngleCtrlRequst_InterCom_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_AngleCtrlRequst_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_AngleRequst_InterCom_s16p4_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_AngleRequst_s16p4_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_DMSRequestSelcet_InterCom_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_DMSRequestSelcet_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_EPS1_HAD_AngleCtrlReqSts_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_EngSpeed_InterCom_u16p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_EngSpeed_u16p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_LacState_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_MSselect_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_SteeringTorqueRequst_InterCom_s16p10_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_TorqueCtrlRequst_InterCom_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_TorqueCtrlRequst_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_VehicleSpeed_InterCom_u16p6_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_VibrationCtrlRequst_InterCom_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_VibrationLevelRequst_InterCom_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_YawRate_InterCom_s16p7_status;
+extern Std_ReturnType Rte_CtApComOutput_PpComInputOutput_ComInput_YawRate_s16p7_status;
+extern Std_ReturnType Rte_CtApComOutput_PpIoHwAbOutput_IoHwAb_BatVolt_u16p10_status;
+extern Std_ReturnType Rte_CtApComOutput_PpIoHwAbOutput_IoHwAb_Mos1Temp_s16p3_status;
+extern Std_ReturnType Rte_CtApComOutput_PpIoHwAbOutput_IoHwAb_Mos2Temp_s16p3_status;
+extern Std_ReturnType Rte_CtApComOutput_PpLacCalOutput_LacCal_MotorTorqueOffest_s16p10_status;
+extern Std_ReturnType Rte_CtApComOutput_PpLacStateOutput_LacState_FunctionActive_flag_status;
+extern Std_ReturnType Rte_CtApComOutput_PpLacStateOutput_LacState_FunctionRampedIn_flag_status;
+extern Std_ReturnType Rte_CtApComOutput_PpLacStateOutput_LacState_HandsOnState_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpLacStateOutput_LacState_LacAbortFeedback_u16p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpLacStateOutput_LacState_LacState_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpLtcStateOutput_LtcState_FunctionActive_flag_status;
+extern Std_ReturnType Rte_CtApComOutput_PpLtcStateOutput_LtcState_FunctionRampedIn_flag_status;
+extern Std_ReturnType Rte_CtApComOutput_PpLtcStateOutput_LtcState_LtcAbortFeedback_u16p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpLtcStateOutput_LtcState_LtcState_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpMotCtrlOutput_MotCtrl_CurrentABC_status;
+extern Std_ReturnType Rte_CtApComOutput_PpMotCtrlOutput_MotCtrl_FocExportedData_status;
+extern Std_ReturnType Rte_CtApComOutput_PpMotCtrlOutput_MotCtrl_IbusCurr_f32_status;
+extern Std_ReturnType Rte_CtApComOutput_PpMotCtrlOutput_MotCtrl_MotorElectricAngle_f32_status;
+extern Std_ReturnType Rte_CtApComOutput_PpMotCtrlOutput_MotCtrl_MotorSpeed_s32p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpMotCtrlOutput_MotCtrl_MotorTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApComOutput_PpMotCtrlOutput_MotCtrl_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CtApComOutput_PpNvmInterfaceOutput_NvmInterface_AngleOffset_s16p04_status;
+extern Std_ReturnType Rte_CtApComOutput_PpNvmInterfaceOutput_NvmInterface_StyleSelect_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpStateMachineOutput_StateMachine_SystemFault_flag_status;
+extern Std_ReturnType Rte_CtApComOutput_PpStateMachineOutput_StateMachine_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpSvcStateOutput_SvcState_FunctionRampedIn_flag_status;
+extern Std_ReturnType Rte_CtApComOutput_PpSvcStateOutput_SvcState_SvcAbortFeedback_u16p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpSvcStateOutput_SvcState_SvcState_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpSvcStateOutput_SvcState_VibrationLevel_u8p0_status;
+extern Std_ReturnType Rte_CtApComOutput_PpTasOutput_Tas_SteeringAngle_InterCom_s16p4_status;
+extern Std_ReturnType Rte_CtApComOutput_PpTasOutput_Tas_SteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApComOutput_PpTosOutput_Tos_HandTorque_InterCom_s16p10_status;
+extern Std_ReturnType Rte_CtApComOutput_PpTosOutput_Tos_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApComOutput_PpTqSumOutput_TqSum_RequestTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApDMS_PpAppIfOutPut_AppIf_DMSRequestSelcet_u8p0_status;
+extern Std_ReturnType Rte_CtApDMS_PpAppIfOutPut_AppIf_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApDMS_PpAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CtApDMS_PpAppIfOutPut_AppIf_SteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApDMS_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtApDMS_PpNvmInterfaceOutput_NvmInterface_StyleSelect_u8p0_status;
+extern Std_ReturnType Rte_CtApDMS_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CpApFricComp_PpAppIfOutPut_AppIf_ClearFricStudy_flag_status;
+extern Std_ReturnType Rte_CpApFricComp_PpAppIfOutPut_AppIf_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CpApFricComp_PpAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CpApFricComp_PpAppIfOutPut_AppIf_SteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CpApFricComp_PpAppIfOutPut_AppIf_SumMotorTorque_s16p10_status;
+extern Std_ReturnType Rte_CpApFricComp_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CpApFricComp_PpLacCalOutput_LacCal_FrictionCompFactor_u16p10_status;
+extern Std_ReturnType Rte_CpApFricComp_PpNvmInterfaceOutput_NvmInterface_FcLongTermCompNvm_s16p10_status;
+extern Std_ReturnType Rte_CpApFricComp_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CpApLacCal_PpAppIfOutPut_AppIf_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CpApLacCal_PpAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CpApLacCal_PpAppIfOutPut_AppIf_SteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CpApLacCal_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CpApLacCal_PpLacStateOutput_LacState_FunctionActive_flag_status;
+extern Std_ReturnType Rte_CpApLacCal_PpLacStateOutput_LacState_FunctionRampedIn_flag_status;
+extern Std_ReturnType Rte_CpApLacCal_PpLacStateOutput_LacState_TargetSteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CpApLacCal_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CpApLacState_PpAppIfOutPut_AppIf_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CpApLacState_PpAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CpApLacState_PpAppIfOutPut_AppIf_SteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CpApLacState_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CpApLacState_PpComInputOutput_ComInput_AngleCtrlRequstLevel_u8p0_status;
+extern Std_ReturnType Rte_CpApLacState_PpComInputOutput_ComInput_AngleCtrlRequstSt_u8p0_status;
+extern Std_ReturnType Rte_CpApLacState_PpComInputOutput_ComInput_AngleCtrlRequst_u8p0_status;
+extern Std_ReturnType Rte_CpApLacState_PpComInputOutput_ComInput_AngleRequst_s16p4_status;
+extern Std_ReturnType Rte_CpApLacState_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CpApLacState_PpStateMachineOutput_StateMachine_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CpApLacState_PpTqSumOutput_TqSum_TotalTorqueRedLevel_u16p10_status;
+extern Std_ReturnType Rte_CpApLtcCal_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CpApLtcCal_PpLtcStateOutput_LtcState_FunctionActive_flag_status;
+extern Std_ReturnType Rte_CpApLtcCal_PpLtcStateOutput_LtcState_FunctionRampedIn_flag_status;
+extern Std_ReturnType Rte_CpApLtcCal_PpLtcStateOutput_LtcState_TargetSteeringTorque_s16p10_status;
+extern Std_ReturnType Rte_CpApLtcCal_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CpApLtcState_PpAppIfOutPut_AppIf_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CpApLtcState_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CpApLtcState_PpComInputOutput_ComInput_SteeringTorqueRequst_s16p10_status;
+extern Std_ReturnType Rte_CpApLtcState_PpComInputOutput_ComInput_TorqueCtrlRequst_u8p0_status;
+extern Std_ReturnType Rte_CpApLtcState_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CpApLtcState_PpStateMachineOutput_StateMachine_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CpApLtcState_PpTqSumOutput_TqSum_TotalTorqueRedLevel_u16p10_status;
+extern Std_ReturnType Rte_CtApNvmInterface_PpDMSOutput_DMS_FunctionState_u8p0_status;
+extern Std_ReturnType Rte_CtApNvmInterface_PpDMSOutput_DMS_StyleSelect_u8p0_status;
+extern Std_ReturnType Rte_CtApNvmInterface_PpFricCompOutput_FricComp_LongTermCalTorqueMemory_s16p10_status;
+extern Std_ReturnType Rte_CtApNvmInterface_PpPdcOutput_Pdc_LongTermCalTorqueMemory_s16p10_status;
+extern Std_ReturnType Rte_CtApNvmInterface_PpSEndSdyOutput_SoftEndStudy_NegativeLearnAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApNvmInterface_PpSEndSdyOutput_SoftEndStudy_NegativeLearnState_u8p0_status;
+extern Std_ReturnType Rte_CtApNvmInterface_PpSEndSdyOutput_SoftEndStudy_PositiveLearnAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApNvmInterface_PpSEndSdyOutput_SoftEndStudy_PositiveLearnState_u8p0_status;
+extern Std_ReturnType Rte_CtApNvmInterface_PpStateMachineOutput_StateMachine_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CpApPdc_PpAppIfOutPut_AppIf_ClearLongTermComp_flag_status;
+extern Std_ReturnType Rte_CpApPdc_PpAppIfOutPut_AppIf_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CpApPdc_PpAppIfOutPut_AppIf_PdcFunctionAllowActive_flag_status;
+extern Std_ReturnType Rte_CpApPdc_PpAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CpApPdc_PpAppIfOutPut_AppIf_SteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CpApPdc_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CpApPdc_PpAppIfOutPut_AppIf_YawRate_s16p7_status;
+extern Std_ReturnType Rte_CpApPdc_PpNvmInterfaceOutput_NvmInterface_PdcLongTermCompNvm_s16p10_status;
+extern Std_ReturnType Rte_CpApPdc_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CtApPosEndCtrl_PpAppIfOutPut_AppIf_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApPosEndCtrl_PpAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CtApPosEndCtrl_PpAppIfOutPut_AppIf_SumMotorTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApPosEndCtrl_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtApPosEndCtrl_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CtApSEndCtrl_PpAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CtApSEndCtrl_PpAppIfOutPut_AppIf_SteeringAngleSt_u16p0_status;
+extern Std_ReturnType Rte_CtApSEndCtrl_PpAppIfOutPut_AppIf_SteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApSEndCtrl_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtApSEndCtrl_PpSEndSdyOutput_SoftEndStudy_NegativeLearnAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApSEndCtrl_PpSEndSdyOutput_SoftEndStudy_NegativeLearnState_u8p0_status;
+extern Std_ReturnType Rte_CtApSEndCtrl_PpSEndSdyOutput_SoftEndStudy_PositiveLearnAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApSEndCtrl_PpSEndSdyOutput_SoftEndStudy_PositiveLearnState_u8p0_status;
+extern Std_ReturnType Rte_CtApSEndCtrl_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CtApSEndSdy_PpAppIfOutPut_AppIf_ClearSoftEndStudy_flag_status;
+extern Std_ReturnType Rte_CtApSEndSdy_PpAppIfOutPut_AppIf_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApSEndSdy_PpAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CtApSEndSdy_PpAppIfOutPut_AppIf_SteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApSEndSdy_PpAppIfOutPut_AppIf_SumMotorTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApSEndSdy_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtApSEndSdy_PpNvmInterfaceOutput_NvmInterface_NegativeLearnAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApSEndSdy_PpNvmInterfaceOutput_NvmInterface_NegativeLearnState_u8p0_status;
+extern Std_ReturnType Rte_CtApSEndSdy_PpNvmInterfaceOutput_NvmInterface_PositiveLearnAngle_s16p4_status;
+extern Std_ReturnType Rte_CtApSEndSdy_PpNvmInterfaceOutput_NvmInterface_PositiveLearnState_u8p0_status;
+extern Std_ReturnType Rte_CtApSEndSdy_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CtApSystemStateMachine_PpComInputOutput_ComInput_EngSpeed_u16p0_status;
+extern Std_ReturnType Rte_CtApSystemStateMachine_PpComInputOutput_ComInput_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtApSystemStateMachine_PpIoHwAbOutput_IoHwAb_BatVolt_u16p10_status;
+extern Std_ReturnType Rte_CtApSystemStateMachine_PpIoHwAbOutput_IoHwAb_IgSt_u8p0_status;
+extern Std_ReturnType Rte_CtApSystemStateMachine_PpMotCtrlOutput_MotCtrl_CurrentABC_status;
+extern Std_ReturnType Rte_CtApSystemStateMachine_PpMotCtrlOutput_MotCtrl_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CtApSystemStateMachine_PpNvmInterfaceOutput_NvmInterface_AngleOffset_s16p04_status;
+extern Std_ReturnType Rte_CtApSystemStateMachine_PpNvmInterfaceOutput_NvmInterface_MotorPosCalData_status;
+extern Std_ReturnType Rte_CtApSystemStateMachine_PpTosOutput_Tos_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApSystemStateMachine_PpTqSumOutput_TqSum_RequestTorqueLevel_u8p0_status;
+extern Std_ReturnType Rte_CtApSystemStateMachine_PpTqSumOutput_TqSum_RequestTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApSteerCtrl_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtApSteerCtrl_PpAssCtrlOutput_AssCtrl_HighFreqAssist_s16p10_status;
+extern Std_ReturnType Rte_CtApSteerCtrl_PpAssCtrlOutput_AssCtrl_LowFreqAssist_s16p10_status;
+extern Std_ReturnType Rte_CtApSteerCtrl_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CpApSvcCal_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CpApSvcCal_PpLacStateOutput_LacState_FunctionRampedIn_flag_status;
+extern Std_ReturnType Rte_CpApSvcCal_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CpApSvcCal_PpSvcStateOutput_SvcState_FunctionRampedIn_flag_status;
+extern Std_ReturnType Rte_CpApSvcCal_PpSvcStateOutput_SvcState_VibrationLevel_u8p0_status;
+extern Std_ReturnType Rte_CpApSvcState_PpAppIfOutPut_AppIf_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CpApSvcState_PpAppIfOutPut_AppIf_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CpApSvcState_PpComInputOutput_ComInput_VibrationCtrlRequst_u8p0_status;
+extern Std_ReturnType Rte_CpApSvcState_PpComInputOutput_ComInput_VibrationLevelRequst_u8p0_status;
+extern Std_ReturnType Rte_CpApSvcState_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CpApSvcState_PpStateMachineOutput_StateMachine_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CpApSvcState_PpTqSumOutput_TqSum_TotalTorqueRedLevel_u16p10_status;
+extern Std_ReturnType Rte_CpApSysMediation_PpComInputOutput_ComInput_RequestTorque_s16p10_status;
+extern Std_ReturnType Rte_CpApSysMediation_PpComInputOutput_ComInput_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CpApSysMediation_PpStateMachineOutput_StateMachine_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CpApSysMediation_PpTqSumOutput_TqSum_RequestTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApTempCtrl_PpAppIfOutPut_AppIf_McuPmsTemp_s16p3_status;
+extern Std_ReturnType Rte_CtApTempCtrl_PpAppIfOutPut_AppIf_McuScuTemp_s16p3_status;
+extern Std_ReturnType Rte_CtApTempCtrl_PpAppIfOutPut_AppIf_Mos1Temp_s16p3_status;
+extern Std_ReturnType Rte_CtApTempCtrl_PpAppIfOutPut_AppIf_Mos2Temp_s16p3_status;
+extern Std_ReturnType Rte_CtApTempCtrl_PpAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_status;
+extern Std_ReturnType Rte_CtApTempCtrl_PpAppIfOutPut_AppIf_SumMotorTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApTempCtrl_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CtApTqSum_PpActDmpOutput_ActDmp_CompTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApTqSum_PpActRetOutput_ActRet_CompTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApTqSum_PpBattVoltCtrlOutput_BattVoltCtrl_AssisTorqueRedFac_u16p10_status;
+extern Std_ReturnType Rte_CtApTqSum_PpFricCompOutput_FricComp_CompTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApTqSum_PpLacCalOutput_LacCal_MotorTorqueOffest_s16p10_status;
+extern Std_ReturnType Rte_CtApTqSum_PpLtcCalOutput_LtcCal_MotorTorqueOffest_s16p10_status;
+extern Std_ReturnType Rte_CtApTqSum_PpPdcOutput_Pdc_CompTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApTqSum_PpPosEndCtrlOutput_PosEndCtrl_AssisTorqueRedFac_u16p10_status;
+extern Std_ReturnType Rte_CtApTqSum_PpSoftEndCtrlOutput_SoftEndCtrl_AssisTorqueRedFac_u16p10_status;
+extern Std_ReturnType Rte_CtApTqSum_PpSoftEndCtrlOutput_SoftEndCtrl_CompTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApTqSum_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CtApTqSum_PpStateMachineOutput_StateMachine_UpDown_flag_status;
+extern Std_ReturnType Rte_CtApTqSum_PpSteerCtrlOutput_SteerCtrl_AssistTorque_s16p10_status;
+extern Std_ReturnType Rte_CtApTqSum_PpSvcCalOutput_SvcCal_MotorTorqueOffest_s16p10_status;
+extern Std_ReturnType Rte_CtApTqSum_PpTempCtrlOutput_TempCtrl_AssisTorqueRedFac_u16p10_status;
+extern Std_ReturnType Rte_CpApUdsServices_PpComInputOutput_ComInput_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtCddMotCtrl_PpComInputOutput_ComInput_VehicleSpeed_u16p6_status;
+extern Std_ReturnType Rte_CtCddMotCtrl_PpIoHwAbOutput_IoHwAb_BatVolt_u16p10_status;
+extern Std_ReturnType Rte_CtCddMotCtrl_PpLacStateOutput_LacState_FunctionActive_flag_status;
+extern Std_ReturnType Rte_CtCddMotCtrl_PpLacStateOutput_LacState_LacState_u8p0_status;
+extern Std_ReturnType Rte_CtCddMotCtrl_PpStateMachineOutput_StateMachine_AppEnable_flag_status;
+extern Std_ReturnType Rte_CtCddMotCtrl_PpStateMachineOutput_StateMachine_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CtCddMotCtrl_PpSysMediationOutput_SysRequestTorque_s16p10_status;
+extern Std_ReturnType Rte_CtCddMotCtrl_PpTosOutput_Tos_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CtCddMotCtrl_PpTqSumOutput_TqSum_RequestTorque_s16p10_status;
+extern Std_ReturnType Rte_CtCddPMIC_PpStateMachineOutput_StateMachine_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CtCddPreDrive_PpStateMachineOutput_StateMachine_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CtSaTas_PpComInputOutput_ComInput_SteeringAngle_s16p4_status;
+extern Std_ReturnType Rte_CtSaTas_PpIoHwAbOutput_IoHwAb_SensorVolt_u16p10_status;
+extern Std_ReturnType Rte_CtSaTas_PpLacStateOutput_LacState_FunctionActive_flag_status;
+extern Std_ReturnType Rte_CtSaTas_PpLacStateOutput_LacState_LacState_u8p0_status;
+extern Std_ReturnType Rte_CtSaTas_PpNvmInterfaceOutput_NvmInterface_AngleOffset_s16p04_status;
+extern Std_ReturnType Rte_CtSaTas_PpSoftEndCtrlOutput_SoftEndCtrl_CompTorque_s16p10_status;
+extern Std_ReturnType Rte_CtSaTas_PpStateMachineOutput_StateMachine_SystemMode_u8p0_status;
+extern Std_ReturnType Rte_CtSaTos_PpComInputOutput_ComInput_HandTorque_s16p10_status;
+extern Std_ReturnType Rte_CtSaTos_PpIoHwAbOutput_IoHwAb_SensorVolt_u16p10_status;
+extern Std_ReturnType Rte_CtSaTos_PpStateMachineOutput_StateMachine_SystemMode_u8p0_status;
+extern const uint16 Rte_PiIoHwAbOutput_IoHwAb_BatVolt_u16p10_0_DEFAULT_Init;
+extern const uint8 Rte_PiIoHwAbOutput_IoHwAb_IgSt_u8p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiIoHwAbOutput_IoHwAb_McuPmsTemp_s16p3_0_DEFAULT_Init;
+extern const sint16 Rte_PiIoHwAbOutput_IoHwAb_McuScuTemp_s16p3_0_DEFAULT_Init;
+extern const sint16 Rte_PiIoHwAbOutput_IoHwAb_Mos1Temp_s16p3_0_DEFAULT_Init;
+extern const sint16 Rte_PiIoHwAbOutput_IoHwAb_Mos2Temp_s16p3_0_DEFAULT_Init;
+extern const uint16 Rte_PiIoHwAbOutput_IoHwAb_SensorVolt_u16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiTosOutput_Tos_HandTorqueAngle_s16p4_0_DEFAULT_Init;
+extern const sint16 Rte_PiTosOutput_Tos_HandTorque_s16p10_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_AngleCtrlRequstLevel_u8p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_AngleCtrlRequstSt_u8p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_AngleCtrlRequst_InterCom_u8p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_AngleCtrlRequst_u8p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiComInputOutput_ComInput_AngleRequst_InterCom_s16p4_0_DEFAULT_Init;
+extern const sint16 Rte_PiComInputOutput_ComInput_AngleRequst_s16p4_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_DMSRequestSelcet_InterCom_u8p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_DMSRequestSelcet_u8p0_0_DEFAULT_Init;
+extern const uint16 Rte_PiComInputOutput_ComInput_EngSpeed_InterCom_u16p0_0_DEFAULT_Init;
+extern const uint16 Rte_PiComInputOutput_ComInput_EngSpeed_u16p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiComInputOutput_ComInput_HandTorque_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiComInputOutput_ComInput_RequestTorque_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiComInputOutput_ComInput_SteeringAngle_s16p4_0_DEFAULT_Init;
+extern const sint16 Rte_PiComInputOutput_ComInput_SteeringTorqueRequst_s16p10_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_SystemMode_u8p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_TorqueCtrlRequst_InterCom_u8p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_TorqueCtrlRequst_u8p0_0_DEFAULT_Init;
+extern const uint16 Rte_PiComInputOutput_ComInput_VehicleSpeed_InterCom_u16p6_0_DEFAULT_Init;
+extern const uint16 Rte_PiComInputOutput_ComInput_VehicleSpeed_u16p6_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_VibrationCtrlRequst_InterCom_u8p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_VibrationCtrlRequst_u8p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_VibrationLevelRequst_InterCom_u8p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiComInputOutput_ComInput_VibrationLevelRequst_u8p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiComInputOutput_ComInput_YawRate_InterCom_s16p7_0_DEFAULT_Init;
+extern const sint16 Rte_PiComInputOutput_ComInput_YawRate_s16p7_0_DEFAULT_Init;
+extern const boolean Rte_PiStateMachineOutput_StateMachine_AppEnable_flag_0_DEFAULT_Init;
+extern const uint8 Rte_PiStateMachineOutput_StateMachine_SystemFault_flag_0_DEFAULT_Init;
+extern const uint8 Rte_PiStateMachineOutput_StateMachine_SystemMode_u8p0_0_DEFAULT_Init;
+extern const boolean Rte_PiStateMachineOutput_StateMachine_UpDown_flag_0_DEFAULT_Init;
+extern const sint16 Rte_PiFricCompOutput_FricComp_CompTorque_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiFricCompOutput_FricComp_LongTermCalTorqueMemory_s16p10_0_DEFAULT_Init;
+extern const uint16 Rte_PiLacCalOutput_LacCal_ActiveDampingFactor_u16p10_0_DEFAULT_Init;
+extern const uint16 Rte_PiLacCalOutput_LacCal_ActiveReturnFactor_u16p10_0_DEFAULT_Init;
+extern const uint16 Rte_PiLacCalOutput_LacCal_FrictionCompFactor_u16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiLacCalOutput_LacCal_HandTorqueOffset_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiLacCalOutput_LacCal_MotorTorqueOffest_s16p10_0_DEFAULT_Init;
+extern const uint16 Rte_PiLacCalOutput_LacCal_PowerAssistFactor_u16p10_0_DEFAULT_Init;
+extern const boolean Rte_PiLacStateOutput_LacState_FunctionActive_flag_0_DEFAULT_Init;
+extern const boolean Rte_PiLacStateOutput_LacState_FunctionRampedIn_flag_0_DEFAULT_Init;
+extern const uint16 Rte_PiLacStateOutput_LacState_LacAbortFeedback_u16p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiLacStateOutput_LacState_LacState_u8p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiLacStateOutput_LacState_TargetSteeringAngle_s16p4_0_DEFAULT_Init;
+extern const uint16 Rte_PiAppIfOutPut_AppIf_BatVolt_u16p10_0_DEFAULT_Init;
+extern const boolean Rte_PiAppIfOutPut_AppIf_ClearFricStudy_flag_0_DEFAULT_Init;
+extern const boolean Rte_PiAppIfOutPut_AppIf_ClearLongTermComp_flag_0_DEFAULT_Init;
+extern const boolean Rte_PiAppIfOutPut_AppIf_ClearSoftEndStudy_flag_0_DEFAULT_Init;
+extern const uint8 Rte_PiAppIfOutPut_AppIf_DMSRequestSelcet_u8p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiAppIfOutPut_AppIf_HandTorque_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiAppIfOutPut_AppIf_McuPmsTemp_s16p3_0_DEFAULT_Init;
+extern const sint16 Rte_PiAppIfOutPut_AppIf_McuScuTemp_s16p3_0_DEFAULT_Init;
+extern const sint16 Rte_PiAppIfOutPut_AppIf_Mos1Temp_s16p3_0_DEFAULT_Init;
+extern const sint16 Rte_PiAppIfOutPut_AppIf_Mos2Temp_s16p3_0_DEFAULT_Init;
+extern const boolean Rte_PiAppIfOutPut_AppIf_PdcFunctionAllowActive_flag_0_DEFAULT_Init;
+extern const sint16 Rte_PiAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_0_DEFAULT_Init;
+extern const uint16 Rte_PiAppIfOutPut_AppIf_SteeringAngleSt_u16p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiAppIfOutPut_AppIf_SteeringAngle_s16p4_0_DEFAULT_Init;
+extern const sint16 Rte_PiAppIfOutPut_AppIf_SumMotorTorque_s16p10_0_DEFAULT_Init;
+extern const uint16 Rte_PiAppIfOutPut_AppIf_VehicleSpeed_u16p6_0_DEFAULT_Init;
+extern const sint16 Rte_PiAppIfOutPut_AppIf_YawRate_s16p7_0_DEFAULT_Init;
+extern const boolean Rte_PiLtcStateOutput_LtcState_FunctionActive_flag_0_DEFAULT_Init;
+extern const boolean Rte_PiLtcStateOutput_LtcState_FunctionRampedIn_flag_0_DEFAULT_Init;
+extern const uint16 Rte_PiLtcStateOutput_LtcState_LtcAbortFeedback_u16p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiLtcStateOutput_LtcState_LtcState_u8p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiLtcStateOutput_LtcState_TargetSteeringTorque_s16p10_0_DEFAULT_Init;
+extern const uint8 Rte_PiTqSumOutput_TqSum_RequestTorqueLevel_u8p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiTqSumOutput_TqSum_RequestTorque_s16p10_0_DEFAULT_Init;
+extern const uint16 Rte_PiTqSumOutput_TqSum_TotalTorqueRedLevel_u16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiPdcOutput_Pdc_CompTorque_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiPdcOutput_Pdc_LongTermCalTorqueMemory_s16p10_0_DEFAULT_Init;
+extern const boolean Rte_PiSvcStateOutput_SvcState_FunctionRampedIn_flag_0_DEFAULT_Init;
+extern const uint16 Rte_PiSvcStateOutput_SvcState_SvcAbortFeedback_u16p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiSvcStateOutput_SvcState_SvcState_u8p0_0_DEFAULT_Init;
+extern const uint16 Rte_PiSvcStateOutput_SvcState_VibrationElapsedTime_u16p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiSvcStateOutput_SvcState_VibrationLevel_u8p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiActDmpOutput_ActDmp_CompTorque_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiActRetOutput_ActRet_CompTorque_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiAssCtrlOutput_AssCtrl_HighFreqAssist_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiAssCtrlOutput_AssCtrl_LowFreqAssist_s16p10_0_DEFAULT_Init;
+extern const uint16 Rte_PiBattVoltCtrlOutput_BattVoltCtrl_AssisTorqueRedFac_u16p10_0_DEFAULT_Init;
+extern const uint8 Rte_PiDMSOutput_DMS_FunctionState_u8p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiDMSOutput_DMS_StyleSelect_u8p0_0_DEFAULT_Init;
+extern const uint16 Rte_PiPosEndCtrlOutput_PosEndCtrl_AssisTorqueRedFac_u16p10_0_DEFAULT_Init;
+extern const uint16 Rte_PiSoftEndCtrlOutput_SoftEndCtrl_AssisTorqueRedFac_u16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiSoftEndCtrlOutput_SoftEndCtrl_CompTorque_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiSEndSdyOutput_SoftEndStudy_NegativeLearnAngle_s16p4_0_DEFAULT_Init;
+extern const uint8 Rte_PiSEndSdyOutput_SoftEndStudy_NegativeLearnState_u8p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiSEndSdyOutput_SoftEndStudy_PositiveLearnAngle_s16p4_0_DEFAULT_Init;
+extern const uint8 Rte_PiSEndSdyOutput_SoftEndStudy_PositiveLearnState_u8p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiSteerCtrlOutput_SteerCtrl_AssistTorque_s16p10_0_DEFAULT_Init;
+extern const uint16 Rte_PiTempCtrlOutput_TempCtrl_AssisTorqueRedFac_u16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiLtcCalOutput_LtcCal_MotorTorqueOffest_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiSvcCalOutput_SvcCal_MotorTorqueOffest_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiNvmInterfaceOutput_NvmInterface_AngleOffset_s16p04_0_DEFAULT_Init;
+extern const sint16 Rte_PiNvmInterfaceOutput_NvmInterface_FcLongTermCompNvm_s16p10_0_DEFAULT_Init;
+extern const IdtMotorPosCalData Rte_PiNvmInterfaceOutput_NvmInterface_MotorPosCalData_0_DEFAULT_Init;
+extern const sint16 Rte_PiNvmInterfaceOutput_NvmInterface_NegativeLearnAngle_s16p4_0_DEFAULT_Init;
+extern const uint8 Rte_PiNvmInterfaceOutput_NvmInterface_NegativeLearnState_u8p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiNvmInterfaceOutput_NvmInterface_PdcLongTermCompNvm_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiNvmInterfaceOutput_NvmInterface_PositiveLearnAngle_s16p4_0_DEFAULT_Init;
+extern const uint8 Rte_PiNvmInterfaceOutput_NvmInterface_PositiveLearnState_u8p0_0_DEFAULT_Init;
+extern const uint8 Rte_PiNvmInterfaceOutput_NvmInterface_StyleSelect_u8p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiSysMediationOutput_SysRequestTorque_s16p10_0_DEFAULT_Init;
+extern const MotCtrl_CurrentABC Rte_PiMotCtrlOutput_MotCtrl_CurrentABC_0_DEFAULT_Init;
+extern const IdtMotCtrl_FocExportedData Rte_PiMotCtrlOutput_MotCtrl_FocExportedData_0_DEFAULT_Init;
+extern const float32 Rte_PiMotCtrlOutput_MotCtrl_IbusCurr_f32_0_DEFAULT_Init;
+extern const float32 Rte_PiMotCtrlOutput_MotCtrl_MotorElectricAngle_f32_0_DEFAULT_Init;
+extern const sint32 Rte_PiMotCtrlOutput_MotCtrl_MotorSpeed_s32p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiMotCtrlOutput_MotCtrl_MotorTorque_s16p10_0_DEFAULT_Init;
+extern const sint16 Rte_PiMotCtrlOutput_MotCtrl_SteeringAngleSpeed_s16p3_0_DEFAULT_Init;
+extern const sint16 Rte_PiMotCtrlOutput_MotCtrl_SteeringAngles_16p4_0_DEFAULT_Init;
+extern const IdtMotCtrl_SvgExportedData Rte_PiMotCtrlOutput_MotCtrl_SvgExportedData_0_DEFAULT_Init;
+extern const sint16 Rte_PiTasOutput_Tas_SteeringAngleRate_s16p3_0_DEFAULT_Init;
+extern const uint16 Rte_PiTasOutput_Tas_SteeringAngleSt_u16p0_0_DEFAULT_Init;
+extern const sint16 Rte_PiTasOutput_Tas_SteeringAngle_InterCom_s16p4_0_DEFAULT_Init;
+extern const sint16 Rte_PiTasOutput_Tas_SteeringAngle_s16p4_0_DEFAULT_Init;
+
+
+/*******************************************************************************
+**                      Global Function Definitions                          **
+*******************************************************************************/

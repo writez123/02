@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\src\BSW\SystemServices\WdgIf\WdgExt.c
+..\..\..\..\..\src\BSW\SystemServices\WdgIf\WdgIf.c

@@ -1,0 +1,299 @@
+/**
+ * COPYRIGHT
+ * ---------------------------------------------------------------------------------------------------------------------
+ * Copyright (c) iSOFT INFRASTRUCTURE SOFTWARE CO., LTD. This software is proprietary to
+ * iSOFT INFRASTRUCTURE SOFTWARE CO., LTD., and all rights are reserved by iSOFT INFRASTRUCTURE SOFTWARE CO., LTD.
+ * Without the express written permission of the company, no organization or individual may copy, install, trial,
+ * distribute, or reverse engineer this software. For terms of use and further details, please refer to the End User
+ * License Agreement (EULA) or contact us business@i-soft.com.cn for more assistance.
+ *
+ * This file contains code from iSoft, which is licensed under the LGPL-2.1. However, due to a special exception,
+ * you are not required to comply with the provisions of section 6a of LGPL-2.1. Specifically, you may distribute
+ * your software, including this file, under terms of your choice, including proprietary licenses, without needing to
+ * provide the source code or object code as specified in section 6a. For more details, please refer to the project's
+ * LICENSE and EXCEPTION files and the specific exception statement.
+ * ---------------------------------------------------------------------------------------------------------------------
+ * FILE DESCRIPTION
+ * ---------------------------------------------------------------------------------------------------------------------
+ * @MCU               : FC7240F2MDS
+ * @file              : Rte_Internal.h
+ * @license           : 
+ * @licenseExpiryDate : 
+ * @date              : 2026-11-02 17:43:57
+ * @customer          : iSoft
+ * @description       : Rte Internal Header
+ * @toolVersion       : 2.2.0.3
+ **********************************************************************************************************************/
+
+#ifndef RTE_INTERNAL_H
+#define RTE_INTERNAL_H
+
+#include "Rte_Type.h"
+#include "Os.h"
+#define RTE_ENTER_INTERNAL_INTRACORE SuspendAllInterrupts()
+#define RTE_EXIT_INTERNAL_INTRACORE ResumeAllInterrupts()
+
+
+
+#define Rte_ModeConvert(type,var) *((type*)(var))
+
+
+
+
+
+void Rte_SR_PiIoHwAbOutput_IoHwAb_BatVolt_u16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_IgSt_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_McuPmsTemp_s16p3_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_McuScuTemp_s16p3_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_Mos1Temp_s16p3_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_Mos2Temp_s16p3_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_SensorVolt_u16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiTosOutput_Tos_HandTorque_InterCom_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiTosOutput_Tos_HandTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_AngleCtrlRequstLevel_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_AngleCtrlRequstSt_InterCom_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_AngleCtrlRequstSt_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_AngleCtrlRequst_InterCom_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_AngleCtrlRequst_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_AngleRequst_InterCom_s16p4_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_AngleRequst_s16p4_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_DMSRequestSelcet_InterCom_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_DMSRequestSelcet_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_EPS1_HAD_AngleCtrlReqSts_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_EngSpeed_InterCom_u16p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_EngSpeed_u16p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_HandTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_LacState_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_MSselect_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_RequestTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_SteeringAngle_s16p4_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_SteeringTorqueRequst_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_SystemMode_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_TorqueCtrlRequst_InterCom_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_TorqueCtrlRequst_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_VehicleSpeed_InterCom_u16p6_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_VehicleSpeed_u16p6_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_VibrationCtrlRequst_InterCom_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_VibrationCtrlRequst_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_VibrationLevelRequst_InterCom_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_VibrationLevelRequst_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_YawRate_InterCom_s16p7_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiComInputOutput_ComInput_YawRate_s16p7_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiStateMachineOutput_StateMachine_AppEnable_flag_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiStateMachineOutput_StateMachine_SystemFault_flag_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiStateMachineOutput_StateMachine_SystemMode_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiStateMachineOutput_StateMachine_UpDown_flag_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiFricCompOutput_FricComp_CompTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiFricCompOutput_FricComp_LongTermCalTorqueMemory_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLacCalOutput_LacCal_ActiveDampingFactor_u16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLacCalOutput_LacCal_ActiveReturnFactor_u16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLacCalOutput_LacCal_FrictionCompFactor_u16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLacCalOutput_LacCal_HandTorqueOffset_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLacCalOutput_LacCal_MotorTorqueOffest_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLacCalOutput_LacCal_PowerAssistFactor_u16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLacStateOutput_LacState_FunctionActive_flag_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLacStateOutput_LacState_FunctionRampedIn_flag_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLacStateOutput_LacState_HandsOnState_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLacStateOutput_LacState_LacAbortFeedback_u16p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLacStateOutput_LacState_LacState_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLacStateOutput_LacState_TargetSteeringAngle_s16p4_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_BatVolt_u16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_ClearFricStudy_flag_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_ClearLongTermComp_flag_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_ClearSoftEndStudy_flag_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_DMSRequestSelcet_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_HandTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_McuPmsTemp_s16p3_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_McuScuTemp_s16p3_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_Mos1Temp_s16p3_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_Mos2Temp_s16p3_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_PdcFunctionAllowActive_flag_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_SteeringAngleSt_u16p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_SteeringAngle_s16p4_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_SumMotorTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_VehicleSpeed_u16p6_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAppIfOutPut_AppIf_YawRate_s16p7_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLtcStateOutput_LtcState_FunctionActive_flag_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLtcStateOutput_LtcState_FunctionRampedIn_flag_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLtcStateOutput_LtcState_LtcAbortFeedback_u16p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLtcStateOutput_LtcState_LtcState_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLtcStateOutput_LtcState_TargetSteeringTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiTqSumOutput_TqSum_RequestTorqueLevel_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiTqSumOutput_TqSum_RequestTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiTqSumOutput_TqSum_TotalTorqueRedLevel_u16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiPdcOutput_Pdc_CompTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiPdcOutput_Pdc_LongTermCalTorqueMemory_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSvcStateOutput_SvcState_FunctionRampedIn_flag_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSvcStateOutput_SvcState_SvcAbortFeedback_u16p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSvcStateOutput_SvcState_SvcState_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSvcStateOutput_SvcState_VibrationLevel_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiActDmpOutput_ActDmp_CompTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiActRetOutput_ActRet_CompTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAssCtrlOutput_AssCtrl_HighFreqAssist_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiAssCtrlOutput_AssCtrl_LowFreqAssist_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiBattVoltCtrlOutput_BattVoltCtrl_AssisTorqueRedFac_u16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiDMSOutput_DMS_FunctionState_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiDMSOutput_DMS_StyleSelect_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiPosEndCtrlOutput_PosEndCtrl_AssisTorqueRedFac_u16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSoftEndCtrlOutput_SoftEndCtrl_AssisTorqueRedFac_u16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSoftEndCtrlOutput_SoftEndCtrl_CompTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSEndSdyOutput_SoftEndStudy_NegativeLearnAngle_s16p4_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSEndSdyOutput_SoftEndStudy_NegativeLearnState_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSEndSdyOutput_SoftEndStudy_PositiveLearnAngle_s16p4_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSEndSdyOutput_SoftEndStudy_PositiveLearnState_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSteerCtrlOutput_SteerCtrl_AssistTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiTempCtrlOutput_TempCtrl_AssisTorqueRedFac_u16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiLtcCalOutput_LtcCal_MotorTorqueOffest_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSvcCalOutput_SvcCal_MotorTorqueOffest_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_AngleOffset_s16p04_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_FcLongTermCompNvm_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_MotorPosCalData_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_NegativeLearnAngle_s16p4_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_NegativeLearnState_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_PdcLongTermCompNvm_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_PositiveLearnAngle_s16p4_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_PositiveLearnState_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_StyleSelect_u8p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiSysMediationOutput_SysRequestTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_CurrentABC_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_FocExportedData_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_IbusCurr_f32_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_MotorElectricAngle_f32_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_MotorSpeed_s32p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_MotorTorque_s16p10_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_SteeringAngleSpeed_s16p3_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiTasOutput_Tas_SteeringAngleRate_s16p3_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiTasOutput_Tas_SteeringAngleSt_u16p0_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiTasOutput_Tas_SteeringAngle_InterCom_s16p4_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiTasOutput_Tas_SteeringAngle_s16p4_0_DEFAULT_RxHandleTwo(Std_ReturnType status);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_BatVolt_u16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_IgSt_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_McuPmsTemp_s16p3_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_McuScuTemp_s16p3_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_Mos1Temp_s16p3_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_Mos2Temp_s16p3_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiIoHwAbOutput_IoHwAb_SensorVolt_u16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiTosOutput_Tos_HandTorque_InterCom_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiTosOutput_Tos_HandTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_AngleCtrlRequstLevel_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_AngleCtrlRequstSt_InterCom_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_AngleCtrlRequstSt_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_AngleCtrlRequst_InterCom_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_AngleCtrlRequst_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_AngleRequst_InterCom_s16p4_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_AngleRequst_s16p4_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_DMSRequestSelcet_InterCom_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_DMSRequestSelcet_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_EPS1_HAD_AngleCtrlReqSts_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_EngSpeed_InterCom_u16p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_EngSpeed_u16p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_HandTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_LacState_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_MSselect_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_RequestTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_SteeringAngle_s16p4_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_SteeringTorqueRequst_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_SystemMode_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_TorqueCtrlRequst_InterCom_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_TorqueCtrlRequst_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_VehicleSpeed_InterCom_u16p6_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_VehicleSpeed_u16p6_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_VibrationCtrlRequst_InterCom_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_VibrationCtrlRequst_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_VibrationLevelRequst_InterCom_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_VibrationLevelRequst_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_YawRate_InterCom_s16p7_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiComInputOutput_ComInput_YawRate_s16p7_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiStateMachineOutput_StateMachine_AppEnable_flag_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiStateMachineOutput_StateMachine_SystemFault_flag_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiStateMachineOutput_StateMachine_SystemMode_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiStateMachineOutput_StateMachine_UpDown_flag_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiFricCompOutput_FricComp_CompTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiFricCompOutput_FricComp_LongTermCalTorqueMemory_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLacCalOutput_LacCal_ActiveDampingFactor_u16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLacCalOutput_LacCal_ActiveReturnFactor_u16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLacCalOutput_LacCal_FrictionCompFactor_u16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLacCalOutput_LacCal_HandTorqueOffset_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLacCalOutput_LacCal_MotorTorqueOffest_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLacCalOutput_LacCal_PowerAssistFactor_u16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLacStateOutput_LacState_FunctionActive_flag_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLacStateOutput_LacState_FunctionRampedIn_flag_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLacStateOutput_LacState_HandsOnState_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLacStateOutput_LacState_LacAbortFeedback_u16p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLacStateOutput_LacState_LacState_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLacStateOutput_LacState_TargetSteeringAngle_s16p4_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_BatVolt_u16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_ClearFricStudy_flag_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_ClearLongTermComp_flag_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_ClearSoftEndStudy_flag_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_DMSRequestSelcet_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_HandTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_McuPmsTemp_s16p3_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_McuScuTemp_s16p3_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_Mos1Temp_s16p3_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_Mos2Temp_s16p3_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_PdcFunctionAllowActive_flag_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_SteeringAngleSpeed_s16p3_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_SteeringAngleSt_u16p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_SteeringAngle_s16p4_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_SumMotorTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_VehicleSpeed_u16p6_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAppIfOutPut_AppIf_YawRate_s16p7_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLtcStateOutput_LtcState_FunctionActive_flag_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLtcStateOutput_LtcState_FunctionRampedIn_flag_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLtcStateOutput_LtcState_LtcAbortFeedback_u16p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLtcStateOutput_LtcState_LtcState_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLtcStateOutput_LtcState_TargetSteeringTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiTqSumOutput_TqSum_RequestTorqueLevel_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiTqSumOutput_TqSum_RequestTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiTqSumOutput_TqSum_TotalTorqueRedLevel_u16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiPdcOutput_Pdc_CompTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiPdcOutput_Pdc_LongTermCalTorqueMemory_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSvcStateOutput_SvcState_FunctionRampedIn_flag_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSvcStateOutput_SvcState_SvcAbortFeedback_u16p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSvcStateOutput_SvcState_SvcState_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSvcStateOutput_SvcState_VibrationLevel_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiActDmpOutput_ActDmp_CompTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiActRetOutput_ActRet_CompTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAssCtrlOutput_AssCtrl_HighFreqAssist_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiAssCtrlOutput_AssCtrl_LowFreqAssist_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiBattVoltCtrlOutput_BattVoltCtrl_AssisTorqueRedFac_u16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiDMSOutput_DMS_FunctionState_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiDMSOutput_DMS_StyleSelect_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiPosEndCtrlOutput_PosEndCtrl_AssisTorqueRedFac_u16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSoftEndCtrlOutput_SoftEndCtrl_AssisTorqueRedFac_u16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSoftEndCtrlOutput_SoftEndCtrl_CompTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSEndSdyOutput_SoftEndStudy_NegativeLearnAngle_s16p4_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSEndSdyOutput_SoftEndStudy_NegativeLearnState_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSEndSdyOutput_SoftEndStudy_PositiveLearnAngle_s16p4_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSEndSdyOutput_SoftEndStudy_PositiveLearnState_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSteerCtrlOutput_SteerCtrl_AssistTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiTempCtrlOutput_TempCtrl_AssisTorqueRedFac_u16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiLtcCalOutput_LtcCal_MotorTorqueOffest_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSvcCalOutput_SvcCal_MotorTorqueOffest_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_AngleOffset_s16p04_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_FcLongTermCompNvm_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_MotorPosCalData_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_NegativeLearnAngle_s16p4_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_NegativeLearnState_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_PdcLongTermCompNvm_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_PositiveLearnAngle_s16p4_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_PositiveLearnState_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiNvmInterfaceOutput_NvmInterface_StyleSelect_u8p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiSysMediationOutput_SysRequestTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_CurrentABC_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_FocExportedData_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_IbusCurr_f32_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_MotorElectricAngle_f32_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_MotorSpeed_s32p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_MotorTorque_s16p10_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiMotCtrlOutput_MotCtrl_SteeringAngleSpeed_s16p3_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiTasOutput_Tas_SteeringAngleRate_s16p3_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiTasOutput_Tas_SteeringAngleSt_u16p0_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiTasOutput_Tas_SteeringAngle_InterCom_s16p4_0_DEFAULT_RxHandle(void);
+void Rte_SR_PiTasOutput_Tas_SteeringAngle_s16p4_0_DEFAULT_RxHandle(void);
+
+
+
+#endif

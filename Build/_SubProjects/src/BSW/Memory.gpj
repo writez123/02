@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+Memory\MemIf.gpj
+Memory\NvM.gpj

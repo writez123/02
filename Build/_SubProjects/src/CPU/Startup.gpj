@@ -1,0 +1,5 @@
+#!gbuild
+[Subproject]
+..\..\..\..\src\CPU\Startup\interrupt_manager.c
+..\..\..\..\src\CPU\Startup\startup_FC7240.thm
+..\..\..\..\src\CPU\Startup\system_init.c

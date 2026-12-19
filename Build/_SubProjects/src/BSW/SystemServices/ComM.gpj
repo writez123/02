@@ -1,0 +1,5 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\src\BSW\SystemServices\ComM\ComM.c
+..\..\..\..\..\src\BSW\SystemServices\ComM\ComM_Ch.c
+..\..\..\..\..\src\BSW\SystemServices\ComM\ComM_Pnc.c

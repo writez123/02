@@ -1,0 +1,5 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\src\BSW\Crypto\CSM\Csm.c
+..\..\..\..\..\src\BSW\Crypto\CSM\Csm_Cbk.c
+..\..\..\..\..\src\BSW\Crypto\CSM\Csm_DetCheck.c

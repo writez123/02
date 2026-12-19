@@ -1,0 +1,7 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\Communication\Common\Com\Com.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Com\Com_GwInternal.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Com\Com_Internal.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Com\Com_RxInternal.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Com\Com_TxInternal.c

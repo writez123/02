@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\TrgSel\src\CDD_Trgsel.c
+..\..\..\..\..\..\src\BSW\MCAL\TrgSel\src\Trgsel_Drv.c

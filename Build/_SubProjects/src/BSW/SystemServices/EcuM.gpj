@@ -1,0 +1,8 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\src\BSW\SystemServices\EcuM\EcuM.c
+..\..\..\..\..\src\BSW\SystemServices\EcuM\EcuM_AlarmClock.c
+..\..\..\..\..\src\BSW\SystemServices\EcuM\EcuM_Shutdown.c
+..\..\..\..\..\src\BSW\SystemServices\EcuM\EcuM_Sleep.c
+..\..\..\..\..\src\BSW\SystemServices\EcuM\EcuM_StartUp.c
+..\..\..\..\..\src\BSW\SystemServices\EcuM\EcuM_Up.c

@@ -1,0 +1,10 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Extend\src\Os_Adapt.c
+..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Extend\src\Os_Extend.c
+..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Extend\src\Os_Monitor.c
+..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Extend\src\Os_Osm_EventMonitor.c
+..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Extend\src\Os_Osm_InterLockTime.c
+..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Extend\src\Os_Osm_LoadRatio.c
+..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Extend\src\Os_Osm_ScheduleCount.c
+..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Extend\src\Os_Osm_TaskResponseTime.c

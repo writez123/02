@@ -1,0 +1,10 @@
+#!gbuild
+[Subproject]
+BSW\Cdd.gpj
+BSW\Communication.gpj
+BSW\Config.gpj
+BSW\Crypto.gpj
+BSW\Libraries.gpj
+BSW\MCAL.gpj
+BSW\Memory.gpj
+BSW\SystemServices.gpj

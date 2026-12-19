@@ -1,0 +1,5 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\Config\BSW_Config\FC7240Fxx\Os_Core_Cfg.c
+..\..\..\..\..\..\src\BSW\Config\BSW_Config\FC7240Fxx\Os_Linker.ld
+..\..\..\..\..\..\src\BSW\Config\BSW_Config\FC7240Fxx\Os_Mprot_Cfg.c

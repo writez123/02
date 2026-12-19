@@ -1,0 +1,370 @@
+                                                                      Page 1
+                                                              z_Build_YJC501X-BASIC\output\Spi_Cfg.s
+Command Line: C:\ghs\comp_202314\asarm.exe -annotate_call_return -elf -b0 -I..\src\ASW\Handwritten\NvMBuffer -I..\src\BSW\Cdd\Fvm -I..\src\BSW\Cdd\Icu -I..\src\BSW\Cdd\Init -I..\src\BSW\Cdd\IoHwAb -I..\src\BSW\Cdd\Pmic -I..\src\BSW\Cdd\PreDriver -I..\src\BSW\Cdd\Printf -I..\src\BSW\Cdd\Sent -I..\src\BSW\Cdd\WdgInterface -I..\src\BSW\Communication\CAN\CanIf -I..\src\BSW\Communication\CAN\CanNm -I..\src\BSW\Communication\CAN\CanSM -I..\src\BSW\Communication\CAN\CanTp -I..\src\BSW\Communication\CAN\CanTSyn -I..\src\BSW\Communication\CAN\J1939Dcm -I..\src\BSW\Communication\CAN\J1939Nm -I..\src\BSW\Communication\CAN\J1939Tp -I..\src\BSW\Communication\Common\Com -I..\src\BSW\Communication\Common\Dcm -I..\src\BSW\Communication\Common\NmIf -I..\src\BSW\Communication\Common\PDUR -I..\src\BSW\Communication\Common\SecOC -I..\src\BSW\Communication\Common\Xcp -I..\src\BSW\Config\BSW_Config -I..\src\BSW\Config\BSW_Config\FC7240Fxx -I..\src\BSW\Config\MCAL_Config\include -I..\src\BSW\Crypto\CryInterface -I..\src\BSW\Crypto\CRYPTO -I..\src\BSW\Crypto\CRYPTO\AES -I..\src\BSW\Crypto\CRYPTO\dh -I..\src\BSW\Crypto\CRYPTO\Hash\sha256 -I..\src\BSW\Crypto\CRYPTO\MAC\CMAC -I..\src\BSW\Crypto\CRYPTO\RandomGen\CTR_DRBG -I..\src\BSW\Crypto\CRYPTO\RSA -I..\src\BSW\Crypto\CSM -I..\src\BSW\Libraries\Crc -I..\src\BSW\Libraries\E2E -I..\src\BSW\Libraries\IStd -I..\src\BSW\MCAL\Adc\include -I..\src\BSW\MCAL\Base\include -I..\src\BSW\MCAL\Base\include\MemMap -I..\src\BSW\MCAL\Can\include -I..\src\BSW\MCAL\Common\include -I..\src\BSW\MCAL\Dio\include -I..\src\BSW\MCAL\Fee\include -I..\src\BSW\MCAL\Fls\include -I..\src\BSW\MCAL\Gpt\include -I..\src\BSW\MCAL\Icu\include -I..\src\BSW\MCAL\Mcu\include -I..\src\BSW\MCAL\Port\include -I..\src\BSW\MCAL\Pwm\include -I..\src\BSW\MCAL\Rte\include -I..\src\BSW\MCAL\Spi\include -I..\src\BSW\MCAL\TrgSel\include -I..\src\BSW\Memory\EEIf -I..\src\BSW\Memory\MemIf -I..\src\BSW\Memory\NvM -I..\src\BSW\SystemServices\BswM -I..\src\BSW\SystemServices\ComM -I..\src\BSW\SystemServices\Dem -I..\src\BSW\SystemServices\Det -I..\src\BSW\SystemServices\EcuM -I..\src\BSW\SystemServices\RTOS\Extend\inc -I..\src\BSW\SystemServices\RTOS\Kernel\inc -I..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\inc -I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc -I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc\ghs -I..\src\BSW\SystemServices\StbM -I..\src\BSW\SystemServices\WdgIf -I..\src\BSW\SystemServices\WdgM -I..\src\CommmonInclude -I..\src\CPU -I..\src\RTE\APP -I..\src\RTE\Rte -I..\src\RTE\StaticCode -IC:\ghs\comp_202314\lib\thumba2 -cpu=cortexm7 -fpu=vfpv5_d16 -fpu=single -thumb_divide -patch_dbo=E:\02_WuHanFD\02_GitLibrary\02_app_basic_git\06_DTF006(DFG)\yjc501-basic -Template\Build\z_Build_YJC501X-BASIC\output\Spi_Cfg.dbo -source=Spi_Cfg.c -comp -o z_Build_YJC501X-BASIC\output\Spi_Cfg.o -list=z_Build_YJC501X-BASIC\lst\Spi_Cfg.lst z_Build_YJC501X-BASIC\output\Spi_Cfg.s 
+Original File: z_Build_YJC501X-BASIC\output\Spi_Cfg.s
+Source File: Spi_Cfg.c
+Directory: E:\02_WuHanFD\02_GitLibrary\02_app_basic_git\06_DTF006(DFG)\yjc501-basic -Template\Build
+Host OS: Windows
+EASE: Copyright (C) 1983-2023 Green Hills Software.  All Rights Reserved.
+Release: Compiler v2023.1.4
+Build Directory: [Directory] merry:/export/comp_autobuild/v2023.1_co_2023-01-31/win64-cross-linux86-comp
+Revision: [VCInfo] http://toolsvc/branches/release-branch-2023-1-comp/src@731791 (built by auto-compiler)
+Revision Date: Wed Feb 01 11:08:58 2023
+
+Release Date: Wed Feb 01 11:00:00 2023
+
+                       1 ;Driver Command: ccarm -c -MD -I..\src\ASW\Handwritten\NvMBuffer
+                       2 ;		-I..\src\BSW\Cdd\Fvm -I..\src\BSW\Cdd\Icu -I..\src\BSW\Cdd\Init
+                       3 ;		-I..\src\BSW\Cdd\IoHwAb -I..\src\BSW\Cdd\Pmic
+                       4 ;		-I..\src\BSW\Cdd\PreDriver -I..\src\BSW\Cdd\Printf
+                       5 ;		-I..\src\BSW\Cdd\Sent -I..\src\BSW\Cdd\WdgInterface
+                       6 ;		-I..\src\BSW\Communication\CAN\CanIf
+                       7 ;		-I..\src\BSW\Communication\CAN\CanNm
+                       8 ;		-I..\src\BSW\Communication\CAN\CanSM
+                       9 ;		-I..\src\BSW\Communication\CAN\CanTp
+                      10 ;		-I..\src\BSW\Communication\CAN\CanTSyn
+                      11 ;		-I..\src\BSW\Communication\CAN\J1939Dcm
+                      12 ;		-I..\src\BSW\Communication\CAN\J1939Nm
+                      13 ;		-I..\src\BSW\Communication\CAN\J1939Tp
+                      14 ;		-I..\src\BSW\Communication\Common\Com
+                      15 ;		-I..\src\BSW\Communication\Common\Dcm
+                      16 ;		-I..\src\BSW\Communication\Common\NmIf
+                      17 ;		-I..\src\BSW\Communication\Common\PDUR
+                      18 ;		-I..\src\BSW\Communication\Common\SecOC
+                      19 ;		-I..\src\BSW\Communication\Common\Xcp
+                      20 ;		-I..\src\BSW\Config\BSW_Config
+                      21 ;		-I..\src\BSW\Config\BSW_Config\FC7240Fxx
+                      22 ;		-I..\src\BSW\Config\MCAL_Config\include
+                      23 ;		-I..\src\BSW\Crypto\CryInterface -I..\src\BSW\Crypto\CRYPTO
+                      24 ;		-I..\src\BSW\Crypto\CRYPTO\AES -I..\src\BSW\Crypto\CRYPTO\dh
+                      25 ;		-I..\src\BSW\Crypto\CRYPTO\Hash\sha256
+                      26 ;		-I..\src\BSW\Crypto\CRYPTO\MAC\CMAC
+                      27 ;		-I..\src\BSW\Crypto\CRYPTO\RandomGen\CTR_DRBG
+                      28 ;		-I..\src\BSW\Crypto\CRYPTO\RSA -I..\src\BSW\Crypto\CSM
+                      29 ;		-I..\src\BSW\Libraries\Crc -I..\src\BSW\Libraries\E2E
+                      30 ;		-I..\src\BSW\Libraries\IStd -I..\src\BSW\MCAL\Adc\include
+                      31 ;		-I..\src\BSW\MCAL\Base\include
+                      32 ;		-I..\src\BSW\MCAL\Base\include\MemMap
+                      33 ;		-I..\src\BSW\MCAL\Can\include -I..\src\BSW\MCAL\Common\include
+                      34 ;		-I..\src\BSW\MCAL\Dio\include -I..\src\BSW\MCAL\Fee\include
+                      35 ;		-I..\src\BSW\MCAL\Fls\include -I..\src\BSW\MCAL\Gpt\include
+                      36 ;		-I..\src\BSW\MCAL\Icu\include -I..\src\BSW\MCAL\Mcu\include
+                      37 ;		-I..\src\BSW\MCAL\Port\include -I..\src\BSW\MCAL\Pwm\include
+                      38 ;		-I..\src\BSW\MCAL\Rte\include -I..\src\BSW\MCAL\Spi\include
+                      39 ;		-I..\src\BSW\MCAL\TrgSel\include -I..\src\BSW\Memory\EEIf
+                      40 ;		-I..\src\BSW\Memory\MemIf -I..\src\BSW\Memory\NvM
+                      41 ;		-I..\src\BSW\SystemServices\BswM -I..\src\BSW\SystemServices\ComM
+                      42 ;		-I..\src\BSW\SystemServices\Dem -I..\src\BSW\SystemServices\Det
+                      43 ;		-I..\src\BSW\SystemServices\EcuM
+                      44 ;		-I..\src\BSW\SystemServices\RTOS\Extend\inc
+                      45 ;		-I..\src\BSW\SystemServices\RTOS\Kernel\inc
+                      46 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\inc
+                      47 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc
+                      48 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc\ghs
+                      49 ;		-I..\src\BSW\SystemServices\StbM
+                      50 ;		-I..\src\BSW\SystemServices\WdgIf
+
+                                                                      Page 2
+                                                              z_Build_YJC501X-BASIC\output\Spi_Cfg.s
+                      51 ;		-I..\src\BSW\SystemServices\WdgM -I..\src\CommmonInclude
+                      52 ;		-I..\src\CPU -I..\src\RTE\APP -I..\src\RTE\Rte
+                      53 ;		-I..\src\RTE\StaticCode -bsp generic -cpu=cortexm7 -fsingle
+                      54 ;		-fpu=vfpv5_d16 -align8 -littleendian -G -Onone
+                      55 ;		--incorrect_pragma_warnings -Wimplicit-int -Wshadow -Wtrigraphs
+                      56 ;		--unsigned_chars --unsigned_fields --no_commons --ghstd=last
+                      57 ;		--no_exceptions --prototype_errors -keeptempfiles -list
+                      58 ;		-object_dir=z_Build_YJC501X-BASIC\objs
+                      59 ;		-list_dir=z_Build_YJC501X-BASIC/lst -DDEBUG -D__TARGET_USE_FPU
+                      60 ;		-DOS_ENABLE_FPU -DENABLE_I_D_CACHE -preprocess_assembly_files
+                      61 ;		--gnu_asm -dwarf2 -DUART_PRINTF -filetype.c
+                      62 ;		..\src\BSW\Config\MCAL_Config\src\Spi_Cfg.c -o
+                      63 ;		z_Build_YJC501X-BASIC\output\Spi_Cfg.o
+                      64 ;Source File:   ..\src\BSW\Config\MCAL_Config\src\Spi_Cfg.c
+                      65 ;Directory:     
+                      66 ;		E:\02_WuHanFD\02_GitLibrary\02_app_basic_git\06_DTF006(DFG)\yjc501-basic
+                      67 ;		-Template\Build
+                      68 ;Compile Date:  Sat Dec 12 01:12:54 2026
+                      69 ;Host OS:       Win64
+                      70 ;Version:       C-ARM 2023.1.4 RELEASE VERSION
+                      71 ;Release:       Compiler v2023.1.4
+                      72 ;Revision Date: Wed Feb 01 11:14:05 2023
+                      73 ;Release Date:  Wed Feb 01 11:00:00 2023
+                      74 ; ecom  -g -w
+                      75 
+                      76 	.ghsnote info, 29, 3, 640
+                      77 	.text
+                      78 ..bof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CSpi_Cfg...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B1C2F16..0::
+                      79 ..eof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CSpi_Cfg...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B1C2F16..0::
+                      80 	.section	.debug_abbrev		;off: 0
+                      81 .Ldw_abbr_begin:
+                      82 	.section	.debug_str		;off: 0
+                      83 .Ldw_str_begin:
+                      84 	.section	.debug_info		;off: 0
+                      85 .Ldw_begin:
+00000000 00000028     86 	.data.b	40,0,0,0
+00000004 0002         87 	.data.b	2,0
+00000006 00000000*    88 	.data.w	.Ldw_abbr_begin
+0000000a 04           89 	.data.b	4
+0000000b 01           90 	.data.b	1
+0000000c 00000000*    91 	.data.w	..bof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CSpi_Cfg...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B1C2F16..0
+00000010 00000000*    92 	.data.w	..eof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CSpi_Cfg...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B1C2F16..0
+                      93 	.section	.debug_str		;off: 0
+00000000 735c2e2e     94 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,77,67,65,76,95,67,111,110,102,105,103,92,115,114,99,92,83,112,105,95,67,102,103,46,99,0
+00000004 425c6372 
+00000008 435c5753 
+0000000c 69666e6f 
+00000010 434d5c67 
+00000014 435f4c41 
+00000018 69666e6f 
+0000001c 72735c67 
+00000020 70535c63 
+00000024 66435f69 
+00000028 00632e67 
+                      95 	.section	.debug_info		;off: 20
+00000014 00000000*    96 	.data.w	.Ldw_str_begin
+                      97 	.section	.debug_str		;off: 44
+0000002c 305c3a45     98 	.data.b	69,58,92,48,50,95,87,117,72,97,110,70,68,92,48,50,95,71,105,116,76,105,98,114,97,114,121,92,48,50,95,97,112,112,95,98,97,115,105,99,95,103,105,116,92,48,54,95,68,84,70,48,48,54,40,68,70,71,41,92
+00000030 75575f32 
+00000034 466e6148 
+00000038 32305c44 
+
+                                                                      Page 3
+                                                              z_Build_YJC501X-BASIC\output\Spi_Cfg.s
+0000003c 7469475f 
+00000040 7262694c 
+00000044 5c797261 
+00000048 615f3230 
+0000004c 625f7070 
+00000050 63697361 
+00000054 7469675f 
+00000058 5f36305c 
+0000005c 30465444 
+00000060 44283630 
+00000064 5c294746 
+00000068 35636a79     99 	.data.b	121,106,99,53,48,49,45,98,97,115,105,99,32,45,84,101,109,112,108,97,116,101,92,66,117,105,108,100,0
+0000006c 622d3130 
+00000070 63697361 
+00000074 65542d20 
+00000078 616c706d 
+0000007c 425c6574 
+00000080 646c6975 
+00000084 00 
+                     100 	.section	.debug_info		;off: 24
+00000018 00000000*   101 	.data.w	.Ldw_str_begin+44
+                     102 	.section	.debug_str		;off: 133
+00000085 20534847    103 	.data.b	71,72,83,32,67,32,50,48,50,51,46,49,46,52,32,91,100,117,97,108,93,0
+00000089 30322043 
+0000008d 312e3332 
+00000091 5b20342e 
+00000095 6c617564 
+00000099 005d 
+                     104 	.section	.debug_info		;off: 28
+0000001c 00000000*   105 	.data.w	.Ldw_str_begin+133
+00000020 0001        106 	.data.b	1,0
+00000022 00000000*   107 	.data.w	.Ldw_line_begin
+00000026 00000000*   108 	.data.w	.Ldw_macinfo_begin
+0000002a 00          109 	.data.b	0
+                     110 
+                     111 	.section	.debug_abbrev		;off: 0
+00000000 01          112 	.data.b	1
+00000001 11          113 	.data.b	17
+00000002 01          114 	.data.b	1
+00000003 0111        115 	.data.b	17,1
+00000005 0112        116 	.data.b	18,1
+00000007 0e03        117 	.data.b	3,14
+00000009 0e1b        118 	.data.b	27,14
+0000000b 0e25        119 	.data.b	37,14
+0000000d 0513        120 	.data.b	19,5
+0000000f 0610        121 	.data.b	16,6
+00000011 0643        122 	.data.b	67,6
+00000013 0b42        123 	.data.b	66,11
+00000015 0000        124 	.data.b	0,0
+                     125 
+                     126 	.section	.debug_line		;off: 0
+                     127 .Ldw_line_begin:
+00000000 00000148    128 	.data.b	72,1,0,0
+00000004 0002        129 	.data.b	2,0
+00000006 00000142    130 	.data.b	66,1,0,0
+0000000a 01          131 	.data.b	1
+0000000b 00          132 	.data.b	0
+0000000c 00          133 	.data.b	0
+0000000d 04          134 	.data.b	4
+0000000e 0a          135 	.data.b	10
+0000000f 010100      136 	.data.b	0,1,1
+
+                                                                      Page 4
+                                                              z_Build_YJC501X-BASIC\output\Spi_Cfg.s
+00000012 000101      137 	.data.b	1,1,0
+00000015 010000      138 	.data.b	0,0,1
+00000018 00          139 	.data.b	0
+00000019 735c2e2e    140 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,77,67,65,76,95,67,111,110,102,105,103,92,115,114,99,92,83,112,105,95,67,102,103,46,99,0
+0000001d 425c6372 
+00000021 435c5753 
+00000025 69666e6f 
+00000029 434d5c67 
+0000002d 435f4c41 
+00000031 69666e6f 
+00000035 72735c67 
+00000039 70535c63 
+0000003d 66435f69 
+00000041 00632e67 
+00000045 000000      141 	.data.b	0,0,0
+00000048 735c2e2e    142 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,77,67,65,76,95,67,111,110,102,105,103,92,105,110,99,108,117,100,101,92,83,112,105,95,67,102,103,46,104,0
+0000004c 425c6372 
+00000050 435c5753 
+00000054 69666e6f 
+00000058 434d5c67 
+0000005c 435f4c41 
+00000060 69666e6f 
+00000064 6e695c67 
+00000068 64756c63 
+0000006c 70535c65 
+00000070 66435f69 
+00000074 00682e67 
+00000078 000000      143 	.data.b	0,0,0
+0000007b 735c2e2e    144 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,83,116,100,95,84,121,112,101,115,46,104,0
+0000007f 435c6372 
+00000083 6d6d6d6f 
+00000087 6e496e6f 
+0000008b 64756c63 
+0000008f 74535c65 
+00000093 79545f64 
+00000097 2e736570 
+0000009b 0068 
+0000009d 000000      145 	.data.b	0,0,0
+000000a0 735c2e2e    146 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,80,108,97,116,102,111,114,109,95,84,121,112,101,115,46,104,0
+000000a4 435c6372 
+000000a8 6d6d6d6f 
+000000ac 6e496e6f 
+000000b0 64756c63 
+000000b4 6c505c65 
+000000b8 6f667461 
+000000bc 545f6d72 
+000000c0 73657079 
+000000c4 00682e 
+000000c7 000000      147 	.data.b	0,0,0
+000000ca 735c2e2e    148 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,46,104,0
+000000ce 435c6372 
+000000d2 6d6d6d6f 
+000000d6 6e496e6f 
+000000da 64756c63 
+000000de 6f435c65 
+000000e2 6c69706d 
+000000e6 682e7265 
+000000ea 00 
+000000eb 000000      149 	.data.b	0,0,0
+000000ee 735c2e2e    150 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,95,67,102,103,46,104,0
+000000f2 435c6372 
+
+                                                                      Page 5
+                                                              z_Build_YJC501X-BASIC\output\Spi_Cfg.s
+000000f6 6d6d6d6f 
+000000fa 6e496e6f 
+000000fe 64756c63 
+00000102 6f435c65 
+00000106 6c69706d 
+0000010a 435f7265 
+0000010e 682e6766 
+00000112 00 
+00000113 000000      151 	.data.b	0,0,0
+00000116 735c2e2e    152 	.data.b	46,46,92,115,114,99,92,66,83,87,92,77,67,65,76,92,66,97,115,101,92,105,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,68,101,102,105,110,105,116,105,111,110,46,104,0
+0000011a 425c6372 
+0000011e 4d5c5753 
+00000122 5c4c4143 
+00000126 65736142 
+0000012a 636e695c 
+0000012e 6564756c 
+00000132 6d6f435c 
+00000136 656c6970 
+0000013a 66654472 
+0000013e 74696e69 
+00000142 2e6e6f69 
+00000146 0068 
+00000148 000000      153 	.data.b	0,0,0
+0000014b 00          154 	.data.b	0
+                     155 	.section	.debug_macinfo		;off: 0
+                     156 .Ldw_macinfo_begin:
+                     157 	.section	.debug_info		;off: 43
+0000002b 00          158 	.data.b	0
+                     159 
+                     160 	.section	.debug_macinfo		;off: 0
+00000000 01          161 	.data.b	1
+00000001 00          162 	.data.b	0
+00000002 68675f5f    163 	.data.b	95,95,103,104,115,95,95,32,49,0
+00000006 205f5f73 
+0000000a 0031 
+0000000c 03          164 	.data.b	3
+0000000d 00          165 	.data.b	0
+0000000e 01          166 	.data.b	1
+0000000f 03          167 	.data.b	3
+00000010 2f          168 	.data.b	47
+00000011 02          169 	.data.b	2
+00000012 03          170 	.data.b	3
+00000013 2d          171 	.data.b	45
+00000014 03          172 	.data.b	3
+00000015 03          173 	.data.b	3
+00000016 1d          174 	.data.b	29
+00000017 04          175 	.data.b	4
+00000018 03          176 	.data.b	3
+00000019 2a          177 	.data.b	42
+0000001a 05          178 	.data.b	5
+0000001b 03          179 	.data.b	3
+0000001c 1b          180 	.data.b	27
+0000001d 06          181 	.data.b	6
+0000001e 04          182 	.data.b	4
+0000001f 03          183 	.data.b	3
+00000020 1c          184 	.data.b	28
+00000021 07          185 	.data.b	7
+00000022 04          186 	.data.b	4
+00000023 01          187 	.data.b	1
+00000024 44          188 	.data.b	68
+00000025 4f495f5f    189 	.data.b	95,95,73,79,32,118,111,108,97,116,105,108,101,0
+
+                                                                      Page 6
+                                                              z_Build_YJC501X-BASIC\output\Spi_Cfg.s
+00000029 6c6f7620 
+0000002d 6c697461 
+00000031 0065 
+00000033 04          190 	.data.b	4
+00000034 01          191 	.data.b	1
+00000035 53          192 	.data.b	83
+00000036 5f555043    193 	.data.b	67,80,85,95,84,89,80,69,95,51,50,32,51,50,0
+0000003a 45505954 
+0000003e 2032335f 
+00000042 003233 
+00000045 01          194 	.data.b	1
+00000046 59          195 	.data.b	89
+00000047 5f555043    196 	.data.b	67,80,85,95,84,89,80,69,95,54,52,32,54,52,0
+0000004b 45505954 
+0000004f 2034365f 
+00000053 003436 
+00000056 01          197 	.data.b	1
+00000057 77          198 	.data.b	119
+00000058 5f555043    199 	.data.b	67,80,85,95,84,89,80,69,32,40,67,80,85,95,84,89,80,69,95,51,50,41,0
+0000005c 45505954 
+00000060 50432820 
+00000064 59545f55 
+00000068 335f4550 
+0000006c 002932 
+0000006f 04          200 	.data.b	4
+00000070 01          201 	.data.b	1
+00000071 39          202 	.data.b	57
+00000072 5f445453    203 	.data.b	83,84,68,95,79,70,70,32,40,48,41,0
+00000076 2046464f 
+0000007a 00293028 
+0000007e 04          204 	.data.b	4
+0000007f 01          205 	.data.b	1
+00000080 4f          206 	.data.b	79
+00000081 5f495053    207 	.data.b	83,80,73,95,77,85,76,84,73,67,79,82,69,95,69,78,65,66,76,69,68,32,40,83,84,68,95,79,70,70,41,0
+00000085 544c554d 
+00000089 524f4349 
+0000008d 4e455f45 
+00000091 454c4241 
+00000095 53282044 
+00000099 4f5f4454 
+0000009d 00294646 
+000000a1 04          208 	.data.b	4
+000000a2 04          209 	.data.b	4
+000000a3 00          210 	.data.b	0
+                     211 	.section	.debug_abbrev		;off: 23
+00000017 00          212 	.data.b	0

@@ -1,0 +1,12 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\Icu\src\Icu.c
+..\..\..\..\..\..\src\BSW\MCAL\Icu\src\Icu_Aontimer.c
+..\..\..\..\..\..\src\BSW\MCAL\Icu\src\Icu_Cmp.c
+..\..\..\..\..\..\src\BSW\MCAL\Icu\src\Icu_Eftu_Tim.c
+..\..\..\..\..\..\src\BSW\MCAL\Icu\src\Icu_Fcpit.c
+..\..\..\..\..\..\src\BSW\MCAL\Icu\src\Icu_Ftu.c
+..\..\..\..\..\..\src\BSW\MCAL\Icu\src\Icu_Hw.c
+..\..\..\..\..\..\src\BSW\MCAL\Icu\src\Icu_Ism.c
+..\..\..\..\..\..\src\BSW\MCAL\Icu\src\Icu_Port.c
+..\..\..\..\..\..\src\BSW\MCAL\Icu\src\Icu_Tpu.c

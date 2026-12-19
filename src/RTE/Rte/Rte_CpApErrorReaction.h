@@ -1,0 +1,360 @@
+/**
+ * COPYRIGHT
+ * ---------------------------------------------------------------------------------------------------------------------
+ * Copyright (c) iSOFT INFRASTRUCTURE SOFTWARE CO., LTD. This software is proprietary to
+ * iSOFT INFRASTRUCTURE SOFTWARE CO., LTD., and all rights are reserved by iSOFT INFRASTRUCTURE SOFTWARE CO., LTD.
+ * Without the express written permission of the company, no organization or individual may copy, install, trial,
+ * distribute, or reverse engineer this software. For terms of use and further details, please refer to the End User
+ * License Agreement (EULA) or contact us business@i-soft.com.cn for more assistance.
+ *
+ * This file contains code from iSoft, which is licensed under the LGPL-2.1. However, due to a special exception,
+ * you are not required to comply with the provisions of section 6a of LGPL-2.1. Specifically, you may distribute
+ * your software, including this file, under terms of your choice, including proprietary licenses, without needing to
+ * provide the source code or object code as specified in section 6a. For more details, please refer to the project's
+ * LICENSE and EXCEPTION files and the specific exception statement.
+ * ---------------------------------------------------------------------------------------------------------------------
+ * FILE DESCRIPTION
+ * ---------------------------------------------------------------------------------------------------------------------
+ * @MCU               : FC7240F2MDS
+ * @file              : Rte_CpApErrorReaction.h
+ * @license           : 
+ * @licenseExpiryDate : 
+ * @date              : 2026-10-26 17:52:10
+ * @customer          : iSoft
+ * @description       : Application Header File for SWC-CpApErrorReaction
+ * @toolVersion       : 2.2.0.3
+ **********************************************************************************************************************/
+
+#ifndef RTE_CPAPERRORREACTION_H
+#define RTE_CPAPERRORREACTION_H
+/* PRQA S 1335, 1336, 3001 EOF */ /* VL_Rte_NoFuncParaIdentifier */
+/* PRQA S 3451, 3449, 1513, 1510, 1707, 1758, 1756 EOF */ /* VL_Rte_Redeclaration */
+/* PRQA S 0787, 1710, 1712, 0786 EOF */ /* VL_Rte_SimilarIdentifier */
+/* PRQA S 1753 EOF */ /* VL_Rte_NoDefination */
+/* PRQA S 1507, 1506 EOF */ /* VL_Rte_Mutitypedef */
+/* PRQA S 3472 EOF */ /* VL_Rte_MaCroDefExpression */
+/* PRQA S 0844 EOF */ /* VL_Rte_UniqueDefinition */
+#ifndef RTE_CORE
+#ifdef RTE_APPLICATION_HEADER_FILE
+#error "Multiple application header files included."
+#endif
+#define RTE_APPLICATION_HEADER_FILE
+#endif
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif /* __cplusplus */
+
+/*******************************************************************************
+**                      Include Section                                       **
+*******************************************************************************/
+#include "Rte_CpApErrorReaction_Type.h"
+#include "Rte_DataHandleType.h"
+
+/*******************************************************************************
+**                      Global Macros                                         **
+*******************************************************************************/
+
+/* Application Errors */
+#define RTE_E_FunctionInhibition_E_NOT_OK 1U
+#define RTE_E_FunctionInhibition_E_OK 0U
+#define RTE_E_CddIf_DEM_CLEAR_BUSY 5U
+#define RTE_E_CddIf_DEM_CLEAR_FAILED 3U
+#define RTE_E_CddIf_DEM_CLEAR_MEMORY_ERROR 6U
+#define RTE_E_CddIf_DEM_CLEAR_PENDING 4U
+#define RTE_E_CddIf_DEM_CLEAR_WRONG_DTC 1U
+#define RTE_E_CddIf_DEM_CLEAR_WRONG_DTCORIGIN 2U
+#define RTE_E_CddIf_E_OK 0U
+#define RTE_E_DiagnosticMonitor_E_NOT_OK 1U
+#define RTE_E_DiagnosticMonitor_E_OK 0U
+#define RTE_E_PiErrorReactionService_ASSIST_CUTOFF 4U
+#define RTE_E_PiErrorReactionService_ASSIST_FADEOUT 3U
+#define RTE_E_PiErrorReactionService_ASSIST_LIMPHOME 2U
+#define RTE_E_PiErrorReactionService_ASSIST_ON 1U
+#define RTE_E_PiErrorReactionService_PRE_OFF 9U
+#define RTE_E_PiErrorReactionService_PRE_ON 8U
+#define RTE_E_PiErrorReactionService_WLP_OFF 5U
+#define RTE_E_PiErrorReactionService_WLP_ON_RED 6U
+#define RTE_E_PiErrorReactionService_WLP_ON_YELLOW 7U
+
+
+/*******************************************************************************
+**                      External Variable                                     **
+*******************************************************************************/
+
+
+/*******************************************************************************
+**                      Global Data Types                                     **
+*******************************************************************************/
+
+
+
+/*******************************************************************************
+**                      Global Data Declaration                               **
+*******************************************************************************/
+
+
+
+/*******************************************************************************
+**                      Global Functions                                      **
+*******************************************************************************/
+Std_ReturnType Rte_Call_Func_FiMFID_ASSIST_CUTOFF_GetFunctionPermission_CpApErrorReaction(Boolean* Permission);
+Std_ReturnType Rte_Call_Func_FiMFID_ASSIST_FADEOUT_GetFunctionPermission_CpApErrorReaction(Boolean* Permission);
+Std_ReturnType Rte_Call_Func_FiMFID_ASSIST_LIMPHOME_GetFunctionPermission_CpApErrorReaction(Boolean* Permission);
+Std_ReturnType Rte_Call_Func_FiMFID_WLP_ON_YELLOW_GetFunctionPermission_CpApErrorReaction(Boolean* Permission);
+Std_ReturnType Rte_Call_Func_FiMFID_PRE_OFF_GetFunctionPermission_CpApErrorReaction(Boolean* Permission);
+Std_ReturnType Rte_Call_Func_FiMFID_WLP_ON_RED_GetFunctionPermission_CpApErrorReaction(Boolean* Permission);
+Std_ReturnType Rte_Call_Cdd_ClearDTC_CpApErrorReaction(UInt32 DTC, Dem_DTCFormatType DTCFormat, Dem_DTCOriginType DTCOrigin);
+Std_ReturnType Rte_Call_Event_ID_OS_ACCESS_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_CALLEVEL_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_CORE_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_DISABLEDINT_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_ID_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_ILLEGAL_ADDRESS_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_INTERFERENCE_DEADLOCK_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_LIMIT_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_MISSINGEND_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_NESTING_DEADLOCK_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_NOFUNC_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_PARAM_POINTER_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_PROTECTION_ARRIVAL_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_PROTECTION_EXCEPTION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_PROTECTION_LOCKED_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_PROTECTION_MEMORY_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_PROTECTION_RATE_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_PROTECTION_TIME_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_RATE_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_RESOURCE_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_SERVICEID_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_SPINLOCK_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_STACKFAULT_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_STATE_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_OS_VALUE_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_ERROR_TASK_BUDGET_OVRRUN_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_HTXDTSRESULT_TEST_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_HTXFWCHECK_TEST_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_HTXLBIST_TEST_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_HTXMONBIST_TEST_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_HTXREGMON_TEST_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_HTXSFRTST_CMPTEST_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_HTXSFRTST_CRCTEST_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_HTXSMUALIVEALARM_TEST_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_HTXVMTMBIST_TEST_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_SWDGM_SERVICE_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_TSTM_INIT_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_TSTM_RUNTIME_TEST_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_TSTM_STARTUP_TEST_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SAFETPACK_TSTM_SWITCH_TO_RUN_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_ACCESS_ENABLE_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_CAN_SRAM_MONITOR_ERROR_CORRECTION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_CAN_SRAM_MONITOR_ERROR_DETECTION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_CCU_BACKUP_CLOCK_ALARM_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_CCU_SAFETY_CORRECTABLE_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_CONVERTER0_PHASE_SYNCHRONIZER_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_CPU0_EXCEPTION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_CPU0_LOCKSTEP_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_CPU0_MPU_ACCESS_VIOLATION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_CPU0_PFLASH0_READ_PATH_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_DMA_SRI_ECC_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_FSI_FLASH_STORED_CONFIGURATION_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_FSI_PFLASH_ECC_OR_EDC_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_FSP_ACTIVATION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_HSM_VOLTAGE_ALARM_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_INT_EDC_CONFIGURATION_AND_DATA_PATH_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_MISC_SRAM_MONITOR_ERROR_CORRECTION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_MISC_SRAM_MONITOR_ERROR_DETECTION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_PMS_TEMPERATURE_OVERFLOW_OR_UNDERLOW_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_PMS_VOLTAGE_ALARM_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SAFETY_FLIP_FLOP_CORRECTABLE_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SAFETY_FLIP_FLOP_UNCORRECTABLE_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SAFETY_UNCORRECTABLE_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SBCU_SPB_BUS_ERROR_EVENT_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SCU_EXTERNAL_EMERGENCY_STOP_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SCU_LBIST_ALARM_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SCU_LBIST_TEST_MODE_ALARM_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SCU_LOCKSTEP_DUAL_RAIL_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SCU_OSC_CLOCK_FREQUENCY_OUT_OF_RANGE_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SCU_PAD_HEATING_ALARM_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SCU_PLL_DCO_LOSS_LOCK_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SCU_UNDER_OR_OVER_TEMPERATURE_ALARM_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SCU_WATCHDOG_TIME_OUT_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SOFTWARE_ALARM0_WDGM_WDG_TIMEOUT_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SOFTWARE_ALARM1_WDGM_WDG_SETTRIGGER_CONDITION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SRAM_MONITOR_ERROR_CORRECTION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SRAM_MONITOR_ERROR_DETECTION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SRI_EDC_PHASE_ERROR_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SRI_END_TO_END_EDC_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_SRI_XBAR0_BUS_ERROR_EVENT_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_TIMER_0_TIME_OUT_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_SMU_UNKNOWN_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_ARITHMETIC_OVERFLOW_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_CALL_DEPTH_OVERFLOW_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_CALL_DEPTH_UNDERFLOW_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_CALL_STACK_UNDERFLOW_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_CONTEXT_TYPE_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_COPROCESSOR_TRAP_ASYNCHRONOUS_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_DATA_ACCESS_SYNCHRONOUS_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_DATA_ACESS_ASYNCHRONOUS_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_DATA_ADDRESS_ALIGN_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_DATA_MEMORY_INTEGRITY_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_FREE_CONTEXT_LIST_DEPLETION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_FREE_CONTEXT_LIST_UNDERFLOW_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_ILLEGAL_OPCODE_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_INVALID_LOCAL_MEMORY_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_INVALID_OPERAND_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_NESTING_ERRORE_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_NMI_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_PROGRAM_FETCH_SYNCHRONOUS_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_PROGRAM_MEMORY_INTEGRITY_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_STICKY_ARITHMETIC_OVERFLOW_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_TEMPORAL_ASYNCHRONOUS_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_UNIMPLEMENTED_OPCODE_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_VIRTUAL_ADDRESS_FILL_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+Std_ReturnType Rte_Call_Event_ID_TRAP_VIRTUAL_ADDRESS_PROTECTION_FAILURE_SetEventStatus_CpApErrorReaction(Dem_EventStatusType EventStatus);
+const IdtErrorReation_Con * Rte_CData_CpApErrorReaction_CptErrorReation_Con(void);
+
+/* RTE-Component Interface. */ 
+#ifndef RTE_CORE
+/* Client-Server API Mapping */
+#define Rte_Call_Func_FiMFID_ASSIST_CUTOFF_GetFunctionPermission Rte_Call_Func_FiMFID_ASSIST_CUTOFF_GetFunctionPermission_CpApErrorReaction
+#define Rte_Call_Func_FiMFID_ASSIST_FADEOUT_GetFunctionPermission Rte_Call_Func_FiMFID_ASSIST_FADEOUT_GetFunctionPermission_CpApErrorReaction
+#define Rte_Call_Func_FiMFID_ASSIST_LIMPHOME_GetFunctionPermission Rte_Call_Func_FiMFID_ASSIST_LIMPHOME_GetFunctionPermission_CpApErrorReaction
+#define Rte_Call_Func_FiMFID_WLP_ON_YELLOW_GetFunctionPermission Rte_Call_Func_FiMFID_WLP_ON_YELLOW_GetFunctionPermission_CpApErrorReaction
+#define Rte_Call_Func_FiMFID_PRE_OFF_GetFunctionPermission Rte_Call_Func_FiMFID_PRE_OFF_GetFunctionPermission_CpApErrorReaction
+#define Rte_Call_Func_FiMFID_WLP_ON_RED_GetFunctionPermission Rte_Call_Func_FiMFID_WLP_ON_RED_GetFunctionPermission_CpApErrorReaction
+#define Rte_Call_Cdd_ClearDTC Rte_Call_Cdd_ClearDTC_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_ACCESS_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_ACCESS_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_CALLEVEL_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_CALLEVEL_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_CORE_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_CORE_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_DISABLEDINT_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_DISABLEDINT_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_ID_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_ID_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_ILLEGAL_ADDRESS_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_ILLEGAL_ADDRESS_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_INTERFERENCE_DEADLOCK_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_INTERFERENCE_DEADLOCK_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_LIMIT_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_LIMIT_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_MISSINGEND_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_MISSINGEND_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_NESTING_DEADLOCK_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_NESTING_DEADLOCK_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_NOFUNC_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_NOFUNC_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_PARAM_POINTER_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_PARAM_POINTER_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_PROTECTION_ARRIVAL_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_PROTECTION_ARRIVAL_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_PROTECTION_EXCEPTION_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_PROTECTION_EXCEPTION_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_PROTECTION_LOCKED_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_PROTECTION_LOCKED_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_PROTECTION_MEMORY_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_PROTECTION_MEMORY_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_PROTECTION_RATE_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_PROTECTION_RATE_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_PROTECTION_TIME_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_PROTECTION_TIME_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_RATE_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_RATE_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_RESOURCE_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_RESOURCE_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_SERVICEID_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_SERVICEID_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_SPINLOCK_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_SPINLOCK_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_STACKFAULT_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_STACKFAULT_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_STATE_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_STATE_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_OS_VALUE_FAILURE_SetEventStatus Rte_Call_Event_ID_OS_VALUE_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_ERROR_TASK_BUDGET_OVRRUN_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_ERROR_TASK_BUDGET_OVRRUN_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_HTXDTSRESULT_TEST_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_HTXDTSRESULT_TEST_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_HTXFWCHECK_TEST_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_HTXFWCHECK_TEST_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_HTXLBIST_TEST_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_HTXLBIST_TEST_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_HTXMONBIST_TEST_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_HTXMONBIST_TEST_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_HTXREGMON_TEST_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_HTXREGMON_TEST_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_HTXSFRTST_CMPTEST_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_HTXSFRTST_CMPTEST_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_HTXSFRTST_CRCTEST_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_HTXSFRTST_CRCTEST_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_HTXSMUALIVEALARM_TEST_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_HTXSMUALIVEALARM_TEST_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_HTXVMTMBIST_TEST_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_HTXVMTMBIST_TEST_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_SWDGM_SERVICE_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_SWDGM_SERVICE_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_TSTM_INIT_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_TSTM_INIT_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_TSTM_RUNTIME_TEST_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_TSTM_RUNTIME_TEST_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_TSTM_STARTUP_TEST_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_TSTM_STARTUP_TEST_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SAFETPACK_TSTM_SWITCH_TO_RUN_FAILURE_SetEventStatus Rte_Call_Event_ID_SAFETPACK_TSTM_SWITCH_TO_RUN_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_ACCESS_ENABLE_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_ACCESS_ENABLE_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_CAN_SRAM_MONITOR_ERROR_CORRECTION_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_CAN_SRAM_MONITOR_ERROR_CORRECTION_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_CAN_SRAM_MONITOR_ERROR_DETECTION_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_CAN_SRAM_MONITOR_ERROR_DETECTION_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_CCU_BACKUP_CLOCK_ALARM_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_CCU_BACKUP_CLOCK_ALARM_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_CCU_SAFETY_CORRECTABLE_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_CCU_SAFETY_CORRECTABLE_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_CONVERTER0_PHASE_SYNCHRONIZER_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_CONVERTER0_PHASE_SYNCHRONIZER_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_CPU0_EXCEPTION_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_CPU0_EXCEPTION_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_CPU0_LOCKSTEP_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_CPU0_LOCKSTEP_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_CPU0_MPU_ACCESS_VIOLATION_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_CPU0_MPU_ACCESS_VIOLATION_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_CPU0_PFLASH0_READ_PATH_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_CPU0_PFLASH0_READ_PATH_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_DMA_SRI_ECC_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_DMA_SRI_ECC_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_FSI_FLASH_STORED_CONFIGURATION_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_FSI_FLASH_STORED_CONFIGURATION_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_FSI_PFLASH_ECC_OR_EDC_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_FSI_PFLASH_ECC_OR_EDC_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_FSP_ACTIVATION_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_FSP_ACTIVATION_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_HSM_VOLTAGE_ALARM_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_HSM_VOLTAGE_ALARM_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_INT_EDC_CONFIGURATION_AND_DATA_PATH_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_INT_EDC_CONFIGURATION_AND_DATA_PATH_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_MISC_SRAM_MONITOR_ERROR_CORRECTION_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_MISC_SRAM_MONITOR_ERROR_CORRECTION_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_MISC_SRAM_MONITOR_ERROR_DETECTION_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_MISC_SRAM_MONITOR_ERROR_DETECTION_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_PMS_TEMPERATURE_OVERFLOW_OR_UNDERLOW_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_PMS_TEMPERATURE_OVERFLOW_OR_UNDERLOW_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_PMS_VOLTAGE_ALARM_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_PMS_VOLTAGE_ALARM_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SAFETY_FLIP_FLOP_CORRECTABLE_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SAFETY_FLIP_FLOP_CORRECTABLE_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SAFETY_FLIP_FLOP_UNCORRECTABLE_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SAFETY_FLIP_FLOP_UNCORRECTABLE_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SAFETY_UNCORRECTABLE_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SAFETY_UNCORRECTABLE_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SBCU_SPB_BUS_ERROR_EVENT_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SBCU_SPB_BUS_ERROR_EVENT_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SCU_EXTERNAL_EMERGENCY_STOP_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SCU_EXTERNAL_EMERGENCY_STOP_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SCU_LBIST_ALARM_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SCU_LBIST_ALARM_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SCU_LBIST_TEST_MODE_ALARM_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SCU_LBIST_TEST_MODE_ALARM_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SCU_LOCKSTEP_DUAL_RAIL_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SCU_LOCKSTEP_DUAL_RAIL_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SCU_OSC_CLOCK_FREQUENCY_OUT_OF_RANGE_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SCU_OSC_CLOCK_FREQUENCY_OUT_OF_RANGE_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SCU_PAD_HEATING_ALARM_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SCU_PAD_HEATING_ALARM_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SCU_PLL_DCO_LOSS_LOCK_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SCU_PLL_DCO_LOSS_LOCK_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SCU_UNDER_OR_OVER_TEMPERATURE_ALARM_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SCU_UNDER_OR_OVER_TEMPERATURE_ALARM_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SCU_WATCHDOG_TIME_OUT_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SCU_WATCHDOG_TIME_OUT_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SOFTWARE_ALARM0_WDGM_WDG_TIMEOUT_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SOFTWARE_ALARM0_WDGM_WDG_TIMEOUT_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SOFTWARE_ALARM1_WDGM_WDG_SETTRIGGER_CONDITION_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SOFTWARE_ALARM1_WDGM_WDG_SETTRIGGER_CONDITION_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SRAM_MONITOR_ERROR_CORRECTION_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SRAM_MONITOR_ERROR_CORRECTION_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SRAM_MONITOR_ERROR_DETECTION_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SRAM_MONITOR_ERROR_DETECTION_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SRI_EDC_PHASE_ERROR_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SRI_EDC_PHASE_ERROR_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SRI_END_TO_END_EDC_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SRI_END_TO_END_EDC_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_SRI_XBAR0_BUS_ERROR_EVENT_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_SRI_XBAR0_BUS_ERROR_EVENT_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_TIMER_0_TIME_OUT_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_TIMER_0_TIME_OUT_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_SMU_UNKNOWN_FAILURE_SetEventStatus Rte_Call_Event_ID_SMU_UNKNOWN_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_ARITHMETIC_OVERFLOW_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_ARITHMETIC_OVERFLOW_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_CALL_DEPTH_OVERFLOW_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_CALL_DEPTH_OVERFLOW_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_CALL_DEPTH_UNDERFLOW_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_CALL_DEPTH_UNDERFLOW_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_CALL_STACK_UNDERFLOW_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_CALL_STACK_UNDERFLOW_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_CONTEXT_TYPE_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_CONTEXT_TYPE_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_COPROCESSOR_TRAP_ASYNCHRONOUS_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_COPROCESSOR_TRAP_ASYNCHRONOUS_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_DATA_ACCESS_SYNCHRONOUS_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_DATA_ACCESS_SYNCHRONOUS_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_DATA_ACESS_ASYNCHRONOUS_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_DATA_ACESS_ASYNCHRONOUS_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_DATA_ADDRESS_ALIGN_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_DATA_ADDRESS_ALIGN_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_DATA_MEMORY_INTEGRITY_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_DATA_MEMORY_INTEGRITY_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_FREE_CONTEXT_LIST_DEPLETION_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_FREE_CONTEXT_LIST_DEPLETION_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_FREE_CONTEXT_LIST_UNDERFLOW_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_FREE_CONTEXT_LIST_UNDERFLOW_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_ILLEGAL_OPCODE_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_ILLEGAL_OPCODE_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_INVALID_LOCAL_MEMORY_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_INVALID_LOCAL_MEMORY_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_INVALID_OPERAND_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_INVALID_OPERAND_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_NESTING_ERRORE_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_NESTING_ERRORE_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_NMI_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_NMI_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_PROGRAM_FETCH_SYNCHRONOUS_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_PROGRAM_FETCH_SYNCHRONOUS_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_PROGRAM_MEMORY_INTEGRITY_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_PROGRAM_MEMORY_INTEGRITY_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_STICKY_ARITHMETIC_OVERFLOW_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_STICKY_ARITHMETIC_OVERFLOW_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_TEMPORAL_ASYNCHRONOUS_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_TEMPORAL_ASYNCHRONOUS_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_UNIMPLEMENTED_OPCODE_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_UNIMPLEMENTED_OPCODE_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_VIRTUAL_ADDRESS_FILL_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_VIRTUAL_ADDRESS_FILL_FAILURE_SetEventStatus_CpApErrorReaction
+#define Rte_Call_Event_ID_TRAP_VIRTUAL_ADDRESS_PROTECTION_FAILURE_SetEventStatus Rte_Call_Event_ID_TRAP_VIRTUAL_ADDRESS_PROTECTION_FAILURE_SetEventStatus_CpApErrorReaction
+
+/* Calibration API Mapping */
+#define Rte_CData_CptErrorReation_Con Rte_CData_CpApErrorReaction_CptErrorReation_Con
+
+
+#endif /* RTE_CORE */
+
+/* Runnable Entity Prototype. */ 
+/* PRQA S 0624 ++ */ /* VL_Rte_DiffDataType */
+#define RTE_RUNNABLE_PpErrorReactionService_ErrorReaction_GetAssistStatus PpErrorReactionService_ErrorReaction_GetAssistStatus   
+#define RTE_RUNNABLE_PpErrorReactionService_ErrorReaction_GetPreAlarmStatus PpErrorReactionService_ErrorReaction_GetPreAlarmStatus   
+#define RTE_RUNNABLE_PpErrorReactionService_ErrorReaction_GetWlpStatus PpErrorReactionService_ErrorReaction_GetWlpStatus   
+#define RTE_RUNNABLE_RCpApErrorReaction_Init RCpApErrorReaction_Init   
+#define RTE_RUNNABLE_RCtApErrorReaction_10ms RCtApErrorReaction_10ms   
+#define RTE_RUNNABLE_RCtApErrorReaction_ClearDTC RCtApErrorReaction_ClearDTC   
+
+Std_ReturnType PpErrorReactionService_ErrorReaction_GetAssistStatus(void);
+Std_ReturnType PpErrorReactionService_ErrorReaction_GetPreAlarmStatus(void);
+Std_ReturnType PpErrorReactionService_ErrorReaction_GetWlpStatus(void);
+void RCpApErrorReaction_Init(void);
+void RCtApErrorReaction_10ms(void);
+void RCtApErrorReaction_ClearDTC(void);
+/* PRQA S 0624 -- */
+
+#ifdef __cplusplus
+} /* extern "C" */
+#endif /* __cplusplus */
+#endif /* RTE_CPAPERRORREACTION_H */

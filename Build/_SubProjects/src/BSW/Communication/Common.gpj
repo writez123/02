@@ -1,0 +1,8 @@
+#!gbuild
+[Subproject]
+Common\Com.gpj
+Common\Dcm.gpj
+Common\NmIf.gpj
+Common\PDUR.gpj
+Common\SecOC.gpj
+Common\Xcp.gpj

@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\Port\src\Port.c
+..\..\..\..\..\..\src\BSW\MCAL\Port\src\Port_Hw.c

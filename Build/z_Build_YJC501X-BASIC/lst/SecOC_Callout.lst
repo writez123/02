@@ -1,0 +1,2607 @@
+                                                                      Page 1
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+Command Line: C:\ghs\comp_202314\asarm.exe -annotate_call_return -elf -b0 -I..\src\ASW\Handwritten\NvMBuffer -I..\src\BSW\Cdd\Fvm -I..\src\BSW\Cdd\Icu -I..\src\BSW\Cdd\Init -I..\src\BSW\Cdd\IoHwAb -I..\src\BSW\Cdd\Pmic -I..\src\BSW\Cdd\PreDriver -I..\src\BSW\Cdd\Printf -I..\src\BSW\Cdd\Sent -I..\src\BSW\Cdd\WdgInterface -I..\src\BSW\Communication\CAN\CanIf -I..\src\BSW\Communication\CAN\CanNm -I..\src\BSW\Communication\CAN\CanSM -I..\src\BSW\Communication\CAN\CanTp -I..\src\BSW\Communication\CAN\CanTSyn -I..\src\BSW\Communication\CAN\J1939Dcm -I..\src\BSW\Communication\CAN\J1939Nm -I..\src\BSW\Communication\CAN\J1939Tp -I..\src\BSW\Communication\Common\Com -I..\src\BSW\Communication\Common\Dcm -I..\src\BSW\Communication\Common\NmIf -I..\src\BSW\Communication\Common\PDUR -I..\src\BSW\Communication\Common\SecOC -I..\src\BSW\Communication\Common\Xcp -I..\src\BSW\Config\BSW_Config -I..\src\BSW\Config\BSW_Config\FC7240Fxx -I..\src\BSW\Config\MCAL_Config\include -I..\src\BSW\Crypto\CryInterface -I..\src\BSW\Crypto\CRYPTO -I..\src\BSW\Crypto\CRYPTO\AES -I..\src\BSW\Crypto\CRYPTO\dh -I..\src\BSW\Crypto\CRYPTO\Hash\sha256 -I..\src\BSW\Crypto\CRYPTO\MAC\CMAC -I..\src\BSW\Crypto\CRYPTO\RandomGen\CTR_DRBG -I..\src\BSW\Crypto\CRYPTO\RSA -I..\src\BSW\Crypto\CSM -I..\src\BSW\Libraries\Crc -I..\src\BSW\Libraries\E2E -I..\src\BSW\Libraries\IStd -I..\src\BSW\MCAL\Adc\include -I..\src\BSW\MCAL\Base\include -I..\src\BSW\MCAL\Base\include\MemMap -I..\src\BSW\MCAL\Can\include -I..\src\BSW\MCAL\Common\include -I..\src\BSW\MCAL\Dio\include -I..\src\BSW\MCAL\Fee\include -I..\src\BSW\MCAL\Fls\include -I..\src\BSW\MCAL\Gpt\include -I..\src\BSW\MCAL\Icu\include -I..\src\BSW\MCAL\Mcu\include -I..\src\BSW\MCAL\Port\include -I..\src\BSW\MCAL\Pwm\include -I..\src\BSW\MCAL\Rte\include -I..\src\BSW\MCAL\Spi\include -I..\src\BSW\MCAL\TrgSel\include -I..\src\BSW\Memory\EEIf -I..\src\BSW\Memory\MemIf -I..\src\BSW\Memory\NvM -I..\src\BSW\SystemServices\BswM -I..\src\BSW\SystemServices\ComM -I..\src\BSW\SystemServices\Dem -I..\src\BSW\SystemServices\Det -I..\src\BSW\SystemServices\EcuM -I..\src\BSW\SystemServices\RTOS\Extend\inc -I..\src\BSW\SystemServices\RTOS\Kernel\inc -I..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\inc -I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc -I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc\ghs -I..\src\BSW\SystemServices\StbM -I..\src\BSW\SystemServices\WdgIf -I..\src\BSW\SystemServices\WdgM -I..\src\CommmonInclude -I..\src\CPU -I..\src\RTE\APP -I..\src\RTE\Rte -I..\src\RTE\StaticCode -IC:\ghs\comp_202314\lib\thumba2 -cpu=cortexm7 -fpu=vfpv5_d16 -fpu=single -thumb_divide -patch_dbo=E:\02_WuHanFD\02_GitLibrary\02_app_basic_git\06_DTF006(DFG)\yjc501-basic -Template\Build\z_Build_YJC501X-BASIC\output\SecOC_Callout.dbo -source=SecOC_Callout.c -comp -o z_Build_YJC501X-BASIC\output\SecOC_Callout.o -list=z_Build_YJC501X-BASIC\lst\SecOC_Callout.lst z_Build_YJC501X-BASIC\output\SecOC_Callout.s 
+Original File: z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+Source File: SecOC_Callout.c
+Directory: E:\02_WuHanFD\02_GitLibrary\02_app_basic_git\06_DTF006(DFG)\yjc501-basic -Template\Build
+Host OS: Windows
+EASE: Copyright (C) 1983-2023 Green Hills Software.  All Rights Reserved.
+Release: Compiler v2023.1.4
+Build Directory: [Directory] merry:/export/comp_autobuild/v2023.1_co_2023-01-31/win64-cross-linux86-comp
+Revision: [VCInfo] http://toolsvc/branches/release-branch-2023-1-comp/src@731791 (built by auto-compiler)
+Revision Date: Wed Feb 01 11:08:58 2023
+
+Release Date: Wed Feb 01 11:00:00 2023
+
+                       1 ;Driver Command: ccarm -c -MD -I..\src\ASW\Handwritten\NvMBuffer
+                       2 ;		-I..\src\BSW\Cdd\Fvm -I..\src\BSW\Cdd\Icu -I..\src\BSW\Cdd\Init
+                       3 ;		-I..\src\BSW\Cdd\IoHwAb -I..\src\BSW\Cdd\Pmic
+                       4 ;		-I..\src\BSW\Cdd\PreDriver -I..\src\BSW\Cdd\Printf
+                       5 ;		-I..\src\BSW\Cdd\Sent -I..\src\BSW\Cdd\WdgInterface
+                       6 ;		-I..\src\BSW\Communication\CAN\CanIf
+                       7 ;		-I..\src\BSW\Communication\CAN\CanNm
+                       8 ;		-I..\src\BSW\Communication\CAN\CanSM
+                       9 ;		-I..\src\BSW\Communication\CAN\CanTp
+                      10 ;		-I..\src\BSW\Communication\CAN\CanTSyn
+                      11 ;		-I..\src\BSW\Communication\CAN\J1939Dcm
+                      12 ;		-I..\src\BSW\Communication\CAN\J1939Nm
+                      13 ;		-I..\src\BSW\Communication\CAN\J1939Tp
+                      14 ;		-I..\src\BSW\Communication\Common\Com
+                      15 ;		-I..\src\BSW\Communication\Common\Dcm
+                      16 ;		-I..\src\BSW\Communication\Common\NmIf
+                      17 ;		-I..\src\BSW\Communication\Common\PDUR
+                      18 ;		-I..\src\BSW\Communication\Common\SecOC
+                      19 ;		-I..\src\BSW\Communication\Common\Xcp
+                      20 ;		-I..\src\BSW\Config\BSW_Config
+                      21 ;		-I..\src\BSW\Config\BSW_Config\FC7240Fxx
+                      22 ;		-I..\src\BSW\Config\MCAL_Config\include
+                      23 ;		-I..\src\BSW\Crypto\CryInterface -I..\src\BSW\Crypto\CRYPTO
+                      24 ;		-I..\src\BSW\Crypto\CRYPTO\AES -I..\src\BSW\Crypto\CRYPTO\dh
+                      25 ;		-I..\src\BSW\Crypto\CRYPTO\Hash\sha256
+                      26 ;		-I..\src\BSW\Crypto\CRYPTO\MAC\CMAC
+                      27 ;		-I..\src\BSW\Crypto\CRYPTO\RandomGen\CTR_DRBG
+                      28 ;		-I..\src\BSW\Crypto\CRYPTO\RSA -I..\src\BSW\Crypto\CSM
+                      29 ;		-I..\src\BSW\Libraries\Crc -I..\src\BSW\Libraries\E2E
+                      30 ;		-I..\src\BSW\Libraries\IStd -I..\src\BSW\MCAL\Adc\include
+                      31 ;		-I..\src\BSW\MCAL\Base\include
+                      32 ;		-I..\src\BSW\MCAL\Base\include\MemMap
+                      33 ;		-I..\src\BSW\MCAL\Can\include -I..\src\BSW\MCAL\Common\include
+                      34 ;		-I..\src\BSW\MCAL\Dio\include -I..\src\BSW\MCAL\Fee\include
+                      35 ;		-I..\src\BSW\MCAL\Fls\include -I..\src\BSW\MCAL\Gpt\include
+                      36 ;		-I..\src\BSW\MCAL\Icu\include -I..\src\BSW\MCAL\Mcu\include
+                      37 ;		-I..\src\BSW\MCAL\Port\include -I..\src\BSW\MCAL\Pwm\include
+                      38 ;		-I..\src\BSW\MCAL\Rte\include -I..\src\BSW\MCAL\Spi\include
+                      39 ;		-I..\src\BSW\MCAL\TrgSel\include -I..\src\BSW\Memory\EEIf
+                      40 ;		-I..\src\BSW\Memory\MemIf -I..\src\BSW\Memory\NvM
+                      41 ;		-I..\src\BSW\SystemServices\BswM -I..\src\BSW\SystemServices\ComM
+                      42 ;		-I..\src\BSW\SystemServices\Dem -I..\src\BSW\SystemServices\Det
+                      43 ;		-I..\src\BSW\SystemServices\EcuM
+                      44 ;		-I..\src\BSW\SystemServices\RTOS\Extend\inc
+                      45 ;		-I..\src\BSW\SystemServices\RTOS\Kernel\inc
+                      46 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\inc
+                      47 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc
+                      48 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc\ghs
+                      49 ;		-I..\src\BSW\SystemServices\StbM
+                      50 ;		-I..\src\BSW\SystemServices\WdgIf
+
+                                                                      Page 2
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+                      51 ;		-I..\src\BSW\SystemServices\WdgM -I..\src\CommmonInclude
+                      52 ;		-I..\src\CPU -I..\src\RTE\APP -I..\src\RTE\Rte
+                      53 ;		-I..\src\RTE\StaticCode -bsp generic -cpu=cortexm7 -fsingle
+                      54 ;		-fpu=vfpv5_d16 -align8 -littleendian -G -Onone
+                      55 ;		--incorrect_pragma_warnings -Wimplicit-int -Wshadow -Wtrigraphs
+                      56 ;		--unsigned_chars --unsigned_fields --no_commons --ghstd=last
+                      57 ;		--no_exceptions --prototype_errors -keeptempfiles -list
+                      58 ;		-object_dir=z_Build_YJC501X-BASIC\objs
+                      59 ;		-list_dir=z_Build_YJC501X-BASIC/lst -DDEBUG -D__TARGET_USE_FPU
+                      60 ;		-DOS_ENABLE_FPU -DENABLE_I_D_CACHE -preprocess_assembly_files
+                      61 ;		--gnu_asm -dwarf2 -DUART_PRINTF -filetype.c
+                      62 ;		..\src\BSW\Config\BSW_Config\SecOC_Callout.c -o
+                      63 ;		z_Build_YJC501X-BASIC\output\SecOC_Callout.o
+                      64 ;Source File:   ..\src\BSW\Config\BSW_Config\SecOC_Callout.c
+                      65 ;Directory:     
+                      66 ;		E:\02_WuHanFD\02_GitLibrary\02_app_basic_git\06_DTF006(DFG)\yjc501-basic
+                      67 ;		-Template\Build
+                      68 ;Compile Date:  Sat Dec 12 01:12:50 2026
+                      69 ;Host OS:       Win64
+                      70 ;Version:       C-ARM 2023.1.4 RELEASE VERSION
+                      71 ;Release:       Compiler v2023.1.4
+                      72 ;Revision Date: Wed Feb 01 11:14:05 2023
+                      73 ;Release Date:  Wed Feb 01 11:00:00 2023
+                      74 ; ecom  -g -w
+                      75 	.text
+                      76 ..bof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CSecOC_Callout...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B1C2F13..0::
+                      77 	.align	2
+                      78 ..gh.f.a.1.e.0:
+                      79 	.endo	..gh.f.a.1.e.0
+                      80 	.thumb2
+                      81 SecOC_GetRxFreshness::
+                      82 .LDW01:
+00000000 b410         83 	push	{r4}
+00000002 9c01         84 	ldr	r4,[sp,4]
+00000004 9c02         85 	ldr	r4,[sp,8]
+                      86 .LDW11:
+00000006 f04f0000     87 	mov	r0,0
+                      88 .LDW21:
+0000000a bc10         89 	pop	{r4}
+                      90 .L35:
+                      91 
+0000000c 4770         92 	ret
+                      93 __ghs_eofn_SecOC_GetRxFreshness::
+                      94 	.endf	SecOC_GetRxFreshness
+                      95 
+                      96 ;SecOCFreshnessValueID	r0	param
+                      97 ;SecOCTruncatedFreshnessValue	r1	param
+                      98 ;SecOCTruncatedFreshnessValueLength	r2	param
+                      99 ;SecOCAuthVerifyAttempts	r3	param
+                     100 ;SecOCFreshnessValue	r4	param
+                     101 ;SecOCFreshnessValueLength	r4	param
+                     102 
+                     103 	.section ".ghrettbl",""
+                     104 	.align	4
+00000000 00000000*   105 .L36:	.data.w	.L35
+                     106 	.endo	.L36
+                     107 	.text
+                     108 ..gh.f.a.1.e.1:
+                     109 	.endo	..gh.f.a.1.e.1
+                     110 SecOC_GetRxFreshnessAuthData::
+                     111 .LDW31:
+
+                                                                      Page 3
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+0000000e b410        112 	push	{r4}
+00000010 f8bd4004    113 	ldrh	r4,[sp,4]
+00000014 f8bd4008    114 	ldrh	r4,[sp,8]
+00000018 9c03        115 	ldr	r4,[sp,12]
+0000001a 9c04        116 	ldr	r4,[sp,16]
+                     117 .LDW41:
+0000001c f04f0000    118 	mov	r0,0
+                     119 .LDW51:
+00000020 bc10        120 	pop	{r4}
+                     121 .L67:
+                     122 
+00000022 4770        123 	ret
+                     124 __ghs_eofn_SecOC_GetRxFreshnessAuthData::
+                     125 	.endf	SecOC_GetRxFreshnessAuthData
+                     126 
+                     127 ;SecOCFreshnessValueID	r0	param
+                     128 ;SecOCTruncatedFreshnessValue	r1	param
+                     129 ;SecOCTruncatedFreshnessValueLength	r2	param
+                     130 ;SecOCAuthDataFreshnessValue	r3	param
+                     131 ;SecOCAuthDataFreshnessValueLength	r4	param
+                     132 ;SecOCAuthVerifyAttempts	r4	param
+                     133 ;SecOCFreshnessValue	r4	param
+                     134 ;SecOCFreshnessValueLength	r4	param
+                     135 
+                     136 	.section ".ghrettbl",""
+00000004 00000000*   137 .L68:	.data.w	.L67
+                     138 	.endo	.L68
+                     139 	.text
+                     140 ..gh.f.a.1.e.2:
+                     141 	.endo	..gh.f.a.1.e.2
+                     142 SecOC_GetTxFreshness::
+                     143 .LDW61:
+                     144 .LDW71:
+00000024 f04f0000    145 	mov	r0,0
+                     146 .LDW81:
+                     147 .L99:
+                     148 
+00000028 4770        149 	ret
+                     150 __ghs_eofn_SecOC_GetTxFreshness::
+                     151 	.endf	SecOC_GetTxFreshness
+                     152 
+                     153 ;SecOCFreshnessValueID	r0	param
+                     154 ;SecOCFreshnessValue	r1	param
+                     155 ;SecOCFreshnessValueLength	r2	param
+                     156 
+                     157 	.section ".ghrettbl",""
+00000008 00000000*   158 .L100:	.data.w	.L99
+                     159 	.endo	.L100
+                     160 	.text
+                     161 ..gh.f.a.1.e.3:
+                     162 	.endo	..gh.f.a.1.e.3
+                     163 SecOC_GetTxFreshnessTruncData::
+                     164 .LDW91:
+0000002a b410        165 	push	{r4}
+0000002c 9c01        166 	ldr	r4,[sp,4]
+                     167 .LDW02:
+0000002e f04f0000    168 	mov	r0,0
+                     169 .LDW12:
+00000032 bc10        170 	pop	{r4}
+                     171 .L131:
+                     172 
+
+                                                                      Page 4
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000034 4770        173 	ret
+                     174 __ghs_eofn_SecOC_GetTxFreshnessTruncData::
+                     175 	.endf	SecOC_GetTxFreshnessTruncData
+                     176 
+                     177 ;SecOCFreshnessValueID	r0	param
+                     178 ;SecOCFreshnessValue	r1	param
+                     179 ;SecOCFreshnessValueLength	r2	param
+                     180 ;SecOCTruncatedFreshnessValue	r3	param
+                     181 ;SecOCTruncatedFreshnessValueLength	r4	param
+                     182 
+                     183 	.section ".ghrettbl",""
+0000000c 00000000*   184 .L132:	.data.w	.L131
+                     185 	.endo	.L132
+                     186 	.text
+                     187 ..gh.f.a.1.e.4:
+                     188 	.endo	..gh.f.a.1.e.4
+                     189 SecOC_SPduTxConfirmation::
+                     190 .LDW22:
+                     191 .LDW32:
+00000036 f04f0000    192 	mov	r0,0
+                     193 .LDW42:
+                     194 .L163:
+                     195 
+0000003a 4770        196 	ret
+                     197 __ghs_eofn_SecOC_SPduTxConfirmation::
+                     198 	.endf	SecOC_SPduTxConfirmation
+                     199 
+                     200 ;SecOCFreshnessValueID	r0	param
+                     201 
+                     202 	.section ".ghrettbl",""
+00000010 00000000*   203 .L164:	.data.w	.L163
+                     204 	.endo	.L164
+                     205 	.text
+                     206 
+                     207 	.ghsnote info, 29, 3, 640
+                     208 ..eof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CSecOC_Callout...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B1C2F13..0::
+                     209 	.section	.debug_abbrev		;off: 0
+                     210 .Ldw_abbr_begin:
+                     211 	.section	.debug_str		;off: 0
+                     212 .Ldw_str_begin:
+                     213 	.section	.debug_info		;off: 0
+                     214 .Ldw_begin:
+00000000 000003a9    215 	.data.b	169,3,0,0
+00000004 0002        216 	.data.b	2,0
+00000006 00000000*   217 	.data.w	.Ldw_abbr_begin
+0000000a 04          218 	.data.b	4
+0000000b 01          219 	.data.b	1
+0000000c 00000000*   220 	.data.w	..bof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CSecOC_Callout...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B1C2F13..0
+00000010 00000000*   221 	.data.w	..eof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CSecOC_Callout...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B1C2F13..0
+                     222 	.section	.debug_str		;off: 0
+00000000 735c2e2e    223 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,83,101,99,79,67,95,67,97,108,108,111,117,116,46,99,0
+00000004 425c6372 
+00000008 435c5753 
+0000000c 69666e6f 
+00000010 53425c67 
+00000014 6f435f57 
+00000018 6769666e 
+0000001c 6365535c 
+00000020 435f434f 
+00000024 6f6c6c61 
+00000028 632e7475 
+
+                                                                      Page 5
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+0000002c 00 
+                     224 	.section	.debug_info		;off: 20
+00000014 00000000*   225 	.data.w	.Ldw_str_begin
+                     226 	.section	.debug_str		;off: 45
+0000002d 305c3a45    227 	.data.b	69,58,92,48,50,95,87,117,72,97,110,70,68,92,48,50,95,71,105,116,76,105,98,114,97,114,121,92,48,50,95,97,112,112,95,98,97,115,105,99,95,103,105,116,92,48,54,95,68,84,70,48,48,54,40,68,70,71,41,92
+00000031 75575f32 
+00000035 466e6148 
+00000039 32305c44 
+0000003d 7469475f 
+00000041 7262694c 
+00000045 5c797261 
+00000049 615f3230 
+0000004d 625f7070 
+00000051 63697361 
+00000055 7469675f 
+00000059 5f36305c 
+0000005d 30465444 
+00000061 44283630 
+00000065 5c294746 
+00000069 35636a79    228 	.data.b	121,106,99,53,48,49,45,98,97,115,105,99,32,45,84,101,109,112,108,97,116,101,92,66,117,105,108,100,0
+0000006d 622d3130 
+00000071 63697361 
+00000075 65542d20 
+00000079 616c706d 
+0000007d 425c6574 
+00000081 646c6975 
+00000085 00 
+                     229 	.section	.debug_info		;off: 24
+00000018 00000000*   230 	.data.w	.Ldw_str_begin+45
+                     231 	.section	.debug_str		;off: 134
+00000086 20534847    232 	.data.b	71,72,83,32,67,32,50,48,50,51,46,49,46,52,32,91,100,117,97,108,93,0
+0000008a 30322043 
+0000008e 312e3332 
+00000092 5b20342e 
+00000096 6c617564 
+0000009a 005d 
+                     233 	.section	.debug_info		;off: 28
+0000001c 00000000*   234 	.data.w	.Ldw_str_begin+134
+00000020 0001        235 	.data.b	1,0
+00000022 00000000*   236 	.data.w	.Ldw_line_begin
+00000026 00000000*   237 	.data.w	.Ldw_macinfo_begin
+0000002a 00          238 	.data.b	0
+                     239 
+                     240 	.section	.debug_abbrev		;off: 0
+00000000 01          241 	.data.b	1
+00000001 11          242 	.data.b	17
+00000002 01          243 	.data.b	1
+00000003 0111        244 	.data.b	17,1
+00000005 0112        245 	.data.b	18,1
+00000007 0e03        246 	.data.b	3,14
+00000009 0e1b        247 	.data.b	27,14
+0000000b 0e25        248 	.data.b	37,14
+0000000d 0513        249 	.data.b	19,5
+0000000f 0610        250 	.data.b	16,6
+00000011 0643        251 	.data.b	67,6
+00000013 0b42        252 	.data.b	66,11
+00000015 0000        253 	.data.b	0,0
+                     254 
+                     255 	.section	.debug_line		;off: 0
+                     256 .Ldw_line_begin:
+00000000 000004cb    257 	.data.b	203,4,0,0
+
+                                                                      Page 6
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000004 0002        258 	.data.b	2,0
+00000006 0000043e    259 	.data.b	62,4,0,0
+0000000a 01          260 	.data.b	1
+0000000b 00          261 	.data.b	0
+0000000c 00          262 	.data.b	0
+0000000d 04          263 	.data.b	4
+0000000e 0a          264 	.data.b	10
+0000000f 010100      265 	.data.b	0,1,1
+00000012 000101      266 	.data.b	1,1,0
+00000015 010000      267 	.data.b	0,0,1
+00000018 00          268 	.data.b	0
+00000019 735c2e2e    269 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,83,101,99,79,67,95,67,97,108,108,111,117,116,46,99,0
+0000001d 425c6372 
+00000021 435c5753 
+00000025 69666e6f 
+00000029 53425c67 
+0000002d 6f435f57 
+00000031 6769666e 
+00000035 6365535c 
+00000039 435f434f 
+0000003d 6f6c6c61 
+00000041 632e7475 
+00000045 00 
+00000046 000000      270 	.data.b	0,0,0
+00000049 735c2e2e    271 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,83,116,100,95,84,121,112,101,115,46,104,0
+0000004d 435c6372 
+00000051 6d6d6d6f 
+00000055 6e496e6f 
+00000059 64756c63 
+0000005d 74535c65 
+00000061 79545f64 
+00000065 2e736570 
+00000069 0068 
+0000006b 000000      272 	.data.b	0,0,0
+0000006e 735c2e2e    273 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,80,108,97,116,102,111,114,109,95,84,121,112,101,115,46,104,0
+00000072 435c6372 
+00000076 6d6d6d6f 
+0000007a 6e496e6f 
+0000007e 64756c63 
+00000082 6c505c65 
+00000086 6f667461 
+0000008a 545f6d72 
+0000008e 73657079 
+00000092 00682e 
+00000095 000000      274 	.data.b	0,0,0
+00000098 735c2e2e    275 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,46,104,0
+0000009c 435c6372 
+000000a0 6d6d6d6f 
+000000a4 6e496e6f 
+000000a8 64756c63 
+000000ac 6f435c65 
+000000b0 6c69706d 
+000000b4 682e7265 
+000000b8 00 
+000000b9 000000      276 	.data.b	0,0,0
+000000bc 735c2e2e    277 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,95,67,102,103,46,104,0
+000000c0 435c6372 
+000000c4 6d6d6d6f 
+000000c8 6e496e6f 
+000000cc 64756c63 
+000000d0 6f435c65 
+
+                                                                      Page 7
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+000000d4 6c69706d 
+000000d8 435f7265 
+000000dc 682e6766 
+000000e0 00 
+000000e1 000000      278 	.data.b	0,0,0
+000000e4 735c2e2e    279 	.data.b	46,46,92,115,114,99,92,66,83,87,92,77,67,65,76,92,66,97,115,101,92,105,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,68,101,102,105,110,105,116,105,111,110,46,104,0
+000000e8 425c6372 
+000000ec 4d5c5753 
+000000f0 5c4c4143 
+000000f4 65736142 
+000000f8 636e695c 
+000000fc 6564756c 
+00000100 6d6f435c 
+00000104 656c6970 
+00000108 66654472 
+0000010c 74696e69 
+00000110 2e6e6f69 
+00000114 0068 
+00000116 000000      280 	.data.b	0,0,0
+00000119 735c2e2e    281 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,109,109,117,110,105,99,97,116,105,111,110,92,67,111,109,109,111,110,92,83,101,99,79,67,92,83,101,99,79,67,46,104,0
+0000011d 425c6372 
+00000121 435c5753 
+00000125 756d6d6f 
+00000129 6163696e 
+0000012d 6e6f6974 
+00000131 6d6f435c 
+00000135 5c6e6f6d 
+00000139 4f636553 
+0000013d 65535c43 
+00000141 2e434f63 
+00000145 0068 
+00000147 000000      282 	.data.b	0,0,0
+0000014a 735c2e2e    283 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,109,109,117,110,105,99,97,116,105,111,110,92,67,111,109,109,111,110,92,83,101,99,79,67,92,83,101,99,79,67,95,84,121,112,101,115,46,104,0
+0000014e 425c6372 
+00000152 435c5753 
+00000156 756d6d6f 
+0000015a 6163696e 
+0000015e 6e6f6974 
+00000162 6d6f435c 
+00000166 5c6e6f6d 
+0000016a 4f636553 
+0000016e 65535c43 
+00000172 5f434f63 
+00000176 65707954 
+0000017a 00682e73 
+0000017e 000000      284 	.data.b	0,0,0
+00000181 735c2e2e    285 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,83,116,97,99,107,95,84,121,112,101,115,46,104,0
+00000185 435c6372 
+00000189 6d6d6d6f 
+0000018d 6e496e6f 
+00000191 64756c63 
+00000195 6f435c65 
+00000199 6174536d 
+0000019d 545f6b63 
+000001a1 73657079 
+000001a5 00682e 
+000001a8 000000      286 	.data.b	0,0,0
+000001ab 735c2e2e    287 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,67,111,109,83,116,97,99,107,95,67,102,103,46,104,0
+000001af 425c6372 
+000001b3 435c5753 
+000001b7 69666e6f 
+
+                                                                      Page 8
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+000001bb 53425c67 
+000001bf 6f435f57 
+000001c3 6769666e 
+000001c7 6d6f435c 
+000001cb 63617453 
+000001cf 66435f6b 
+000001d3 00682e67 
+000001d7 000000      288 	.data.b	0,0,0
+000001da 735c2e2e    289 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,82,116,101,95,83,101,99,79,67,95,84,121,112,101,46,104,0
+000001de 425c6372 
+000001e2 435c5753 
+000001e6 69666e6f 
+000001ea 53425c67 
+000001ee 6f435f57 
+000001f2 6769666e 
+000001f6 6574525c 
+000001fa 6365535f 
+000001fe 545f434f 
+00000202 2e657079 
+00000206 0068 
+00000208 000000      290 	.data.b	0,0,0
+0000020b 735c2e2e    291 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,83,101,99,79,67,95,67,102,103,46,104,0
+0000020f 425c6372 
+00000213 435c5753 
+00000217 69666e6f 
+0000021b 53425c67 
+0000021f 6f435f57 
+00000223 6769666e 
+00000227 6365535c 
+0000022b 435f434f 
+0000022f 682e6766 
+00000233 00 
+00000234 000000      292 	.data.b	0,0,0
+00000237 735c2e2e    293 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,109,109,117,110,105,99,97,116,105,111,110,92,67,111,109,109,111,110,92,83,101,99,79,67,92,83,101,99,79,67,95,67,98,107,46,104,0
+0000023b 425c6372 
+0000023f 435c5753 
+00000243 756d6d6f 
+00000247 6163696e 
+0000024b 6e6f6974 
+0000024f 6d6f435c 
+00000253 5c6e6f6d 
+00000257 4f636553 
+0000025b 65535c43 
+0000025f 5f434f63 
+00000263 2e6b6243 
+00000267 0068 
+00000269 000000      294 	.data.b	0,0,0
+0000026c 735c2e2e    295 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,114,121,112,116,111,92,67,83,77,92,67,114,121,112,116,111,95,71,101,110,101,114,97,108,84,121,112,101,115,46,104,0
+00000270 425c6372 
+00000274 435c5753 
+00000278 74707972 
+0000027c 53435c6f 
+00000280 72435c4d 
+00000284 6f747079 
+00000288 6e65475f 
+0000028c 6c617265 
+00000290 65707954 
+00000294 00682e73 
+00000298 000000      296 	.data.b	0,0,0
+0000029b 735c2e2e    297 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,82,116,101,95,67,115,109,95,84,121,112,101,46,104,0
+0000029f 425c6372 
+
+                                                                      Page 9
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+000002a3 435c5753 
+000002a7 69666e6f 
+000002ab 53425c67 
+000002af 6f435f57 
+000002b3 6769666e 
+000002b7 6574525c 
+000002bb 6d73435f 
+000002bf 7079545f 
+000002c3 00682e65 
+000002c7 000000      298 	.data.b	0,0,0
+000002ca 735c2e2e    299 	.data.b	46,46,92,115,114,99,92,82,84,69,92,82,116,101,92,82,116,101,95,84,121,112,101,46,104,0
+000002ce 525c6372 
+000002d2 525c4554 
+000002d6 525c6574 
+000002da 545f6574 
+000002de 2e657079 
+000002e2 0068 
+000002e4 000000      300 	.data.b	0,0,0
+000002e7 735c2e2e    301 	.data.b	46,46,92,115,114,99,92,82,84,69,92,82,116,101,92,82,116,101,46,104,0
+000002eb 525c6372 
+000002ef 525c4554 
+000002f3 525c6574 
+000002f7 682e6574 
+000002fb 00 
+000002fc 000000      302 	.data.b	0,0,0
+000002ff 735c2e2e    303 	.data.b	46,46,92,115,114,99,92,66,83,87,92,76,105,98,114,97,114,105,101,115,92,73,83,116,100,92,105,115,116,100,95,108,105,98,46,104,0
+00000303 425c6372 
+00000307 4c5c5753 
+0000030b 61726269 
+0000030f 73656972 
+00000313 7453495c 
+00000317 73695c64 
+0000031b 6c5f6474 
+0000031f 682e6269 
+00000323 00 
+00000324 000000      304 	.data.b	0,0,0
+00000327 735c2e2e    305 	.data.b	46,46,92,115,114,99,92,82,84,69,92,83,116,97,116,105,99,67,111,100,101,92,83,99,104,77,46,104,0
+0000032b 525c6372 
+0000032f 535c4554 
+00000333 69746174 
+00000337 646f4363 
+0000033b 63535c65 
+0000033f 682e4d68 
+00000343 00 
+00000344 000000      306 	.data.b	0,0,0
+00000347 735c2e2e    307 	.data.b	46,46,92,115,114,99,92,82,84,69,92,83,116,97,116,105,99,67,111,100,101,92,83,99,104,77,95,84,121,112,101,46,104,0
+0000034b 525c6372 
+0000034f 535c4554 
+00000353 69746174 
+00000357 646f4363 
+0000035b 63535c65 
+0000035f 545f4d68 
+00000363 2e657079 
+00000367 0068 
+00000369 000000      308 	.data.b	0,0,0
+0000036c 735c2e2e    309 	.data.b	46,46,92,115,114,99,92,82,84,69,92,83,116,97,116,105,99,67,111,100,101,92,83,99,104,77,95,83,101,99,79,67,46,104,0
+00000370 525c6372 
+00000374 535c4554 
+00000378 69746174 
+0000037c 646f4363 
+00000380 63535c65 
+
+                                                                      Page 10
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000384 535f4d68 
+00000388 434f6365 
+0000038c 00682e 
+0000038f 000000      310 	.data.b	0,0,0
+00000392 735c2e2e    311 	.data.b	46,46,92,115,114,99,92,82,84,69,92,83,116,97,116,105,99,67,111,100,101,92,83,99,104,77,95,83,101,99,79,67,95,84,121,112,101,46,104,0
+00000396 525c6372 
+0000039a 535c4554 
+0000039e 69746174 
+000003a2 646f4363 
+000003a6 63535c65 
+000003aa 535f4d68 
+000003ae 434f6365 
+000003b2 7079545f 
+000003b6 00682e65 
+000003ba 000000      312 	.data.b	0,0,0
+000003bd 735c2e2e    313 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,83,101,99,79,67,95,67,97,108,108,111,117,116,46,104,0
+000003c1 425c6372 
+000003c5 435c5753 
+000003c9 69666e6f 
+000003cd 53425c67 
+000003d1 6f435f57 
+000003d5 6769666e 
+000003d9 6365535c 
+000003dd 435f434f 
+000003e1 6f6c6c61 
+000003e5 682e7475 
+000003e9 00 
+000003ea 000000      314 	.data.b	0,0,0
+000003ed 735c2e2e    315 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,109,109,117,110,105,99,97,116,105,111,110,92,67,111,109,109,111,110,92,83,101,99,79,67,92,83,101,99,79,67,95,77,101,109,77,97,112,46,104,0
+000003f1 425c6372 
+000003f5 435c5753 
+000003f9 756d6d6f 
+000003fd 6163696e 
+00000401 6e6f6974 
+00000405 6d6f435c 
+00000409 5c6e6f6d 
+0000040d 4f636553 
+00000411 65535c43 
+00000415 5f434f63 
+00000419 4d6d654d 
+0000041d 682e7061 
+00000421 00 
+00000422 000000      316 	.data.b	0,0,0
+00000425 735c2e2e    317 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,77,101,109,77,97,112,46,104,0
+00000429 435c6372 
+0000042d 6d6d6d6f 
+00000431 6e496e6f 
+00000435 64756c63 
+00000439 654d5c65 
+0000043d 70614d6d 
+00000441 00682e 
+00000444 000000      318 	.data.b	0,0,0
+00000447 00          319 	.data.b	0
+                     320 	.section	.debug_macinfo		;off: 0
+                     321 .Ldw_macinfo_begin:
+                     322 	.section	.debug_frame		;off: 0
+                     323 .Ldw_frame_begin:
+00000000 0000008c    324 	.data.b	140,0,0,0
+00000004 ffffffff    325 	.data.b	255,255,255,255
+00000008 01          326 	.data.b	1
+00000009 00          327 	.data.b	0
+
+                                                                      Page 11
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+0000000a 01          328 	.data.b	1
+0000000b 01          329 	.data.b	1
+0000000c 00          330 	.data.b	0
+0000000d 0c          331 	.data.b	12
+0000000e 0d          332 	.data.b	13
+0000000f 00          333 	.data.b	0
+00000010 07          334 	.data.b	7
+00000011 00          335 	.data.b	0
+00000012 07          336 	.data.b	7
+00000013 01          337 	.data.b	1
+00000014 07          338 	.data.b	7
+00000015 02          339 	.data.b	2
+00000016 07          340 	.data.b	7
+00000017 03          341 	.data.b	3
+00000018 07          342 	.data.b	7
+00000019 04          343 	.data.b	4
+0000001a 07          344 	.data.b	7
+0000001b 05          345 	.data.b	5
+0000001c 07          346 	.data.b	7
+0000001d 06          347 	.data.b	6
+0000001e 07          348 	.data.b	7
+0000001f 07          349 	.data.b	7
+00000020 07          350 	.data.b	7
+00000021 08          351 	.data.b	8
+00000022 07          352 	.data.b	7
+00000023 09          353 	.data.b	9
+00000024 07          354 	.data.b	7
+00000025 0a          355 	.data.b	10
+00000026 07          356 	.data.b	7
+00000027 0b          357 	.data.b	11
+00000028 07          358 	.data.b	7
+00000029 0c          359 	.data.b	12
+0000002a 07          360 	.data.b	7
+0000002b 0d          361 	.data.b	13
+0000002c 07          362 	.data.b	7
+0000002d 0e          363 	.data.b	14
+0000002e 07          364 	.data.b	7
+0000002f 0f          365 	.data.b	15
+00000030 07          366 	.data.b	7
+00000031 10          367 	.data.b	16
+00000032 07          368 	.data.b	7
+00000033 11          369 	.data.b	17
+00000034 07          370 	.data.b	7
+00000035 12          371 	.data.b	18
+00000036 07          372 	.data.b	7
+00000037 13          373 	.data.b	19
+00000038 07          374 	.data.b	7
+00000039 14          375 	.data.b	20
+0000003a 07          376 	.data.b	7
+0000003b 15          377 	.data.b	21
+0000003c 07          378 	.data.b	7
+0000003d 16          379 	.data.b	22
+0000003e 07          380 	.data.b	7
+0000003f 17          381 	.data.b	23
+00000040 07          382 	.data.b	7
+00000041 18          383 	.data.b	24
+00000042 07          384 	.data.b	7
+00000043 19          385 	.data.b	25
+00000044 07          386 	.data.b	7
+00000045 1a          387 	.data.b	26
+00000046 07          388 	.data.b	7
+
+                                                                      Page 12
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000047 1b          389 	.data.b	27
+00000048 07          390 	.data.b	7
+00000049 1c          391 	.data.b	28
+0000004a 07          392 	.data.b	7
+0000004b 1d          393 	.data.b	29
+0000004c 07          394 	.data.b	7
+0000004d 1e          395 	.data.b	30
+0000004e 07          396 	.data.b	7
+0000004f 1f          397 	.data.b	31
+00000050 07          398 	.data.b	7
+00000051 20          399 	.data.b	32
+00000052 07          400 	.data.b	7
+00000053 21          401 	.data.b	33
+00000054 07          402 	.data.b	7
+00000055 22          403 	.data.b	34
+00000056 07          404 	.data.b	7
+00000057 23          405 	.data.b	35
+00000058 07          406 	.data.b	7
+00000059 24          407 	.data.b	36
+0000005a 07          408 	.data.b	7
+0000005b 25          409 	.data.b	37
+0000005c 07          410 	.data.b	7
+0000005d 26          411 	.data.b	38
+0000005e 07          412 	.data.b	7
+0000005f 27          413 	.data.b	39
+00000060 07          414 	.data.b	7
+00000061 28          415 	.data.b	40
+00000062 07          416 	.data.b	7
+00000063 29          417 	.data.b	41
+00000064 07          418 	.data.b	7
+00000065 2a          419 	.data.b	42
+00000066 07          420 	.data.b	7
+00000067 2b          421 	.data.b	43
+00000068 07          422 	.data.b	7
+00000069 2c          423 	.data.b	44
+0000006a 07          424 	.data.b	7
+0000006b 2d          425 	.data.b	45
+0000006c 07          426 	.data.b	7
+0000006d 2e          427 	.data.b	46
+0000006e 07          428 	.data.b	7
+0000006f 2f          429 	.data.b	47
+00000070 07          430 	.data.b	7
+00000071 30          431 	.data.b	48
+00000072 07          432 	.data.b	7
+00000073 31          433 	.data.b	49
+00000074 07          434 	.data.b	7
+00000075 32          435 	.data.b	50
+00000076 07          436 	.data.b	7
+00000077 33          437 	.data.b	51
+00000078 07          438 	.data.b	7
+00000079 34          439 	.data.b	52
+0000007a 07          440 	.data.b	7
+0000007b 35          441 	.data.b	53
+0000007c 07          442 	.data.b	7
+0000007d 36          443 	.data.b	54
+0000007e 07          444 	.data.b	7
+0000007f 37          445 	.data.b	55
+00000080 07          446 	.data.b	7
+00000081 38          447 	.data.b	56
+00000082 07          448 	.data.b	7
+00000083 39          449 	.data.b	57
+
+                                                                      Page 13
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000084 07          450 	.data.b	7
+00000085 3a          451 	.data.b	58
+00000086 07          452 	.data.b	7
+00000087 3b          453 	.data.b	59
+00000088 07          454 	.data.b	7
+00000089 3c          455 	.data.b	60
+0000008a 07          456 	.data.b	7
+0000008b 3d          457 	.data.b	61
+0000008c 07          458 	.data.b	7
+0000008d 3e          459 	.data.b	62
+0000008e 07          460 	.data.b	7
+0000008f 3f          461 	.data.b	63
+                     462 	.section	.debug_info		;off: 43
+0000002b 2a          463 	.data.b	42
+                     464 	.section	.debug_str		;off: 156
+0000009c 69736e75    465 	.data.b	117,110,115,105,103,110,101,100,32,99,104,97,114,0
+000000a0 64656e67 
+000000a4 61686320 
+000000a8 0072 
+                     466 	.section	.debug_info		;off: 44
+0000002c 00000000*   467 	.data.w	.Ldw_str_begin+156
+00000030 08          468 	.data.b	8
+00000031 01          469 	.data.b	1
+                     470 
+                     471 	.section	.debug_abbrev		;off: 23
+00000017 2a          472 	.data.b	42
+00000018 24          473 	.data.b	36
+00000019 00          474 	.data.b	0
+0000001a 0e03        475 	.data.b	3,14
+0000001c 0b3e        476 	.data.b	62,11
+0000001e 0b0b        477 	.data.b	11,11
+00000020 0000        478 	.data.b	0,0
+                     479 
+                     480 	.section	.debug_info		;off: 50
+00000032 2a          481 	.data.b	42
+                     482 	.section	.debug_str		;off: 170
+000000aa 69736e75    483 	.data.b	117,110,115,105,103,110,101,100,32,115,104,111,114,116,0
+000000ae 64656e67 
+000000b2 6f687320 
+000000b6 007472 
+                     484 	.section	.debug_info		;off: 51
+00000033 00000000*   485 	.data.w	.Ldw_str_begin+170
+00000037 07          486 	.data.b	7
+00000038 02          487 	.data.b	2
+                     488 
+00000039 2f          489 	.data.b	47
+0000003a 00000000*   490 	.data.w	.Ldw_begin+257
+                     491 
+                     492 	.section	.debug_abbrev		;off: 34
+00000022 2f          493 	.data.b	47
+00000023 26          494 	.data.b	38
+00000024 00          495 	.data.b	0
+00000025 1049        496 	.data.b	73,16
+00000027 0000        497 	.data.b	0,0
+                     498 
+                     499 	.section	.debug_info		;off: 62
+0000003e 35          500 	.data.b	53
+0000003f 00000000*   501 	.data.w	.Ldw_begin+57
+                     502 
+                     503 	.section	.debug_abbrev		;off: 41
+00000029 35          504 	.data.b	53
+
+                                                                      Page 14
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+0000002a 0f          505 	.data.b	15
+0000002b 00          506 	.data.b	0
+0000002c 1049        507 	.data.b	73,16
+0000002e 0000        508 	.data.b	0,0
+                     509 
+                     510 	.section	.debug_info		;off: 67
+00000043 2a          511 	.data.b	42
+                     512 	.section	.debug_str		;off: 185
+000000b9 69736e75    513 	.data.b	117,110,115,105,103,110,101,100,32,108,111,110,103,0
+000000bd 64656e67 
+000000c1 6e6f6c20 
+000000c5 0067 
+                     514 	.section	.debug_info		;off: 68
+00000044 00000000*   515 	.data.w	.Ldw_str_begin+185
+00000048 07          516 	.data.b	7
+00000049 04          517 	.data.b	4
+                     518 
+0000004a 35          519 	.data.b	53
+0000004b 00000000*   520 	.data.w	.Ldw_begin+257
+                     521 
+0000004f 35          522 	.data.b	53
+00000050 00000000*   523 	.data.w	.Ldw_begin+283
+                     524 
+00000054 4a          525 	.data.b	74
+00000055 00000000*   526 	.data.w	.Ldw_begin+296
+00000059 01          527 	.data.b	1
+                     528 
+                     529 	.section	.debug_abbrev		;off: 48
+00000030 4a          530 	.data.b	74
+00000031 15          531 	.data.b	21
+00000032 01          532 	.data.b	1
+00000033 1049        533 	.data.b	73,16
+00000035 0c27        534 	.data.b	39,12
+00000037 0000        535 	.data.b	0,0
+                     536 
+                     537 	.section	.debug_info		;off: 90
+0000005a 17          538 	.data.b	23
+0000005b 00000000*   539 	.data.w	.Ldw_begin+270
+0000005f 00          540 	.data.b	0
+                     541 
+                     542 	.section	.debug_abbrev		;off: 57
+00000039 17          543 	.data.b	23
+0000003a 05          544 	.data.b	5
+0000003b 00          545 	.data.b	0
+0000003c 1049        546 	.data.b	73,16
+0000003e 0c4b        547 	.data.b	75,12
+00000040 0000        548 	.data.b	0,0
+                     549 
+                     550 	.section	.debug_info		;off: 96
+00000060 17          551 	.data.b	23
+00000061 00000000*   552 	.data.w	.Ldw_begin+62
+00000065 00          553 	.data.b	0
+                     554 
+00000066 17          555 	.data.b	23
+00000067 00000000*   556 	.data.w	.Ldw_begin+283
+0000006b 00          557 	.data.b	0
+                     558 
+0000006c 17          559 	.data.b	23
+0000006d 00000000*   560 	.data.w	.Ldw_begin+270
+00000071 00          561 	.data.b	0
+                     562 
+
+                                                                      Page 15
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000072 17          563 	.data.b	23
+00000073 00000000*   564 	.data.w	.Ldw_begin+74
+00000077 00          565 	.data.b	0
+                     566 
+00000078 17          567 	.data.b	23
+00000079 00000000*   568 	.data.w	.Ldw_begin+79
+0000007d 00          569 	.data.b	0
+                     570 
+0000007e 00          571 	.data.b	0
+                     572 
+0000007f 4a          573 	.data.b	74
+00000080 00000000*   574 	.data.w	.Ldw_begin+296
+00000084 01          575 	.data.b	1
+                     576 
+00000085 17          577 	.data.b	23
+00000086 00000000*   578 	.data.w	.Ldw_begin+270
+0000008a 00          579 	.data.b	0
+                     580 
+0000008b 17          581 	.data.b	23
+0000008c 00000000*   582 	.data.w	.Ldw_begin+62
+00000090 00          583 	.data.b	0
+                     584 
+00000091 17          585 	.data.b	23
+00000092 00000000*   586 	.data.w	.Ldw_begin+283
+00000096 00          587 	.data.b	0
+                     588 
+00000097 17          589 	.data.b	23
+00000098 00000000*   590 	.data.w	.Ldw_begin+62
+0000009c 00          591 	.data.b	0
+                     592 
+0000009d 17          593 	.data.b	23
+0000009e 00000000*   594 	.data.w	.Ldw_begin+270
+000000a2 00          595 	.data.b	0
+                     596 
+000000a3 17          597 	.data.b	23
+000000a4 00000000*   598 	.data.w	.Ldw_begin+270
+000000a8 00          599 	.data.b	0
+                     600 
+000000a9 17          601 	.data.b	23
+000000aa 00000000*   602 	.data.w	.Ldw_begin+74
+000000ae 00          603 	.data.b	0
+                     604 
+000000af 17          605 	.data.b	23
+000000b0 00000000*   606 	.data.w	.Ldw_begin+79
+000000b4 00          607 	.data.b	0
+                     608 
+000000b5 00          609 	.data.b	0
+                     610 
+000000b6 4a          611 	.data.b	74
+000000b7 00000000*   612 	.data.w	.Ldw_begin+296
+000000bb 01          613 	.data.b	1
+                     614 
+000000bc 17          615 	.data.b	23
+000000bd 00000000*   616 	.data.w	.Ldw_begin+270
+000000c1 00          617 	.data.b	0
+                     618 
+000000c2 17          619 	.data.b	23
+000000c3 00000000*   620 	.data.w	.Ldw_begin+74
+000000c7 00          621 	.data.b	0
+                     622 
+000000c8 17          623 	.data.b	23
+
+                                                                      Page 16
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+000000c9 00000000*   624 	.data.w	.Ldw_begin+79
+000000cd 00          625 	.data.b	0
+                     626 
+000000ce 00          627 	.data.b	0
+                     628 
+000000cf 4a          629 	.data.b	74
+000000d0 00000000*   630 	.data.w	.Ldw_begin+296
+000000d4 01          631 	.data.b	1
+                     632 
+000000d5 17          633 	.data.b	23
+000000d6 00000000*   634 	.data.w	.Ldw_begin+270
+000000da 00          635 	.data.b	0
+                     636 
+000000db 17          637 	.data.b	23
+000000dc 00000000*   638 	.data.w	.Ldw_begin+74
+000000e0 00          639 	.data.b	0
+                     640 
+000000e1 17          641 	.data.b	23
+000000e2 00000000*   642 	.data.w	.Ldw_begin+79
+000000e6 00          643 	.data.b	0
+                     644 
+000000e7 17          645 	.data.b	23
+000000e8 00000000*   646 	.data.w	.Ldw_begin+74
+000000ec 00          647 	.data.b	0
+                     648 
+000000ed 17          649 	.data.b	23
+000000ee 00000000*   650 	.data.w	.Ldw_begin+79
+000000f2 00          651 	.data.b	0
+                     652 
+000000f3 00          653 	.data.b	0
+                     654 
+000000f4 4a          655 	.data.b	74
+000000f5 00000000*   656 	.data.w	.Ldw_begin+296
+000000f9 01          657 	.data.b	1
+                     658 
+000000fa 17          659 	.data.b	23
+000000fb 00000000*   660 	.data.w	.Ldw_begin+270
+000000ff 00          661 	.data.b	0
+                     662 
+00000100 00          663 	.data.b	0
+                     664 
+00000101 2d          665 	.data.b	45
+                     666 	.section	.debug_str		;off: 199
+000000c7 746e6975    667 	.data.b	117,105,110,116,56,0
+000000cb 0038 
+                     668 	.section	.debug_info		;off: 258
+00000102 00000000*   669 	.data.w	.Ldw_str_begin+199
+00000106 02b2        670 	.data.b	178,2
+00000108 17          671 	.data.b	23
+00000109 03          672 	.data.b	3
+0000010a 00000000*   673 	.data.w	.Ldw_begin+43
+                     674 
+                     675 	.section	.debug_abbrev		;off: 66
+00000042 2d          676 	.data.b	45
+00000043 16          677 	.data.b	22
+00000044 00          678 	.data.b	0
+00000045 0e03        679 	.data.b	3,14
+00000047 0f3b        680 	.data.b	59,15
+00000049 0f39        681 	.data.b	57,15
+0000004b 0f3a        682 	.data.b	58,15
+0000004d 1049        683 	.data.b	73,16
+
+                                                                      Page 17
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+0000004f 0000        684 	.data.b	0,0
+                     685 
+                     686 	.section	.debug_info		;off: 270
+0000010e 2d          687 	.data.b	45
+                     688 	.section	.debug_str		;off: 205
+000000cd 746e6975    689 	.data.b	117,105,110,116,49,54,0
+000000d1 003631 
+                     690 	.section	.debug_info		;off: 271
+0000010f 00000000*   691 	.data.w	.Ldw_str_begin+205
+00000113 02b9        692 	.data.b	185,2
+00000115 18          693 	.data.b	24
+00000116 03          694 	.data.b	3
+00000117 00000000*   695 	.data.w	.Ldw_begin+50
+                     696 
+0000011b 2d          697 	.data.b	45
+                     698 	.section	.debug_str		;off: 212
+000000d4 746e6975    699 	.data.b	117,105,110,116,51,50,0
+000000d8 003233 
+                     700 	.section	.debug_info		;off: 284
+0000011c 00000000*   701 	.data.w	.Ldw_str_begin+212
+00000120 02c0        702 	.data.b	192,2
+00000122 17          703 	.data.b	23
+00000123 03          704 	.data.b	3
+00000124 00000000*   705 	.data.w	.Ldw_begin+67
+                     706 
+00000128 2d          707 	.data.b	45
+                     708 	.section	.debug_str		;off: 219
+000000db 5f647453    709 	.data.b	83,116,100,95,82,101,116,117,114,110,84,121,112,101,0
+000000df 75746552 
+000000e3 79546e72 
+000000e7 006570 
+                     710 	.section	.debug_info		;off: 297
+00000129 00000000*   711 	.data.w	.Ldw_str_begin+219
+0000012d 51          712 	.data.b	81
+0000012e 0f          713 	.data.b	15
+0000012f 02          714 	.data.b	2
+00000130 00000000*   715 	.data.w	.Ldw_begin+257
+                     716 
+00000134 19          717 	.data.b	25
+                     718 	.section	.debug_str		;off: 234
+000000ea 4f636553    719 	.data.b	83,101,99,79,67,95,71,101,116,82,120,70,114,101,115,104,110,101,115,115,0
+000000ee 65475f43 
+000000f2 46785274 
+000000f6 68736572 
+000000fa 7373656e 
+000000fe 00 
+                     720 	.section	.debug_info		;off: 309
+00000135 00000000*   721 	.data.w	.Ldw_str_begin+234
+00000139 64          722 	.data.b	100
+0000013a 01          723 	.data.b	1
+0000013b 01          724 	.data.b	1
+0000013c 00000000*   725 	.data.w	.Ldw_begin+296
+00000140 00000000*   726 	.data.w	SecOC_GetRxFreshness
+00000144 00000000*   727 	.data.w	__ghs_eofn_SecOC_GetRxFreshness
+00000148 01          728 	.data.b	1
+00000149 5d          729 	.data.b	93
+0000014a 10          730 	.data.b	16
+0000014b 00          731 	.data.b	0
+0000014c 00          732 	.data.b	0
+0000014d 00          733 	.data.b	0
+0000014e 01          734 	.data.b	1
+
+                                                                      Page 18
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+0000014f 00          735 	.data.b	0
+00000150 00          736 	.data.b	0
+00000151 01          737 	.data.b	1
+00000152 01          738 	.data.b	1
+00000153 00          739 	.data.b	0
+00000154 01          740 	.data.b	1
+                     741 
+                     742 	.section	.debug_abbrev		;off: 81
+00000051 19          743 	.data.b	25
+00000052 2e          744 	.data.b	46
+00000053 01          745 	.data.b	1
+00000054 0e03        746 	.data.b	3,14
+00000056 0f3b        747 	.data.b	59,15
+00000058 0f39        748 	.data.b	57,15
+0000005a 0f3a        749 	.data.b	58,15
+0000005c 1049        750 	.data.b	73,16
+0000005e 0111        751 	.data.b	17,1
+00000060 0112        752 	.data.b	18,1
+00000062 0a40        753 	.data.b	64,10
+00000064 4183        754 	.data.b	131,65
+00000066 0f          755 	.data.b	15
+00000067 4187        756 	.data.b	135,65
+00000069 0d          757 	.data.b	13
+0000006a 4185        758 	.data.b	133,65
+0000006c 0f          759 	.data.b	15
+0000006d 4186        760 	.data.b	134,65
+0000006f 0d          761 	.data.b	13
+00000070 4192        762 	.data.b	146,65
+00000072 0f          763 	.data.b	15
+00000073 0c3c        764 	.data.b	60,12
+00000075 0b20        765 	.data.b	32,11
+00000077 0c3f        766 	.data.b	63,12
+00000079 0b32        767 	.data.b	50,11
+0000007b 0b4c        768 	.data.b	76,11
+0000007d 0c27        769 	.data.b	39,12
+0000007f 0000        770 	.data.b	0,0
+                     771 
+                     772 	.section	.debug_frame		;off: 144
+00000090 00000014    773 	.data.b	20,0,0,0
+00000094 00000000*   774 	.data.w	.Ldw_frame_begin
+00000098 00000000*   775 	.data.w	SecOC_GetRxFreshness
+0000009c 0000000e    776 	.data.w	__ghs_eofn_SecOC_GetRxFreshness-SecOC_GetRxFreshness
+000000a0 01          777 	.data.b	1
+000000a1 00000000*   778 	.data.w	.LDW21
+000000a5 00          779 	.data.b	0
+000000a6 00          780 	.data.b	0
+000000a7 00          781 	.data.b	0
+                     782 	.section	.debug_line		;off: 1096
+00000448 020500      783 	.data.b	0,5,2
+0000044b 00000000*   784 	.data.w	SecOC_GetRxFreshness
+0000044f 06          785 	.data.b	6
+00000450 03          786 	.data.b	3
+00000451 00ed        787 	.data.b	237,0
+00000453 02          788 	.data.b	2
+00000454 00          789 	.data.b	0
+00000455 01          790 	.data.b	1
+00000456 03          791 	.data.b	3
+00000457 0c          792 	.data.b	12
+00000458 02          793 	.data.b	2
+00000459 06          794 	.data.b	6
+0000045a 01          795 	.data.b	1
+
+                                                                      Page 19
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+0000045b 03          796 	.data.b	3
+0000045c 04          797 	.data.b	4
+0000045d 02          798 	.data.b	2
+0000045e 04          799 	.data.b	4
+0000045f 01          800 	.data.b	1
+00000460 02          801 	.data.b	2
+00000461 04          802 	.data.b	4
+00000462 010100      803 	.data.b	0,1,1
+                     804 	.section	.debug_info		;off: 341
+00000155 16          805 	.data.b	22
+                     806 	.section	.debug_str		;off: 255
+000000ff 4f636553    807 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,73,68,0
+00000103 65724643 
+00000107 656e6873 
+0000010b 61567373 
+0000010f 4965756c 
+00000113 0044 
+                     808 	.section	.debug_info		;off: 342
+00000156 00000000*   809 	.data.w	.Ldw_str_begin+255
+0000015a 65          810 	.data.b	101
+0000015b 0c          811 	.data.b	12
+0000015c 01          812 	.data.b	1
+0000015d 00000000*   813 	.data.w	.Ldw_begin+270
+00000161 00          814 	.data.b	0
+00000162 00000000*   815 	.data.w	.Ldw_loc_begin
+                     816 	.section	.debug_loc		;off: 0
+                     817 .Ldw_loc_begin:
+00000000 ffffffff    818 	.data.w	0xffffffff
+00000004 00000000*   819 	.data.w	SecOC_GetRxFreshness
+00000008 00000000    820 	.data.w	.LDW01-SecOC_GetRxFreshness
+0000000c 0000000a    821 	.data.w	.LDW21-SecOC_GetRxFreshness
+00000010 0001        822 	.data.b	1,0
+00000012 50          823 	.data.b	80
+00000013 00000000    824 	.data.w	0x0
+00000017 00000000    825 	.data.w	0x0
+                     826 
+                     827 	.section	.debug_abbrev		;off: 129
+00000081 16          828 	.data.b	22
+00000082 05          829 	.data.b	5
+00000083 00          830 	.data.b	0
+00000084 0e03        831 	.data.b	3,14
+00000086 0f3b        832 	.data.b	59,15
+00000088 0f39        833 	.data.b	57,15
+0000008a 0f3a        834 	.data.b	58,15
+0000008c 1049        835 	.data.b	73,16
+0000008e 0c4b        836 	.data.b	75,12
+00000090 0602        837 	.data.b	2,6
+00000092 0000        838 	.data.b	0,0
+                     839 
+                     840 	.section	.debug_info		;off: 358
+00000166 16          841 	.data.b	22
+                     842 	.section	.debug_str		;off: 277
+00000115 4f636553    843 	.data.b	83,101,99,79,67,84,114,117,110,99,97,116,101,100,70,114,101,115,104,110,101,115,115,86,97,108,117,101,0
+00000119 75725443 
+0000011d 7461636e 
+00000121 72466465 
+00000125 6e687365 
+00000129 56737365 
+0000012d 65756c61 
+00000131 00 
+                     844 	.section	.debug_info		;off: 359
+
+                                                                      Page 20
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000167 00000000*   845 	.data.w	.Ldw_str_begin+277
+0000016b 66          846 	.data.b	102
+0000016c 31          847 	.data.b	49
+0000016d 01          848 	.data.b	1
+0000016e 00000000*   849 	.data.w	.Ldw_begin+62
+00000172 00          850 	.data.b	0
+00000173 00000000*   851 	.data.w	.Ldw_loc_begin+27
+                     852 	.section	.debug_loc		;off: 27
+0000001b ffffffff    853 	.data.w	0xffffffff
+0000001f 00000000*   854 	.data.w	SecOC_GetRxFreshness
+00000023 00000000    855 	.data.w	.LDW01-SecOC_GetRxFreshness
+00000027 0000000a    856 	.data.w	.LDW21-SecOC_GetRxFreshness
+0000002b 0001        857 	.data.b	1,0
+0000002d 51          858 	.data.b	81
+0000002e 00000000    859 	.data.w	0x0
+00000032 00000000    860 	.data.w	0x0
+                     861 
+                     862 	.section	.debug_info		;off: 375
+00000177 16          863 	.data.b	22
+                     864 	.section	.debug_str		;off: 306
+00000132 4f636553    865 	.data.b	83,101,99,79,67,84,114,117,110,99,97,116,101,100,70,114,101,115,104,110,101,115,115,86,97,108,117,101,76,101,110,103,116,104,0
+00000136 75725443 
+0000013a 7461636e 
+0000013e 72466465 
+00000142 6e687365 
+00000146 56737365 
+0000014a 65756c61 
+0000014e 676e654c 
+00000152 006874 
+                     866 	.section	.debug_info		;off: 376
+00000178 00000000*   867 	.data.w	.Ldw_str_begin+306
+0000017c 67          868 	.data.b	103
+0000017d 0c          869 	.data.b	12
+0000017e 01          870 	.data.b	1
+0000017f 00000000*   871 	.data.w	.Ldw_begin+283
+00000183 00          872 	.data.b	0
+00000184 00000000*   873 	.data.w	.Ldw_loc_begin+54
+                     874 	.section	.debug_loc		;off: 54
+00000036 ffffffff    875 	.data.w	0xffffffff
+0000003a 00000000*   876 	.data.w	SecOC_GetRxFreshness
+0000003e 00000000    877 	.data.w	.LDW01-SecOC_GetRxFreshness
+00000042 0000000a    878 	.data.w	.LDW21-SecOC_GetRxFreshness
+00000046 0001        879 	.data.b	1,0
+00000048 52          880 	.data.b	82
+00000049 00000000    881 	.data.w	0x0
+0000004d 00000000    882 	.data.w	0x0
+                     883 
+                     884 	.section	.debug_info		;off: 392
+00000188 16          885 	.data.b	22
+                     886 	.section	.debug_str		;off: 341
+00000155 4f636553    887 	.data.b	83,101,99,79,67,65,117,116,104,86,101,114,105,102,121,65,116,116,101,109,112,116,115,0
+00000159 74754143 
+0000015d 72655668 
+00000161 41796669 
+00000165 6d657474 
+00000169 00737470 
+                     888 	.section	.debug_info		;off: 393
+00000189 00000000*   889 	.data.w	.Ldw_str_begin+341
+0000018d 68          890 	.data.b	104
+0000018e 0c          891 	.data.b	12
+0000018f 01          892 	.data.b	1
+
+                                                                      Page 21
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000190 00000000*   893 	.data.w	.Ldw_begin+270
+00000194 00          894 	.data.b	0
+00000195 00000000*   895 	.data.w	.Ldw_loc_begin+81
+                     896 	.section	.debug_loc		;off: 81
+00000051 ffffffff    897 	.data.w	0xffffffff
+00000055 00000000*   898 	.data.w	SecOC_GetRxFreshness
+00000059 00000000    899 	.data.w	.LDW01-SecOC_GetRxFreshness
+0000005d 0000000a    900 	.data.w	.LDW21-SecOC_GetRxFreshness
+00000061 0001        901 	.data.b	1,0
+00000063 53          902 	.data.b	83
+00000064 00000000    903 	.data.w	0x0
+00000068 00000000    904 	.data.w	0x0
+                     905 
+                     906 	.section	.debug_info		;off: 409
+00000199 16          907 	.data.b	22
+                     908 	.section	.debug_str		;off: 365
+0000016d 4f636553    909 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,0
+00000171 65724643 
+00000175 656e6873 
+00000179 61567373 
+0000017d 0065756c 
+                     910 	.section	.debug_info		;off: 410
+0000019a 00000000*   911 	.data.w	.Ldw_str_begin+365
+0000019e 6a          912 	.data.b	106
+0000019f 2e          913 	.data.b	46
+000001a0 01          914 	.data.b	1
+000001a1 00000000*   915 	.data.w	.Ldw_begin+74
+000001a5 00          916 	.data.b	0
+000001a6 00000000*   917 	.data.w	.Ldw_loc_begin+108
+                     918 	.section	.debug_loc		;off: 108
+0000006c ffffffff    919 	.data.w	0xffffffff
+00000070 00000000*   920 	.data.w	SecOC_GetRxFreshness
+00000074 00000000    921 	.data.w	.LDW01-SecOC_GetRxFreshness
+00000078 00000006    922 	.data.w	.LDW11-SecOC_GetRxFreshness
+0000007c 0002        923 	.data.b	2,0
+0000007e 7d          924 	.data.b	125
+0000007f 04          925 	.data.b	4
+00000080 00000006    926 	.data.w	.LDW11-SecOC_GetRxFreshness
+00000084 0000000a    927 	.data.w	.LDW21-SecOC_GetRxFreshness
+00000088 0001        928 	.data.b	1,0
+0000008a 54          929 	.data.b	84
+0000008b 00000000    930 	.data.w	0x0
+0000008f 00000000    931 	.data.w	0x0
+                     932 
+                     933 	.section	.debug_info		;off: 426
+000001aa 16          934 	.data.b	22
+                     935 	.section	.debug_str		;off: 385
+00000181 4f636553    936 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,76,101,110,103,116,104,0
+00000185 65724643 
+00000189 656e6873 
+0000018d 61567373 
+00000191 4c65756c 
+00000195 74676e65 
+00000199 0068 
+                     937 	.section	.debug_info		;off: 427
+000001ab 00000000*   938 	.data.w	.Ldw_str_begin+385
+000001af 6b          939 	.data.b	107
+000001b0 2f          940 	.data.b	47
+000001b1 01          941 	.data.b	1
+000001b2 00000000*   942 	.data.w	.Ldw_begin+79
+000001b6 00          943 	.data.b	0
+
+                                                                      Page 22
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+000001b7 00000000*   944 	.data.w	.Ldw_loc_begin+147
+                     945 	.section	.debug_loc		;off: 147
+00000093 ffffffff    946 	.data.w	0xffffffff
+00000097 00000000*   947 	.data.w	SecOC_GetRxFreshness
+0000009b 00000000    948 	.data.w	.LDW01-SecOC_GetRxFreshness
+0000009f 00000006    949 	.data.w	.LDW11-SecOC_GetRxFreshness
+000000a3 0002        950 	.data.b	2,0
+000000a5 7d          951 	.data.b	125
+000000a6 08          952 	.data.b	8
+000000a7 00000006    953 	.data.w	.LDW11-SecOC_GetRxFreshness
+000000ab 0000000a    954 	.data.w	.LDW21-SecOC_GetRxFreshness
+000000af 0001        955 	.data.b	1,0
+000000b1 54          956 	.data.b	84
+000000b2 00000000    957 	.data.w	0x0
+000000b6 00000000    958 	.data.w	0x0
+                     959 
+                     960 	.section	.debug_info		;off: 443
+000001bb 22          961 	.data.b	34
+000001bc 00000000*   962 	.data.w	.LDW11
+000001c0 00000000*   963 	.data.w	.LDW21
+                     964 
+                     965 	.section	.debug_abbrev		;off: 148
+00000094 22          966 	.data.b	34
+00000095 0b          967 	.data.b	11
+00000096 01          968 	.data.b	1
+00000097 0111        969 	.data.b	17,1
+00000099 0112        970 	.data.b	18,1
+0000009b 0000        971 	.data.b	0,0
+                     972 
+                     973 	.section	.debug_info		;off: 452
+000001c4 00          974 	.data.b	0
+                     975 
+000001c5 00          976 	.data.b	0
+                     977 
+000001c6 19          978 	.data.b	25
+                     979 	.section	.debug_str		;off: 411
+0000019b 4f636553    980 	.data.b	83,101,99,79,67,95,71,101,116,82,120,70,114,101,115,104,110,101,115,115,65,117,116,104,68,97,116,97,0
+0000019f 65475f43 
+000001a3 46785274 
+000001a7 68736572 
+000001ab 7373656e 
+000001af 68747541 
+000001b3 61746144 
+000001b7 00 
+                     981 	.section	.debug_info		;off: 455
+000001c7 00000000*   982 	.data.w	.Ldw_str_begin+411
+000001cb 01a5        983 	.data.b	165,1
+000001cd 01          984 	.data.b	1
+000001ce 01          985 	.data.b	1
+000001cf 00000000*   986 	.data.w	.Ldw_begin+296
+000001d3 00000000*   987 	.data.w	SecOC_GetRxFreshnessAuthData
+000001d7 00000000*   988 	.data.w	__ghs_eofn_SecOC_GetRxFreshnessAuthData
+000001db 01          989 	.data.b	1
+000001dc 5d          990 	.data.b	93
+000001dd 10          991 	.data.b	16
+000001de 00          992 	.data.b	0
+000001df 00          993 	.data.b	0
+000001e0 00          994 	.data.b	0
+000001e1 01          995 	.data.b	1
+000001e2 00          996 	.data.b	0
+000001e3 00          997 	.data.b	0
+
+                                                                      Page 23
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+000001e4 01          998 	.data.b	1
+000001e5 01          999 	.data.b	1
+000001e6 00         1000 	.data.b	0
+000001e7 01         1001 	.data.b	1
+                    1002 
+                    1003 	.section	.debug_frame		;off: 168
+000000a8 00000014   1004 	.data.b	20,0,0,0
+000000ac 00000000*  1005 	.data.w	.Ldw_frame_begin
+000000b0 00000000*  1006 	.data.w	SecOC_GetRxFreshnessAuthData
+000000b4 00000016   1007 	.data.w	__ghs_eofn_SecOC_GetRxFreshnessAuthData-SecOC_GetRxFreshnessAuthData
+000000b8 01         1008 	.data.b	1
+000000b9 00000000*  1009 	.data.w	.LDW51
+000000bd 00         1010 	.data.b	0
+000000be 00         1011 	.data.b	0
+000000bf 00         1012 	.data.b	0
+                    1013 	.section	.debug_line		;off: 1125
+00000465 020500     1014 	.data.b	0,5,2
+00000468 00000000*  1015 	.data.w	SecOC_GetRxFreshnessAuthData
+0000046c 06         1016 	.data.b	6
+0000046d 03         1017 	.data.b	3
+0000046e 01b0       1018 	.data.b	176,1
+00000470 02         1019 	.data.b	2
+00000471 00         1020 	.data.b	0
+00000472 01         1021 	.data.b	1
+00000473 03         1022 	.data.b	3
+00000474 0e         1023 	.data.b	14
+00000475 02         1024 	.data.b	2
+00000476 0e         1025 	.data.b	14
+00000477 01         1026 	.data.b	1
+00000478 03         1027 	.data.b	3
+00000479 04         1028 	.data.b	4
+0000047a 02         1029 	.data.b	2
+0000047b 04         1030 	.data.b	4
+0000047c 01         1031 	.data.b	1
+0000047d 02         1032 	.data.b	2
+0000047e 04         1033 	.data.b	4
+0000047f 010100     1034 	.data.b	0,1,1
+                    1035 	.section	.debug_info		;off: 488
+000001e8 16         1036 	.data.b	22
+                    1037 	.section	.debug_str		;off: 440
+000001b8 4f636553   1038 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,73,68,0
+000001bc 65724643 
+000001c0 656e6873 
+000001c4 61567373 
+000001c8 4965756c 
+000001cc 0044 
+                    1039 	.section	.debug_info		;off: 489
+000001e9 00000000*  1040 	.data.w	.Ldw_str_begin+440
+000001ed 01a6       1041 	.data.b	166,1
+000001ef 0c         1042 	.data.b	12
+000001f0 01         1043 	.data.b	1
+000001f1 00000000*  1044 	.data.w	.Ldw_begin+270
+000001f5 00         1045 	.data.b	0
+000001f6 00000000*  1046 	.data.w	.Ldw_loc_begin+186
+                    1047 	.section	.debug_loc		;off: 186
+000000ba ffffffff   1048 	.data.w	0xffffffff
+000000be 00000000*  1049 	.data.w	SecOC_GetRxFreshnessAuthData
+000000c2 00000000   1050 	.data.w	.LDW31-SecOC_GetRxFreshnessAuthData
+000000c6 00000012   1051 	.data.w	.LDW51-SecOC_GetRxFreshnessAuthData
+000000ca 0001       1052 	.data.b	1,0
+000000cc 50         1053 	.data.b	80
+
+                                                                      Page 24
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+000000cd 00000000   1054 	.data.w	0x0
+000000d1 00000000   1055 	.data.w	0x0
+                    1056 
+                    1057 	.section	.debug_info		;off: 506
+000001fa 16         1058 	.data.b	22
+                    1059 	.section	.debug_str		;off: 462
+000001ce 4f636553   1060 	.data.b	83,101,99,79,67,84,114,117,110,99,97,116,101,100,70,114,101,115,104,110,101,115,115,86,97,108,117,101,0
+000001d2 75725443 
+000001d6 7461636e 
+000001da 72466465 
+000001de 6e687365 
+000001e2 56737365 
+000001e6 65756c61 
+000001ea 00 
+                    1061 	.section	.debug_info		;off: 507
+000001fb 00000000*  1062 	.data.w	.Ldw_str_begin+462
+000001ff 01a7       1063 	.data.b	167,1
+00000201 31         1064 	.data.b	49
+00000202 01         1065 	.data.b	1
+00000203 00000000*  1066 	.data.w	.Ldw_begin+62
+00000207 00         1067 	.data.b	0
+00000208 00000000*  1068 	.data.w	.Ldw_loc_begin+213
+                    1069 	.section	.debug_loc		;off: 213
+000000d5 ffffffff   1070 	.data.w	0xffffffff
+000000d9 00000000*  1071 	.data.w	SecOC_GetRxFreshnessAuthData
+000000dd 00000000   1072 	.data.w	.LDW31-SecOC_GetRxFreshnessAuthData
+000000e1 00000012   1073 	.data.w	.LDW51-SecOC_GetRxFreshnessAuthData
+000000e5 0001       1074 	.data.b	1,0
+000000e7 51         1075 	.data.b	81
+000000e8 00000000   1076 	.data.w	0x0
+000000ec 00000000   1077 	.data.w	0x0
+                    1078 
+                    1079 	.section	.debug_info		;off: 524
+0000020c 16         1080 	.data.b	22
+                    1081 	.section	.debug_str		;off: 491
+000001eb 4f636553   1082 	.data.b	83,101,99,79,67,84,114,117,110,99,97,116,101,100,70,114,101,115,104,110,101,115,115,86,97,108,117,101,76,101,110,103,116,104,0
+000001ef 75725443 
+000001f3 7461636e 
+000001f7 72466465 
+000001fb 6e687365 
+000001ff 56737365 
+00000203 65756c61 
+00000207 676e654c 
+0000020b 006874 
+                    1083 	.section	.debug_info		;off: 525
+0000020d 00000000*  1084 	.data.w	.Ldw_str_begin+491
+00000211 01a8       1085 	.data.b	168,1
+00000213 0c         1086 	.data.b	12
+00000214 01         1087 	.data.b	1
+00000215 00000000*  1088 	.data.w	.Ldw_begin+283
+00000219 00         1089 	.data.b	0
+0000021a 00000000*  1090 	.data.w	.Ldw_loc_begin+240
+                    1091 	.section	.debug_loc		;off: 240
+000000f0 ffffffff   1092 	.data.w	0xffffffff
+000000f4 00000000*  1093 	.data.w	SecOC_GetRxFreshnessAuthData
+000000f8 00000000   1094 	.data.w	.LDW31-SecOC_GetRxFreshnessAuthData
+000000fc 00000012   1095 	.data.w	.LDW51-SecOC_GetRxFreshnessAuthData
+00000100 0001       1096 	.data.b	1,0
+00000102 52         1097 	.data.b	82
+00000103 00000000   1098 	.data.w	0x0
+00000107 00000000   1099 	.data.w	0x0
+
+                                                                      Page 25
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+                    1100 
+                    1101 	.section	.debug_info		;off: 542
+0000021e 16         1102 	.data.b	22
+                    1103 	.section	.debug_str		;off: 526
+0000020e 4f636553   1104 	.data.b	83,101,99,79,67,65,117,116,104,68,97,116,97,70,114,101,115,104,110,101,115,115,86,97,108,117,101,0
+00000212 74754143 
+00000216 74614468 
+0000021a 65724661 
+0000021e 656e6873 
+00000222 61567373 
+00000226 0065756c 
+                    1105 	.section	.debug_info		;off: 543
+0000021f 00000000*  1106 	.data.w	.Ldw_str_begin+526
+00000223 01a9       1107 	.data.b	169,1
+00000225 31         1108 	.data.b	49
+00000226 01         1109 	.data.b	1
+00000227 00000000*  1110 	.data.w	.Ldw_begin+62
+0000022b 00         1111 	.data.b	0
+0000022c 00000000*  1112 	.data.w	.Ldw_loc_begin+267
+                    1113 	.section	.debug_loc		;off: 267
+0000010b ffffffff   1114 	.data.w	0xffffffff
+0000010f 00000000*  1115 	.data.w	SecOC_GetRxFreshnessAuthData
+00000113 00000000   1116 	.data.w	.LDW31-SecOC_GetRxFreshnessAuthData
+00000117 00000012   1117 	.data.w	.LDW51-SecOC_GetRxFreshnessAuthData
+0000011b 0001       1118 	.data.b	1,0
+0000011d 53         1119 	.data.b	83
+0000011e 00000000   1120 	.data.w	0x0
+00000122 00000000   1121 	.data.w	0x0
+                    1122 
+                    1123 	.section	.debug_info		;off: 560
+00000230 16         1124 	.data.b	22
+                    1125 	.section	.debug_str		;off: 554
+0000022a 4f636553   1126 	.data.b	83,101,99,79,67,65,117,116,104,68,97,116,97,70,114,101,115,104,110,101,115,115,86,97,108,117,101,76,101,110,103,116,104,0
+0000022e 74754143 
+00000232 74614468 
+00000236 65724661 
+0000023a 656e6873 
+0000023e 61567373 
+00000242 4c65756c 
+00000246 74676e65 
+0000024a 0068 
+                    1127 	.section	.debug_info		;off: 561
+00000231 00000000*  1128 	.data.w	.Ldw_str_begin+554
+00000235 01aa       1129 	.data.b	170,1
+00000237 0c         1130 	.data.b	12
+00000238 01         1131 	.data.b	1
+00000239 00000000*  1132 	.data.w	.Ldw_begin+270
+0000023d 00         1133 	.data.b	0
+0000023e 00000000*  1134 	.data.w	.Ldw_loc_begin+294
+                    1135 	.section	.debug_loc		;off: 294
+00000126 ffffffff   1136 	.data.w	0xffffffff
+0000012a 00000000*  1137 	.data.w	SecOC_GetRxFreshnessAuthData
+0000012e 00000000   1138 	.data.w	.LDW31-SecOC_GetRxFreshnessAuthData
+00000132 0000000e   1139 	.data.w	.LDW41-SecOC_GetRxFreshnessAuthData
+00000136 0002       1140 	.data.b	2,0
+00000138 7d         1141 	.data.b	125
+00000139 04         1142 	.data.b	4
+0000013a 0000000e   1143 	.data.w	.LDW41-SecOC_GetRxFreshnessAuthData
+0000013e 00000012   1144 	.data.w	.LDW51-SecOC_GetRxFreshnessAuthData
+00000142 0001       1145 	.data.b	1,0
+00000144 54         1146 	.data.b	84
+
+                                                                      Page 26
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000145 00000000   1147 	.data.w	0x0
+00000149 00000000   1148 	.data.w	0x0
+                    1149 
+                    1150 	.section	.debug_info		;off: 578
+00000242 16         1151 	.data.b	22
+                    1152 	.section	.debug_str		;off: 588
+0000024c 4f636553   1153 	.data.b	83,101,99,79,67,65,117,116,104,86,101,114,105,102,121,65,116,116,101,109,112,116,115,0
+00000250 74754143 
+00000254 72655668 
+00000258 41796669 
+0000025c 6d657474 
+00000260 00737470 
+                    1154 	.section	.debug_info		;off: 579
+00000243 00000000*  1155 	.data.w	.Ldw_str_begin+588
+00000247 01ab       1156 	.data.b	171,1
+00000249 0c         1157 	.data.b	12
+0000024a 01         1158 	.data.b	1
+0000024b 00000000*  1159 	.data.w	.Ldw_begin+270
+0000024f 00         1160 	.data.b	0
+00000250 00000000*  1161 	.data.w	.Ldw_loc_begin+333
+                    1162 	.section	.debug_loc		;off: 333
+0000014d ffffffff   1163 	.data.w	0xffffffff
+00000151 00000000*  1164 	.data.w	SecOC_GetRxFreshnessAuthData
+00000155 00000000   1165 	.data.w	.LDW31-SecOC_GetRxFreshnessAuthData
+00000159 0000000e   1166 	.data.w	.LDW41-SecOC_GetRxFreshnessAuthData
+0000015d 0002       1167 	.data.b	2,0
+0000015f 7d         1168 	.data.b	125
+00000160 08         1169 	.data.b	8
+00000161 0000000e   1170 	.data.w	.LDW41-SecOC_GetRxFreshnessAuthData
+00000165 00000012   1171 	.data.w	.LDW51-SecOC_GetRxFreshnessAuthData
+00000169 0001       1172 	.data.b	1,0
+0000016b 54         1173 	.data.b	84
+0000016c 00000000   1174 	.data.w	0x0
+00000170 00000000   1175 	.data.w	0x0
+                    1176 
+                    1177 	.section	.debug_info		;off: 596
+00000254 16         1178 	.data.b	22
+                    1179 	.section	.debug_str		;off: 612
+00000264 4f636553   1180 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,0
+00000268 65724643 
+0000026c 656e6873 
+00000270 61567373 
+00000274 0065756c 
+                    1181 	.section	.debug_info		;off: 597
+00000255 00000000*  1182 	.data.w	.Ldw_str_begin+612
+00000259 01ad       1183 	.data.b	173,1
+0000025b 2e         1184 	.data.b	46
+0000025c 01         1185 	.data.b	1
+0000025d 00000000*  1186 	.data.w	.Ldw_begin+74
+00000261 00         1187 	.data.b	0
+00000262 00000000*  1188 	.data.w	.Ldw_loc_begin+372
+                    1189 	.section	.debug_loc		;off: 372
+00000174 ffffffff   1190 	.data.w	0xffffffff
+00000178 00000000*  1191 	.data.w	SecOC_GetRxFreshnessAuthData
+0000017c 00000000   1192 	.data.w	.LDW31-SecOC_GetRxFreshnessAuthData
+00000180 0000000e   1193 	.data.w	.LDW41-SecOC_GetRxFreshnessAuthData
+00000184 0002       1194 	.data.b	2,0
+00000186 7d         1195 	.data.b	125
+00000187 0c         1196 	.data.b	12
+00000188 0000000e   1197 	.data.w	.LDW41-SecOC_GetRxFreshnessAuthData
+0000018c 00000012   1198 	.data.w	.LDW51-SecOC_GetRxFreshnessAuthData
+
+                                                                      Page 27
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000190 0001       1199 	.data.b	1,0
+00000192 54         1200 	.data.b	84
+00000193 00000000   1201 	.data.w	0x0
+00000197 00000000   1202 	.data.w	0x0
+                    1203 
+                    1204 	.section	.debug_info		;off: 614
+00000266 16         1205 	.data.b	22
+                    1206 	.section	.debug_str		;off: 632
+00000278 4f636553   1207 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,76,101,110,103,116,104,0
+0000027c 65724643 
+00000280 656e6873 
+00000284 61567373 
+00000288 4c65756c 
+0000028c 74676e65 
+00000290 0068 
+                    1208 	.section	.debug_info		;off: 615
+00000267 00000000*  1209 	.data.w	.Ldw_str_begin+632
+0000026b 01ae       1210 	.data.b	174,1
+0000026d 2f         1211 	.data.b	47
+0000026e 01         1212 	.data.b	1
+0000026f 00000000*  1213 	.data.w	.Ldw_begin+79
+00000273 00         1214 	.data.b	0
+00000274 00000000*  1215 	.data.w	.Ldw_loc_begin+411
+                    1216 	.section	.debug_loc		;off: 411
+0000019b ffffffff   1217 	.data.w	0xffffffff
+0000019f 00000000*  1218 	.data.w	SecOC_GetRxFreshnessAuthData
+000001a3 00000000   1219 	.data.w	.LDW31-SecOC_GetRxFreshnessAuthData
+000001a7 0000000e   1220 	.data.w	.LDW41-SecOC_GetRxFreshnessAuthData
+000001ab 0002       1221 	.data.b	2,0
+000001ad 7d         1222 	.data.b	125
+000001ae 10         1223 	.data.b	16
+000001af 0000000e   1224 	.data.w	.LDW41-SecOC_GetRxFreshnessAuthData
+000001b3 00000012   1225 	.data.w	.LDW51-SecOC_GetRxFreshnessAuthData
+000001b7 0001       1226 	.data.b	1,0
+000001b9 54         1227 	.data.b	84
+000001ba 00000000   1228 	.data.w	0x0
+000001be 00000000   1229 	.data.w	0x0
+                    1230 
+                    1231 	.section	.debug_info		;off: 632
+00000278 22         1232 	.data.b	34
+00000279 00000000*  1233 	.data.w	.LDW41
+0000027d 00000000*  1234 	.data.w	.LDW51
+                    1235 
+00000281 00         1236 	.data.b	0
+                    1237 
+00000282 00         1238 	.data.b	0
+                    1239 
+00000283 19         1240 	.data.b	25
+                    1241 	.section	.debug_str		;off: 658
+00000292 4f636553   1242 	.data.b	83,101,99,79,67,95,71,101,116,84,120,70,114,101,115,104,110,101,115,115,0
+00000296 65475f43 
+0000029a 46785474 
+0000029e 68736572 
+000002a2 7373656e 
+000002a6 00 
+                    1243 	.section	.debug_info		;off: 644
+00000284 00000000*  1244 	.data.w	.Ldw_str_begin+658
+00000288 01dd       1245 	.data.b	221,1
+0000028a 01         1246 	.data.b	1
+0000028b 01         1247 	.data.b	1
+0000028c 00000000*  1248 	.data.w	.Ldw_begin+296
+
+                                                                      Page 28
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000290 00000000*  1249 	.data.w	SecOC_GetTxFreshness
+00000294 00000000*  1250 	.data.w	__ghs_eofn_SecOC_GetTxFreshness
+00000298 01         1251 	.data.b	1
+00000299 5d         1252 	.data.b	93
+0000029a 00         1253 	.data.b	0
+0000029b 04         1254 	.data.b	4
+0000029c 00         1255 	.data.b	0
+0000029d 7c         1256 	.data.b	124
+0000029e 01         1257 	.data.b	1
+0000029f 00         1258 	.data.b	0
+000002a0 00         1259 	.data.b	0
+000002a1 01         1260 	.data.b	1
+000002a2 01         1261 	.data.b	1
+000002a3 00         1262 	.data.b	0
+000002a4 01         1263 	.data.b	1
+                    1264 
+                    1265 	.section	.debug_frame		;off: 192
+000000c0 00000014   1266 	.data.b	20,0,0,0
+000000c4 00000000*  1267 	.data.w	.Ldw_frame_begin
+000000c8 00000000*  1268 	.data.w	SecOC_GetTxFreshness
+000000cc 00000006   1269 	.data.w	__ghs_eofn_SecOC_GetTxFreshness-SecOC_GetTxFreshness
+000000d0 01         1270 	.data.b	1
+000000d1 00000000*  1271 	.data.w	.LDW81
+000000d5 00         1272 	.data.b	0
+000000d6 00         1273 	.data.b	0
+000000d7 00         1274 	.data.b	0
+                    1275 	.section	.debug_line		;off: 1154
+00000482 020500     1276 	.data.b	0,5,2
+00000485 00000000*  1277 	.data.w	SecOC_GetTxFreshness
+00000489 06         1278 	.data.b	6
+0000048a 03         1279 	.data.b	3
+0000048b 01ec       1280 	.data.b	236,1
+0000048d 02         1281 	.data.b	2
+0000048e 00         1282 	.data.b	0
+0000048f 01         1283 	.data.b	1
+00000490 03         1284 	.data.b	3
+00000491 04         1285 	.data.b	4
+00000492 02         1286 	.data.b	2
+00000493 04         1287 	.data.b	4
+00000494 01         1288 	.data.b	1
+00000495 02         1289 	.data.b	2
+00000496 02         1290 	.data.b	2
+00000497 010100     1291 	.data.b	0,1,1
+                    1292 	.section	.debug_info		;off: 677
+000002a5 16         1293 	.data.b	22
+                    1294 	.section	.debug_str		;off: 679
+000002a7 4f636553   1295 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,73,68,0
+000002ab 65724643 
+000002af 656e6873 
+000002b3 61567373 
+000002b7 4965756c 
+000002bb 0044 
+                    1296 	.section	.debug_info		;off: 678
+000002a6 00000000*  1297 	.data.w	.Ldw_str_begin+679
+000002aa 01de       1298 	.data.b	222,1
+000002ac 0c         1299 	.data.b	12
+000002ad 01         1300 	.data.b	1
+000002ae 00000000*  1301 	.data.w	.Ldw_begin+270
+000002b2 00         1302 	.data.b	0
+000002b3 00000000*  1303 	.data.w	.Ldw_loc_begin+450
+                    1304 	.section	.debug_loc		;off: 450
+
+                                                                      Page 29
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+000001c2 ffffffff   1305 	.data.w	0xffffffff
+000001c6 00000000*  1306 	.data.w	SecOC_GetTxFreshness
+000001ca 00000000   1307 	.data.w	.LDW71-SecOC_GetTxFreshness
+000001ce 00000004   1308 	.data.w	.LDW81-SecOC_GetTxFreshness
+000001d2 0001       1309 	.data.b	1,0
+000001d4 50         1310 	.data.b	80
+000001d5 00000000   1311 	.data.w	0x0
+000001d9 00000000   1312 	.data.w	0x0
+                    1313 
+                    1314 	.section	.debug_info		;off: 695
+000002b7 16         1315 	.data.b	22
+                    1316 	.section	.debug_str		;off: 701
+000002bd 4f636553   1317 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,0
+000002c1 65724643 
+000002c5 656e6873 
+000002c9 61567373 
+000002cd 0065756c 
+                    1318 	.section	.debug_info		;off: 696
+000002b8 00000000*  1319 	.data.w	.Ldw_str_begin+701
+000002bc 01e0       1320 	.data.b	224,1
+000002be 2e         1321 	.data.b	46
+000002bf 01         1322 	.data.b	1
+000002c0 00000000*  1323 	.data.w	.Ldw_begin+74
+000002c4 00         1324 	.data.b	0
+000002c5 00000000*  1325 	.data.w	.Ldw_loc_begin+477
+                    1326 	.section	.debug_loc		;off: 477
+000001dd ffffffff   1327 	.data.w	0xffffffff
+000001e1 00000000*  1328 	.data.w	SecOC_GetTxFreshness
+000001e5 00000000   1329 	.data.w	.LDW71-SecOC_GetTxFreshness
+000001e9 00000004   1330 	.data.w	.LDW81-SecOC_GetTxFreshness
+000001ed 0001       1331 	.data.b	1,0
+000001ef 51         1332 	.data.b	81
+000001f0 00000000   1333 	.data.w	0x0
+000001f4 00000000   1334 	.data.w	0x0
+                    1335 
+                    1336 	.section	.debug_info		;off: 713
+000002c9 16         1337 	.data.b	22
+                    1338 	.section	.debug_str		;off: 721
+000002d1 4f636553   1339 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,76,101,110,103,116,104,0
+000002d5 65724643 
+000002d9 656e6873 
+000002dd 61567373 
+000002e1 4c65756c 
+000002e5 74676e65 
+000002e9 0068 
+                    1340 	.section	.debug_info		;off: 714
+000002ca 00000000*  1341 	.data.w	.Ldw_str_begin+721
+000002ce 01e1       1342 	.data.b	225,1
+000002d0 2f         1343 	.data.b	47
+000002d1 01         1344 	.data.b	1
+000002d2 00000000*  1345 	.data.w	.Ldw_begin+79
+000002d6 00         1346 	.data.b	0
+000002d7 00000000*  1347 	.data.w	.Ldw_loc_begin+504
+                    1348 	.section	.debug_loc		;off: 504
+000001f8 ffffffff   1349 	.data.w	0xffffffff
+000001fc 00000000*  1350 	.data.w	SecOC_GetTxFreshness
+00000200 00000000   1351 	.data.w	.LDW71-SecOC_GetTxFreshness
+00000204 00000004   1352 	.data.w	.LDW81-SecOC_GetTxFreshness
+00000208 0001       1353 	.data.b	1,0
+0000020a 52         1354 	.data.b	82
+0000020b 00000000   1355 	.data.w	0x0
+
+                                                                      Page 30
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+0000020f 00000000   1356 	.data.w	0x0
+                    1357 
+                    1358 	.section	.debug_info		;off: 731
+000002db 22         1359 	.data.b	34
+000002dc 00000000*  1360 	.data.w	.LDW71
+000002e0 00000000*  1361 	.data.w	.LDW81
+                    1362 
+000002e4 00         1363 	.data.b	0
+                    1364 
+000002e5 00         1365 	.data.b	0
+                    1366 
+000002e6 19         1367 	.data.b	25
+                    1368 	.section	.debug_str		;off: 747
+000002eb 4f636553   1369 	.data.b	83,101,99,79,67,95,71,101,116,84,120,70,114,101,115,104,110,101,115,115,84,114,117,110,99,68,97,116,97,0
+000002ef 65475f43 
+000002f3 46785474 
+000002f7 68736572 
+000002fb 7373656e 
+000002ff 6e757254 
+00000303 74614463 
+00000307 0061 
+                    1370 	.section	.debug_info		;off: 743
+000002e7 00000000*  1371 	.data.w	.Ldw_str_begin+747
+000002eb 028e       1372 	.data.b	142,2
+000002ed 01         1373 	.data.b	1
+000002ee 01         1374 	.data.b	1
+000002ef 00000000*  1375 	.data.w	.Ldw_begin+296
+000002f3 00000000*  1376 	.data.w	SecOC_GetTxFreshnessTruncData
+000002f7 00000000*  1377 	.data.w	__ghs_eofn_SecOC_GetTxFreshnessTruncData
+000002fb 01         1378 	.data.b	1
+000002fc 5d         1379 	.data.b	93
+000002fd 10         1380 	.data.b	16
+000002fe 00         1381 	.data.b	0
+000002ff 00         1382 	.data.b	0
+00000300 00         1383 	.data.b	0
+00000301 01         1384 	.data.b	1
+00000302 00         1385 	.data.b	0
+00000303 00         1386 	.data.b	0
+00000304 01         1387 	.data.b	1
+00000305 01         1388 	.data.b	1
+00000306 00         1389 	.data.b	0
+00000307 01         1390 	.data.b	1
+                    1391 
+                    1392 	.section	.debug_frame		;off: 216
+000000d8 00000014   1393 	.data.b	20,0,0,0
+000000dc 00000000*  1394 	.data.w	.Ldw_frame_begin
+000000e0 00000000*  1395 	.data.w	SecOC_GetTxFreshnessTruncData
+000000e4 0000000c   1396 	.data.w	__ghs_eofn_SecOC_GetTxFreshnessTruncData-SecOC_GetTxFreshnessTruncData
+000000e8 01         1397 	.data.b	1
+000000e9 00000000*  1398 	.data.w	.LDW12
+000000ed 00         1399 	.data.b	0
+000000ee 00         1400 	.data.b	0
+000000ef 00         1401 	.data.b	0
+                    1402 	.section	.debug_line		;off: 1178
+0000049a 020500     1403 	.data.b	0,5,2
+0000049d 00000000*  1404 	.data.w	SecOC_GetTxFreshnessTruncData
+000004a1 06         1405 	.data.b	6
+000004a2 03         1406 	.data.b	3
+000004a3 0296       1407 	.data.b	150,2
+000004a5 02         1408 	.data.b	2
+000004a6 00         1409 	.data.b	0
+
+                                                                      Page 31
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+000004a7 01         1410 	.data.b	1
+000004a8 03         1411 	.data.b	3
+000004a9 0b         1412 	.data.b	11
+000004aa 02         1413 	.data.b	2
+000004ab 04         1414 	.data.b	4
+000004ac 01         1415 	.data.b	1
+000004ad 03         1416 	.data.b	3
+000004ae 04         1417 	.data.b	4
+000004af 02         1418 	.data.b	2
+000004b0 04         1419 	.data.b	4
+000004b1 01         1420 	.data.b	1
+000004b2 02         1421 	.data.b	2
+000004b3 04         1422 	.data.b	4
+000004b4 010100     1423 	.data.b	0,1,1
+                    1424 	.section	.debug_info		;off: 776
+00000308 16         1425 	.data.b	22
+                    1426 	.section	.debug_str		;off: 777
+00000309 4f636553   1427 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,73,68,0
+0000030d 65724643 
+00000311 656e6873 
+00000315 61567373 
+00000319 4965756c 
+0000031d 0044 
+                    1428 	.section	.debug_info		;off: 777
+00000309 00000000*  1429 	.data.w	.Ldw_str_begin+777
+0000030d 028f       1430 	.data.b	143,2
+0000030f 0c         1431 	.data.b	12
+00000310 01         1432 	.data.b	1
+00000311 00000000*  1433 	.data.w	.Ldw_begin+270
+00000315 00         1434 	.data.b	0
+00000316 00000000*  1435 	.data.w	.Ldw_loc_begin+531
+                    1436 	.section	.debug_loc		;off: 531
+00000213 ffffffff   1437 	.data.w	0xffffffff
+00000217 00000000*  1438 	.data.w	SecOC_GetTxFreshnessTruncData
+0000021b 00000000   1439 	.data.w	.LDW91-SecOC_GetTxFreshnessTruncData
+0000021f 00000008   1440 	.data.w	.LDW12-SecOC_GetTxFreshnessTruncData
+00000223 0001       1441 	.data.b	1,0
+00000225 50         1442 	.data.b	80
+00000226 00000000   1443 	.data.w	0x0
+0000022a 00000000   1444 	.data.w	0x0
+                    1445 
+                    1446 	.section	.debug_info		;off: 794
+0000031a 16         1447 	.data.b	22
+                    1448 	.section	.debug_str		;off: 799
+0000031f 4f636553   1449 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,0
+00000323 65724643 
+00000327 656e6873 
+0000032b 61567373 
+0000032f 0065756c 
+                    1450 	.section	.debug_info		;off: 795
+0000031b 00000000*  1451 	.data.w	.Ldw_str_begin+799
+0000031f 0291       1452 	.data.b	145,2
+00000321 2f         1453 	.data.b	47
+00000322 01         1454 	.data.b	1
+00000323 00000000*  1455 	.data.w	.Ldw_begin+74
+00000327 00         1456 	.data.b	0
+00000328 00000000*  1457 	.data.w	.Ldw_loc_begin+558
+                    1458 	.section	.debug_loc		;off: 558
+0000022e ffffffff   1459 	.data.w	0xffffffff
+00000232 00000000*  1460 	.data.w	SecOC_GetTxFreshnessTruncData
+00000236 00000000   1461 	.data.w	.LDW91-SecOC_GetTxFreshnessTruncData
+
+                                                                      Page 32
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+0000023a 00000008   1462 	.data.w	.LDW12-SecOC_GetTxFreshnessTruncData
+0000023e 0001       1463 	.data.b	1,0
+00000240 51         1464 	.data.b	81
+00000241 00000000   1465 	.data.w	0x0
+00000245 00000000   1466 	.data.w	0x0
+                    1467 
+                    1468 	.section	.debug_info		;off: 812
+0000032c 16         1469 	.data.b	22
+                    1470 	.section	.debug_str		;off: 819
+00000333 4f636553   1471 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,76,101,110,103,116,104,0
+00000337 65724643 
+0000033b 656e6873 
+0000033f 61567373 
+00000343 4c65756c 
+00000347 74676e65 
+0000034b 0068 
+                    1472 	.section	.debug_info		;off: 813
+0000032d 00000000*  1473 	.data.w	.Ldw_str_begin+819
+00000331 0292       1474 	.data.b	146,2
+00000333 2f         1475 	.data.b	47
+00000334 01         1476 	.data.b	1
+00000335 00000000*  1477 	.data.w	.Ldw_begin+79
+00000339 00         1478 	.data.b	0
+0000033a 00000000*  1479 	.data.w	.Ldw_loc_begin+585
+                    1480 	.section	.debug_loc		;off: 585
+00000249 ffffffff   1481 	.data.w	0xffffffff
+0000024d 00000000*  1482 	.data.w	SecOC_GetTxFreshnessTruncData
+00000251 00000000   1483 	.data.w	.LDW91-SecOC_GetTxFreshnessTruncData
+00000255 00000008   1484 	.data.w	.LDW12-SecOC_GetTxFreshnessTruncData
+00000259 0001       1485 	.data.b	1,0
+0000025b 52         1486 	.data.b	82
+0000025c 00000000   1487 	.data.w	0x0
+00000260 00000000   1488 	.data.w	0x0
+                    1489 
+                    1490 	.section	.debug_info		;off: 830
+0000033e 16         1491 	.data.b	22
+                    1492 	.section	.debug_str		;off: 845
+0000034d 4f636553   1493 	.data.b	83,101,99,79,67,84,114,117,110,99,97,116,101,100,70,114,101,115,104,110,101,115,115,86,97,108,117,101,0
+00000351 75725443 
+00000355 7461636e 
+00000359 72466465 
+0000035d 6e687365 
+00000361 56737365 
+00000365 65756c61 
+00000369 00 
+                    1494 	.section	.debug_info		;off: 831
+0000033f 00000000*  1495 	.data.w	.Ldw_str_begin+845
+00000343 0293       1496 	.data.b	147,2
+00000345 2f         1497 	.data.b	47
+00000346 01         1498 	.data.b	1
+00000347 00000000*  1499 	.data.w	.Ldw_begin+74
+0000034b 00         1500 	.data.b	0
+0000034c 00000000*  1501 	.data.w	.Ldw_loc_begin+612
+                    1502 	.section	.debug_loc		;off: 612
+00000264 ffffffff   1503 	.data.w	0xffffffff
+00000268 00000000*  1504 	.data.w	SecOC_GetTxFreshnessTruncData
+0000026c 00000000   1505 	.data.w	.LDW91-SecOC_GetTxFreshnessTruncData
+00000270 00000008   1506 	.data.w	.LDW12-SecOC_GetTxFreshnessTruncData
+00000274 0001       1507 	.data.b	1,0
+00000276 53         1508 	.data.b	83
+00000277 00000000   1509 	.data.w	0x0
+
+                                                                      Page 33
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+0000027b 00000000   1510 	.data.w	0x0
+                    1511 
+                    1512 	.section	.debug_info		;off: 848
+00000350 16         1513 	.data.b	22
+                    1514 	.section	.debug_str		;off: 874
+0000036a 4f636553   1515 	.data.b	83,101,99,79,67,84,114,117,110,99,97,116,101,100,70,114,101,115,104,110,101,115,115,86,97,108,117,101,76,101,110,103,116,104,0
+0000036e 75725443 
+00000372 7461636e 
+00000376 72466465 
+0000037a 6e687365 
+0000037e 56737365 
+00000382 65756c61 
+00000386 676e654c 
+0000038a 006874 
+                    1516 	.section	.debug_info		;off: 849
+00000351 00000000*  1517 	.data.w	.Ldw_str_begin+874
+00000355 0294       1518 	.data.b	148,2
+00000357 2f         1519 	.data.b	47
+00000358 01         1520 	.data.b	1
+00000359 00000000*  1521 	.data.w	.Ldw_begin+79
+0000035d 00         1522 	.data.b	0
+0000035e 00000000*  1523 	.data.w	.Ldw_loc_begin+639
+                    1524 	.section	.debug_loc		;off: 639
+0000027f ffffffff   1525 	.data.w	0xffffffff
+00000283 00000000*  1526 	.data.w	SecOC_GetTxFreshnessTruncData
+00000287 00000000   1527 	.data.w	.LDW91-SecOC_GetTxFreshnessTruncData
+0000028b 00000004   1528 	.data.w	.LDW02-SecOC_GetTxFreshnessTruncData
+0000028f 0002       1529 	.data.b	2,0
+00000291 7d         1530 	.data.b	125
+00000292 04         1531 	.data.b	4
+00000293 00000004   1532 	.data.w	.LDW02-SecOC_GetTxFreshnessTruncData
+00000297 00000008   1533 	.data.w	.LDW12-SecOC_GetTxFreshnessTruncData
+0000029b 0001       1534 	.data.b	1,0
+0000029d 54         1535 	.data.b	84
+0000029e 00000000   1536 	.data.w	0x0
+000002a2 00000000   1537 	.data.w	0x0
+                    1538 
+                    1539 	.section	.debug_info		;off: 866
+00000362 22         1540 	.data.b	34
+00000363 00000000*  1541 	.data.w	.LDW02
+00000367 00000000*  1542 	.data.w	.LDW12
+                    1543 
+0000036b 00         1544 	.data.b	0
+                    1545 
+0000036c 00         1546 	.data.b	0
+                    1547 
+0000036d 19         1548 	.data.b	25
+                    1549 	.section	.debug_str		;off: 909
+0000038d 4f636553   1550 	.data.b	83,101,99,79,67,95,83,80,100,117,84,120,67,111,110,102,105,114,109,97,116,105,111,110,0
+00000391 50535f43 
+00000395 78547564 
+00000399 666e6f43 
+0000039d 616d7269 
+000003a1 6e6f6974 
+000003a5 00 
+                    1551 	.section	.debug_info		;off: 878
+0000036e 00000000*  1552 	.data.w	.Ldw_str_begin+909
+00000372 02b6       1553 	.data.b	182,2
+00000374 22         1554 	.data.b	34
+00000375 01         1555 	.data.b	1
+00000376 00000000*  1556 	.data.w	.Ldw_begin+296
+
+                                                                      Page 34
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+0000037a 00000000*  1557 	.data.w	SecOC_SPduTxConfirmation
+0000037e 00000000*  1558 	.data.w	__ghs_eofn_SecOC_SPduTxConfirmation
+00000382 01         1559 	.data.b	1
+00000383 5d         1560 	.data.b	93
+00000384 00         1561 	.data.b	0
+00000385 04         1562 	.data.b	4
+00000386 00         1563 	.data.b	0
+00000387 7c         1564 	.data.b	124
+00000388 01         1565 	.data.b	1
+00000389 00         1566 	.data.b	0
+0000038a 00         1567 	.data.b	0
+0000038b 01         1568 	.data.b	1
+0000038c 01         1569 	.data.b	1
+0000038d 00         1570 	.data.b	0
+0000038e 01         1571 	.data.b	1
+                    1572 
+                    1573 	.section	.debug_frame		;off: 240
+000000f0 00000014   1574 	.data.b	20,0,0,0
+000000f4 00000000*  1575 	.data.w	.Ldw_frame_begin
+000000f8 00000000*  1576 	.data.w	SecOC_SPduTxConfirmation
+000000fc 00000006   1577 	.data.w	__ghs_eofn_SecOC_SPduTxConfirmation-SecOC_SPduTxConfirmation
+00000100 01         1578 	.data.b	1
+00000101 00000000*  1579 	.data.w	.LDW42
+00000105 00         1580 	.data.b	0
+00000106 00         1581 	.data.b	0
+00000107 00         1582 	.data.b	0
+                    1583 	.section	.debug_line		;off: 1207
+000004b7 020500     1584 	.data.b	0,5,2
+000004ba 00000000*  1585 	.data.w	SecOC_SPduTxConfirmation
+000004be 06         1586 	.data.b	6
+000004bf 03         1587 	.data.b	3
+000004c0 02bd       1588 	.data.b	189,2
+000004c2 02         1589 	.data.b	2
+000004c3 00         1590 	.data.b	0
+000004c4 01         1591 	.data.b	1
+000004c5 03         1592 	.data.b	3
+000004c6 04         1593 	.data.b	4
+000004c7 02         1594 	.data.b	2
+000004c8 04         1595 	.data.b	4
+000004c9 01         1596 	.data.b	1
+000004ca 02         1597 	.data.b	2
+000004cb 02         1598 	.data.b	2
+000004cc 010100     1599 	.data.b	0,1,1
+                    1600 	.section	.debug_info		;off: 911
+0000038f 16         1601 	.data.b	22
+                    1602 	.section	.debug_str		;off: 934
+000003a6 4f636553   1603 	.data.b	83,101,99,79,67,70,114,101,115,104,110,101,115,115,86,97,108,117,101,73,68,0
+000003aa 65724643 
+000003ae 656e6873 
+000003b2 61567373 
+000003b6 4965756c 
+000003ba 0044 
+                    1604 	.section	.debug_info		;off: 912
+00000390 00000000*  1605 	.data.w	.Ldw_str_begin+934
+00000394 02b6       1606 	.data.b	182,2
+00000396 42         1607 	.data.b	66
+00000397 01         1608 	.data.b	1
+00000398 00000000*  1609 	.data.w	.Ldw_begin+270
+0000039c 00         1610 	.data.b	0
+0000039d 00000000*  1611 	.data.w	.Ldw_loc_begin+678
+                    1612 	.section	.debug_loc		;off: 678
+
+                                                                      Page 35
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+000002a6 ffffffff   1613 	.data.w	0xffffffff
+000002aa 00000000*  1614 	.data.w	SecOC_SPduTxConfirmation
+000002ae 00000000   1615 	.data.w	.LDW32-SecOC_SPduTxConfirmation
+000002b2 00000004   1616 	.data.w	.LDW42-SecOC_SPduTxConfirmation
+000002b6 0001       1617 	.data.b	1,0
+000002b8 50         1618 	.data.b	80
+000002b9 00000000   1619 	.data.w	0x0
+000002bd 00000000   1620 	.data.w	0x0
+                    1621 
+                    1622 	.section	.debug_info		;off: 929
+000003a1 22         1623 	.data.b	34
+000003a2 00000000*  1624 	.data.w	.LDW32
+000003a6 00000000*  1625 	.data.w	.LDW42
+                    1626 
+000003aa 00         1627 	.data.b	0
+                    1628 
+000003ab 00         1629 	.data.b	0
+                    1630 
+000003ac 00         1631 	.data.b	0
+                    1632 
+                    1633 	.section	.debug_macinfo		;off: 0
+00000000 01         1634 	.data.b	1
+00000001 00         1635 	.data.b	0
+00000002 68675f5f   1636 	.data.b	95,95,103,104,115,95,95,32,49,0
+00000006 205f5f73 
+0000000a 0031 
+0000000c 03         1637 	.data.b	3
+0000000d 00         1638 	.data.b	0
+0000000e 01         1639 	.data.b	1
+0000000f 03         1640 	.data.b	3
+00000010 1c         1641 	.data.b	28
+00000011 02         1642 	.data.b	2
+00000012 03         1643 	.data.b	3
+00000013 1d         1644 	.data.b	29
+00000014 03         1645 	.data.b	3
+00000015 03         1646 	.data.b	3
+00000016 2a         1647 	.data.b	42
+00000017 04         1648 	.data.b	4
+00000018 03         1649 	.data.b	3
+00000019 1b         1650 	.data.b	27
+0000001a 05         1651 	.data.b	5
+0000001b 01         1652 	.data.b	1
+0000001c 70         1653 	.data.b	112
+0000001d 49474542   1654 	.data.b	66,69,71,73,78,95,67,95,68,69,67,76,83,32,0
+00000021 5f435f4e 
+00000025 4c434544 
+00000029 002053 
+0000002c 01         1655 	.data.b	1
+0000002d 71         1656 	.data.b	113
+0000002e 5f444e45   1657 	.data.b	69,78,68,95,67,95,68,69,67,76,83,32,0
+00000032 45445f43 
+00000036 20534c43 
+0000003a 00 
+0000003b 04         1658 	.data.b	4
+0000003c 03         1659 	.data.b	3
+0000003d 1c         1660 	.data.b	28
+0000003e 06         1661 	.data.b	6
+0000003f 04         1662 	.data.b	4
+00000040 01         1663 	.data.b	1
+00000041 44         1664 	.data.b	68
+00000042 4f495f5f   1665 	.data.b	95,95,73,79,32,118,111,108,97,116,105,108,101,0
+
+                                                                      Page 36
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000046 6c6f7620 
+0000004a 6c697461 
+0000004e 0065 
+00000050 01         1666 	.data.b	1
+00000051 6e         1667 	.data.b	110
+00000052 434e5546   1668 	.data.b	70,85,78,67,40,114,101,116,116,121,112,101,44,109,101,109,99,108,97,115,115,41,32,114,101,116,116,121,112,101,0
+00000056 74657228 
+0000005a 65707974 
+0000005e 6d656d2c 
+00000062 73616c63 
+00000066 72202973 
+0000006a 79747465 
+0000006e 006570 
+00000071 01         1669 	.data.b	1
+00000072 0180       1670 	.data.b	128,1
+00000074 41563250   1671 	.data.b	80,50,86,65,82,40,112,116,114,116,121,112,101,44,109,101,109,99,108,97,115,115,44,112,116,114,99,108,97,115,115,41,32,112,116,114,116,121,112,101,32,42,0
+00000078 74702852 
+0000007c 70797472 
+00000080 656d2c65 
+00000084 616c636d 
+00000088 702c7373 
+0000008c 6c637274 
+00000090 29737361 
+00000094 72747020 
+00000098 65707974 
+0000009c 002a20 
+0000009f 01         1672 	.data.b	1
+000000a0 018c       1673 	.data.b	140,1
+000000a2 4f433250   1674 	.data.b	80,50,67,79,78,83,84,40,112,116,114,116,121,112,101,44,109,101,109,99,108,97,115,115,44,112,116,114,99,108,97,115,115,41,32,99,111,110,115,116,32,112,116,114,116,121,112,101,32,42,0
+000000a6 2854534e 
+000000aa 74727470 
+000000ae 2c657079 
+000000b2 636d656d 
+000000b6 7373616c 
+000000ba 7274702c 
+000000be 73616c63 
+000000c2 63202973 
+000000c6 74736e6f 
+000000ca 72747020 
+000000ce 65707974 
+000000d2 002a20 
+000000d5 01         1675 	.data.b	1
+000000d6 01b8       1676 	.data.b	184,1
+000000d8 534e4f43   1677 	.data.b	67,79,78,83,84,40,116,121,112,101,44,109,101,109,99,108,97,115,115,41,32,99,111,110,115,116,32,116,121,112,101,0
+000000dc 79742854 
+000000e0 6d2c6570 
+000000e4 6c636d65 
+000000e8 29737361 
+000000ec 6e6f6320 
+000000f0 74207473 
+000000f4 00657079 
+000000f8 04         1678 	.data.b	4
+000000f9 01         1679 	.data.b	1
+000000fa 53         1680 	.data.b	83
+000000fb 5f555043   1681 	.data.b	67,80,85,95,84,89,80,69,95,51,50,32,51,50,0
+000000ff 45505954 
+00000103 2032335f 
+00000107 003233 
+0000010a 01         1682 	.data.b	1
+0000010b 59         1683 	.data.b	89
+0000010c 5f555043   1684 	.data.b	67,80,85,95,84,89,80,69,95,54,52,32,54,52,0
+
+                                                                      Page 37
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000110 45505954 
+00000114 2034365f 
+00000118 003436 
+0000011b 01         1685 	.data.b	1
+0000011c 77         1686 	.data.b	119
+0000011d 5f555043   1687 	.data.b	67,80,85,95,84,89,80,69,32,40,67,80,85,95,84,89,80,69,95,51,50,41,0
+00000121 45505954 
+00000125 50432820 
+00000129 59545f55 
+0000012d 335f4550 
+00000131 002932 
+00000134 04         1688 	.data.b	4
+00000135 01         1689 	.data.b	1
+00000136 38         1690 	.data.b	56
+00000137 5f445453   1691 	.data.b	83,84,68,95,79,78,32,40,49,41,0
+0000013b 28204e4f 
+0000013f 002931 
+00000142 01         1692 	.data.b	1
+00000143 39         1693 	.data.b	57
+00000144 5f445453   1694 	.data.b	83,84,68,95,79,70,70,32,40,48,41,0
+00000148 2046464f 
+0000014c 00293028 
+00000150 01         1695 	.data.b	1
+00000151 46         1696 	.data.b	70
+00000152 4b4f5f45   1697 	.data.b	69,95,79,75,32,40,40,83,116,100,95,82,101,116,117,114,110,84,121,112,101,41,48,41,0
+00000156 53282820 
+0000015a 525f6474 
+0000015e 72757465 
+00000162 7079546e 
+00000166 29302965 
+0000016a 00 
+0000016b 04         1698 	.data.b	4
+0000016c 03         1699 	.data.b	3
+0000016d 1d         1700 	.data.b	29
+0000016e 07         1701 	.data.b	7
+0000016f 01         1702 	.data.b	1
+00000170 0181       1703 	.data.b	129,1
+00000172 4f434553   1704 	.data.b	83,69,67,79,67,95,72,32,0
+00000176 20485f43 
+0000017a 00 
+0000017b 03         1705 	.data.b	3
+0000017c 0183       1706 	.data.b	131,1
+0000017e 08         1707 	.data.b	8
+0000017f 03         1708 	.data.b	3
+00000180 27         1709 	.data.b	39
+00000181 09         1710 	.data.b	9
+00000182 03         1711 	.data.b	3
+00000183 09         1712 	.data.b	9
+00000184 0a         1713 	.data.b	10
+00000185 04         1714 	.data.b	4
+00000186 04         1715 	.data.b	4
+00000187 03         1716 	.data.b	3
+00000188 28         1717 	.data.b	40
+00000189 0b         1718 	.data.b	11
+0000018a 03         1719 	.data.b	3
+0000018b 24         1720 	.data.b	36
+0000018c 0c         1721 	.data.b	12
+0000018d 01         1722 	.data.b	1
+0000018e 1c         1723 	.data.b	28
+0000018f 4f434553   1724 	.data.b	83,69,67,79,67,95,68,69,70,65,85,76,84,95,65,85,84,72,69,78,84,73,67,65,84,73,79,78,95,73,78,70,79,82,77,65,84,73,79,78,95,80,65,84,84,69,82,78,32,48,120,48,0
+00000193 45445f43 
+
+                                                                      Page 38
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000197 4c554146 
+0000019b 55415f54 
+0000019f 4e454854 
+000001a3 41434954 
+000001a7 4e4f4954 
+000001ab 464e495f 
+000001af 414d524f 
+000001b3 4e4f4954 
+000001b7 5441505f 
+000001bb 4e524554 
+000001bf 30783020 
+000001c3 00 
+000001c4 01         1725 	.data.b	1
+000001c5 29         1726 	.data.b	41
+000001c6 4f434553   1727 	.data.b	83,69,67,79,67,95,81,85,69,82,89,95,70,82,69,83,72,78,69,83,83,95,86,65,76,85,69,32,83,69,67,79,67,95,67,70,85,78,67,0
+000001ca 55515f43 
+000001ce 5f595245 
+000001d2 53455246 
+000001d6 53454e48 
+000001da 41565f53 
+000001de 2045554c 
+000001e2 4f434553 
+000001e6 46435f43 
+000001ea 00434e55 
+000001ee 01         1728 	.data.b	1
+000001ef 62         1729 	.data.b	98
+000001f0 4f434553   1730 	.data.b	83,69,67,79,67,95,77,65,88,95,70,82,69,83,72,78,69,83,83,95,83,73,90,69,32,50,117,0
+000001f4 414d5f43 
+000001f8 52465f58 
+000001fc 4e485345 
+00000200 5f535345 
+00000204 455a4953 
+00000208 00753220 
+0000020c 04         1731 	.data.b	4
+0000020d 04         1732 	.data.b	4
+0000020e 01         1733 	.data.b	1
+0000020f 35         1734 	.data.b	53
+00000210 4f434553   1735 	.data.b	83,69,67,79,67,95,67,70,85,78,67,32,48,120,48,48,117,0
+00000214 46435f43 
+00000218 20434e55 
+0000021c 30307830 
+00000220 0075 
+00000222 04         1736 	.data.b	4
+00000223 03         1737 	.data.b	3
+00000224 0185       1738 	.data.b	133,1
+00000226 0d         1739 	.data.b	13
+00000227 03         1740 	.data.b	3
+00000228 27         1741 	.data.b	39
+00000229 0e         1742 	.data.b	14
+0000022a 03         1743 	.data.b	3
+0000022b 2a         1744 	.data.b	42
+0000022c 0f         1745 	.data.b	15
+0000022d 03         1746 	.data.b	3
+0000022e 1f         1747 	.data.b	31
+0000022f 10         1748 	.data.b	16
+00000230 03         1749 	.data.b	3
+00000231 24         1750 	.data.b	36
+00000232 11         1751 	.data.b	17
+00000233 03         1752 	.data.b	3
+00000234 028f       1753 	.data.b	143,2
+00000236 12         1754 	.data.b	18
+
+                                                                      Page 39
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000237 01         1755 	.data.b	1
+00000238 5b         1756 	.data.b	91
+00000239 5f575342   1757 	.data.b	66,83,87,95,78,79,84,95,85,83,69,68,95,83,84,68,76,73,66,32,83,84,68,95,79,78,0
+0000023d 5f544f4e 
+00000241 44455355 
+00000245 4454535f 
+00000249 2042494c 
+0000024d 5f445453 
+00000251 004e4f 
+00000254 01         1758 	.data.b	1
+00000255 61         1759 	.data.b	97
+00000256 5f575342   1760 	.data.b	66,83,87,95,73,76,73,66,95,80,65,82,65,95,85,83,69,68,95,82,69,83,84,82,73,67,84,32,83,84,68,95,79,70,70,0
+0000025a 42494c49 
+0000025e 5241505f 
+00000262 53555f41 
+00000266 525f4445 
+0000026a 52545345 
+0000026e 20544349 
+00000272 5f445453 
+00000276 0046464f 
+0000027a 01         1761 	.data.b	1
+0000027b 67         1762 	.data.b	103
+0000027c 42494c49   1763 	.data.b	73,76,73,66,95,82,69,83,84,82,73,67,84,32,0
+00000280 5345525f 
+00000284 43495254 
+00000288 002054 
+0000028b 01         1764 	.data.b	1
+0000028c 6b         1765 	.data.b	107
+0000028d 484d454d   1766 	.data.b	77,69,77,72,69,65,80,95,83,84,65,84,73,83,84,73,67,32,83,84,68,95,79,78,0
+00000291 5f504145 
+00000295 54415453 
+00000299 49545349 
+0000029d 54532043 
+000002a1 4e4f5f44 
+000002a5 00 
+000002a6 04         1767 	.data.b	4
+000002a7 03         1768 	.data.b	3
+000002a8 0290       1769 	.data.b	144,2
+000002aa 13         1770 	.data.b	19
+000002ab 04         1771 	.data.b	4
+000002ac 04         1772 	.data.b	4
+000002ad 03         1773 	.data.b	3
+000002ae 25         1774 	.data.b	37
+000002af 14         1775 	.data.b	20
+000002b0 01         1776 	.data.b	1
+000002b1 32         1777 	.data.b	50
+000002b2 4d484353   1778 	.data.b	83,67,72,77,95,67,83,95,80,65,82,65,77,69,84,69,82,95,78,85,77,95,77,65,88,32,49,54,85,0
+000002b6 5f53435f 
+000002ba 41524150 
+000002be 4554454d 
+000002c2 554e5f52 
+000002c6 414d5f4d 
+000002ca 36312058 
+000002ce 0055 
+000002d0 04         1779 	.data.b	4
+000002d1 04         1780 	.data.b	4
+000002d2 04         1781 	.data.b	4
+000002d3 04         1782 	.data.b	4
+000002d4 04         1783 	.data.b	4
+000002d5 03         1784 	.data.b	3
+000002d6 0188       1785 	.data.b	136,1
+
+                                                                      Page 40
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+000002d8 15         1786 	.data.b	21
+000002d9 03         1787 	.data.b	3
+000002da 26         1788 	.data.b	38
+000002db 16         1789 	.data.b	22
+000002dc 04         1790 	.data.b	4
+000002dd 04         1791 	.data.b	4
+000002de 03         1792 	.data.b	3
+000002df 018a       1793 	.data.b	138,1
+000002e1 17         1794 	.data.b	23
+000002e2 03         1795 	.data.b	3
+000002e3 1c         1796 	.data.b	28
+000002e4 07         1797 	.data.b	7
+000002e5 04         1798 	.data.b	4
+000002e6 04         1799 	.data.b	4
+000002e7 04         1800 	.data.b	4
+000002e8 01         1801 	.data.b	1
+000002e9 43         1802 	.data.b	67
+000002ea 4f434553   1803 	.data.b	83,69,67,79,67,95,83,84,65,82,84,95,83,69,67,95,67,65,76,76,79,85,84,95,67,79,68,69,32,0
+000002ee 54535f43 
+000002f2 5f545241 
+000002f6 5f434553 
+000002fa 4c4c4143 
+000002fe 5f54554f 
+00000302 45444f43 
+00000306 0020 
+00000308 03         1804 	.data.b	3
+00000309 44         1805 	.data.b	68
+0000030a 18         1806 	.data.b	24
+0000030b 01         1807 	.data.b	1
+0000030c 25         1808 	.data.b	37
+0000030d 4d4d454d   1809 	.data.b	77,69,77,77,65,80,95,69,82,82,79,82,32,0
+00000311 455f5041 
+00000315 524f5252 
+00000319 0020 
+0000031b 01         1810 	.data.b	1
+0000031c 30         1811 	.data.b	48
+0000031d 4d4d454d   1812 	.data.b	77,69,77,77,65,80,95,69,82,82,79,82,95,83,69,67,95,78,79,95,77,65,84,67,72,32,0
+00000321 455f5041 
+00000325 524f5252 
+00000329 4345535f 
+0000032d 5f4f4e5f 
+00000331 4354414d 
+00000335 002048 
+00000338 01         1813 	.data.b	1
+00000339 34         1814 	.data.b	52
+0000033a 4f434553   1815 	.data.b	83,69,67,79,67,95,83,84,65,82,84,95,83,69,67,95,67,65,76,76,79,85,84,95,67,79,68,69,95,78,79,95,77,65,84,67,72,32,0
+0000033e 54535f43 
+00000342 5f545241 
+00000346 5f434553 
+0000034a 4c4c4143 
+0000034e 5f54554f 
+00000352 45444f43 
+00000356 5f4f4e5f 
+0000035a 4354414d 
+0000035e 002048 
+00000361 01         1816 	.data.b	1
+00000362 35         1817 	.data.b	53
+00000363 52415453   1818 	.data.b	83,84,65,82,84,95,83,69,67,95,67,65,76,76,79,85,84,95,67,79,68,69,32,0
+00000367 45535f54 
+0000036b 41435f43 
+0000036f 554f4c4c 
+
+                                                                      Page 41
+                                                              z_Build_YJC501X-BASIC\output\SecOC_Callout.s
+00000373 4f435f54 
+00000377 00204544 
+0000037b 03         1819 	.data.b	3
+0000037c 03de       1820 	.data.b	222,3
+0000037e 19         1821 	.data.b	25
+0000037f 04         1822 	.data.b	4
+00000380 04         1823 	.data.b	4
+00000381 01         1824 	.data.b	1
+00000382 02cc       1825 	.data.b	204,2
+00000384 4f434553   1826 	.data.b	83,69,67,79,67,95,83,84,79,80,95,83,69,67,95,67,65,76,76,79,85,84,95,67,79,68,69,32,0
+00000388 54535f43 
+0000038c 535f504f 
+00000390 435f4345 
+00000394 4f4c4c41 
+00000398 435f5455 
+0000039c 2045444f 
+000003a0 00 
+000003a1 03         1827 	.data.b	3
+000003a2 02cd       1828 	.data.b	205,2
+000003a4 18         1829 	.data.b	24
+000003a5 01         1830 	.data.b	1
+000003a6 25         1831 	.data.b	37
+000003a7 4d4d454d   1832 	.data.b	77,69,77,77,65,80,95,69,82,82,79,82,32,0
+000003ab 455f5041 
+000003af 524f5252 
+000003b3 0020 
+000003b5 01         1833 	.data.b	1
+000003b6 42         1834 	.data.b	66
+000003b7 504f5453   1835 	.data.b	83,84,79,80,95,83,69,67,95,67,65,76,76,79,85,84,95,67,79,68,69,32,0
+000003bb 4345535f 
+000003bf 4c41435f 
+000003c3 54554f4c 
+000003c7 444f435f 
+000003cb 002045 
+000003ce 03         1836 	.data.b	3
+000003cf 03de       1837 	.data.b	222,3
+000003d1 19         1838 	.data.b	25
+000003d2 04         1839 	.data.b	4
+000003d3 04         1840 	.data.b	4
+000003d4 04         1841 	.data.b	4
+000003d5 00         1842 	.data.b	0
+                    1843 	.section	.debug_abbrev		;off: 157
+0000009d 00         1844 	.data.b	0

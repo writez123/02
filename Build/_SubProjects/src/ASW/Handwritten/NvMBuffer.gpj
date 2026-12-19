@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\src\ASW\Handwritten\NvMBuffer\NvM_Buff.c
+..\..\..\..\..\src\ASW\Handwritten\NvMBuffer\NvM_Distribute.c

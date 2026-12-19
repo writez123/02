@@ -1,0 +1,5 @@
+#!gbuild
+[Subproject]
+Libraries\Crc.gpj
+Libraries\E2E.gpj
+Libraries\IStd.gpj

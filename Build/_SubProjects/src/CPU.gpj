@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+..\..\..\src\CPU\main.c
+CPU\Startup.gpj

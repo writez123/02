@@ -1,0 +1,141 @@
+/**
+ * COPYRIGHT
+ * ---------------------------------------------------------------------------------------------------------------------
+ * Copyright (c) iSOFT INFRASTRUCTURE SOFTWARE CO., LTD. This software is proprietary to
+ * iSOFT INFRASTRUCTURE SOFTWARE CO., LTD., and all rights are reserved by iSOFT INFRASTRUCTURE SOFTWARE CO., LTD.
+ * Without the express written permission of the company, no organization or individual may copy, install, trial,
+ * distribute, or reverse engineer this software. For terms of use and further details, please refer to the End User
+ * License Agreement (EULA) or contact us business@i-soft.com.cn for more assistance.
+ *
+ * This file contains code from iSoft, which is licensed under the LGPL-2.1. However, due to a special exception,
+ * you are not required to comply with the provisions of section 6a of LGPL-2.1. Specifically, you may distribute
+ * your software, including this file, under terms of your choice, including proprietary licenses, without needing to
+ * provide the source code or object code as specified in section 6a. For more details, please refer to the project's
+ * LICENSE and EXCEPTION files and the specific exception statement.
+ * ---------------------------------------------------------------------------------------------------------------------
+ * FILE DESCRIPTION
+ * ---------------------------------------------------------------------------------------------------------------------
+ * @MCU               : FC7240F2MDS
+ * @file              : Rte_WdgM.c
+ * @license           : 
+ * @licenseExpiryDate : 
+ * @date              : 2026-10-26 17:52:13
+ * @customer          : iSoft
+ * @description       : RTE implementation for WdgM
+ * @toolVersion       : 2.2.0.3
+ **********************************************************************************************************************/
+ 
+/* PRQA S 0791, 0779, 0787, 1710, 1712 EOF */ /* VL_Rte_SimilarIdentifier */
+/* PRQA S 1505, 1503, 3219, 1514 EOF */ /* VL_QAC_NoUsedApi */
+/* PRQA S 3218 EOF */ /* VL_Rte_GlobalVarUsed */
+/* PRQA S 2992, 2996 EOF */ /* VL_Rte_AlwaysFalse */
+/* PRQA S 2872 EOF */ /* VL_Rte_DeadLoop */
+/* PRQA S 1510 EOF */ /* VL_Rte_Redeclaration */
+/* PRQA S 1294, 4304 EOF */ /* VL_Rte_VarInitTypeDiff */
+#define RTE_CORE
+#include "Rte.h"
+#include "Rte_WdgM.h"
+#include "Rte_CpApStateMachine.h"
+#include "NvM.h"
+#include "Rte_Cbk.h"
+#include "Ioc.h"
+
+/*******************************************************************************
+**                      External Function                                     **
+*******************************************************************************/
+
+
+/*******************************************************************************
+**                      External Variable                                     **
+*******************************************************************************/
+extern Rte_StateType Rte_State;
+
+
+
+
+
+/*******************************************************************************
+**                      Private Function Declarations                         **
+*******************************************************************************/
+
+
+
+
+/*******************************************************************************
+**                      Global Variable Definitions                          **
+*******************************************************************************/
+
+
+
+
+/*******************************************************************************
+**                      Private Variable Definitions                          **
+*******************************************************************************/
+
+
+
+
+
+
+
+
+
+
+
+/*******************************************************************************
+**                      Global Function Definitions                          **
+*******************************************************************************/
+/* RTE-Component Interface */
+
+
+
+/* Mode-Switch */
+#define RTE_WdgM_START_SEC_CODE_DEFAULT
+#include "Rte_MemMap.h" 
+Std_ReturnType SchM_Switch_globalmode_currentMode_WdgM(WdgM_ModeType mode)
+{
+    Std_ReturnType rtn = RTE_E_OK;
+    (void)mode;
+
+ 
+    return rtn;
+}
+#define RTE_WdgM_STOP_SEC_CODE_DEFAULT
+#include "Rte_MemMap.h"
+
+#define RTE_WdgM_START_SEC_CODE_DEFAULT
+#include "Rte_MemMap.h" 
+Std_ReturnType SchM_Switch_mode_WdgMSupervisedEntity_Pmic_currentMode_WdgM(WdgM_ModeType mode)
+{
+    Std_ReturnType rtn = RTE_E_OK;
+    (void)mode;
+
+ 
+    return rtn;
+}
+#define RTE_WdgM_STOP_SEC_CODE_DEFAULT
+#include "Rte_MemMap.h"
+
+
+
+
+
+
+
+
+
+
+/*******************************************************************************
+**                      Private Function Definitions                          **
+*******************************************************************************/
+
+
+
+/*******************************************************************************
+**                      Global Variable Definitions                          **
+*******************************************************************************/
+
+/*******************************************************************************
+**                      Transformer logic Definitions                         **
+*******************************************************************************/
+

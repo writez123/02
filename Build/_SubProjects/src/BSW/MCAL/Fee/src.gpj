@@ -1,0 +1,9 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\Fee\src\Fee.c
+..\..\..\..\..\..\src\BSW\MCAL\Fee\src\Fee_ChunkSwitch.c
+..\..\..\..\..\..\src\BSW\MCAL\Fee\src\Fee_Extra.c
+..\..\..\..\..\..\src\BSW\MCAL\Fee\src\Fee_Initialization.c
+..\..\..\..\..\..\src\BSW\MCAL\Fee\src\Fee_Internal.c
+..\..\..\..\..\..\src\BSW\MCAL\Fee\src\Fee_Reserve.c
+..\..\..\..\..\..\src\BSW\MCAL\Fee\src\Fee_RestoreJob.c

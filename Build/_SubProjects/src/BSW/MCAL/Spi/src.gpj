@@ -1,0 +1,5 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\Spi\src\Spi.c
+..\..\..\..\..\..\src\BSW\MCAL\Spi\src\Spi_FCSpi.c
+..\..\..\..\..\..\src\BSW\MCAL\Spi\src\Spi_FCSpi_Irq.c

@@ -1,0 +1,6 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\Pwm\src\Pwm.c
+..\..\..\..\..\..\src\BSW\MCAL\Pwm\src\Pwm_Eftu_Tom.c
+..\..\..\..\..\..\src\BSW\MCAL\Pwm\src\Pwm_Ftu.c
+..\..\..\..\..\..\src\BSW\MCAL\Pwm\src\Pwm_Hw.c

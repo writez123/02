@@ -1,0 +1,5 @@
+#!gbuild
+[Subproject]
+RTOS\Extend.gpj
+RTOS\Kernel.gpj
+RTOS\Portable.gpj

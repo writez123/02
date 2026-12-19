@@ -1,0 +1,8 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\src\BSW\SystemServices\Dem\Dem.c
+..\..\..\..\..\src\BSW\SystemServices\Dem\Dem_Dcm.c
+..\..\..\..\..\src\BSW\SystemServices\Dem\Dem_Ext.c
+..\..\..\..\..\src\BSW\SystemServices\Dem\Dem_J1939.c
+..\..\..\..\..\src\BSW\SystemServices\Dem\Dem_OBD.c
+..\..\..\..\..\src\BSW\SystemServices\Dem\Dem_SubExt.c

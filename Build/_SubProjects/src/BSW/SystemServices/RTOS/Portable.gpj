@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+Portable\Mcu.gpj
+Portable\Processor.gpj

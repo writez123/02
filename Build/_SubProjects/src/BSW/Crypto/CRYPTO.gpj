@@ -1,0 +1,10 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\src\BSW\Crypto\CRYPTO\Crypto_internal.c
+..\..\..\..\..\src\BSW\Crypto\CRYPTO\Crypto_ISoft.c
+CRYPTO\AES.gpj
+CRYPTO\dh.gpj
+CRYPTO\Hash.gpj
+CRYPTO\MAC.gpj
+CRYPTO\RandomGen.gpj
+CRYPTO\RSA.gpj

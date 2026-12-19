@@ -1,0 +1,10 @@
+#!gbuild
+[Subproject]
+Cdd\Fvm.gpj
+Cdd\Icu.gpj
+Cdd\Init.gpj
+Cdd\IoHwAb.gpj
+Cdd\Pmic.gpj
+Cdd\PreDriver.gpj
+Cdd\Sent.gpj
+Cdd\WdgInterface.gpj

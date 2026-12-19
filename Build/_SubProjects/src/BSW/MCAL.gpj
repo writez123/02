@@ -1,0 +1,16 @@
+#!gbuild
+[Subproject]
+MCAL\Adc.gpj
+MCAL\Can.gpj
+MCAL\Common.gpj
+MCAL\Dio.gpj
+MCAL\Fee.gpj
+MCAL\Fls.gpj
+MCAL\Gpt.gpj
+MCAL\Icu.gpj
+MCAL\Mcu.gpj
+MCAL\Port.gpj
+MCAL\Pwm.gpj
+MCAL\Rte.gpj
+MCAL\Spi.gpj
+MCAL\TrgSel.gpj

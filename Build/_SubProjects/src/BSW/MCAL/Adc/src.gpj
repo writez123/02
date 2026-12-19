@@ -1,0 +1,11 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\Adc\src\Adc.c
+..\..\..\..\..\..\src\BSW\MCAL\Adc\src\Adc_Hal.c
+..\..\..\..\..\..\src\BSW\MCAL\Adc\src\Adc_Ipw.c
+..\..\..\..\..\..\src\BSW\MCAL\Adc\src\Adc_Ptimer.c
+..\..\..\..\..\..\src\BSW\MCAL\Adc\src\Adc_Ptimer_Irq.c
+..\..\..\..\..\..\src\BSW\MCAL\Adc\src\Adc_SarAdc.c
+..\..\..\..\..\..\src\BSW\MCAL\Adc\src\Adc_SarAdc_Irq.c
+..\..\..\..\..\..\src\BSW\MCAL\Adc\src\Adc_Tmu.c
+..\..\..\..\..\..\src\BSW\MCAL\Adc\src\Adc_Tmu_Irq.c

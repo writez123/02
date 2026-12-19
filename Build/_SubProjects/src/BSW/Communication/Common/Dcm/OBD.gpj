@@ -1,0 +1,12 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\OBD\Dcm_OBD0x01.c
+..\..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\OBD\Dcm_OBD0x02.c
+..\..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\OBD\Dcm_OBD0x03.c
+..\..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\OBD\Dcm_OBD0x04.c
+..\..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\OBD\Dcm_OBD0x05.c
+..\..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\OBD\Dcm_OBD0x06.c
+..\..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\OBD\Dcm_OBD0x07.c
+..\..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\OBD\Dcm_OBD0x08.c
+..\..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\OBD\Dcm_OBD0x09.c
+..\..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\OBD\Dcm_OBD0x0A.c

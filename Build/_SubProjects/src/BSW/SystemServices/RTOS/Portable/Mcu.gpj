@@ -1,0 +1,3 @@
+#!gbuild
+[Subproject]
+Mcu\FC7240Fxx.gpj

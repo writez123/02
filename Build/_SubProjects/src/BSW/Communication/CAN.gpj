@@ -1,0 +1,10 @@
+#!gbuild
+[Subproject]
+CAN\CanIf.gpj
+CAN\CanNm.gpj
+CAN\CanSM.gpj
+CAN\CanTp.gpj
+CAN\CanTSyn.gpj
+CAN\J1939Dcm.gpj
+CAN\J1939Nm.gpj
+CAN\J1939Tp.gpj

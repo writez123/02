@@ -1,0 +1,12 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\Gpt\src\Gpt.c
+..\..\..\..\..\..\src\BSW\MCAL\Gpt\src\Gpt_Aontimer.c
+..\..\..\..\..\..\src\BSW\MCAL\Gpt\src\Gpt_EftuTom.c
+..\..\..\..\..\..\src\BSW\MCAL\Gpt\src\Gpt_Fcpit.c
+..\..\..\..\..\..\src\BSW\MCAL\Gpt\src\Gpt_Ftu.c
+..\..\..\..\..\..\src\BSW\MCAL\Gpt\src\Gpt_Hw.c
+..\..\..\..\..\..\src\BSW\MCAL\Gpt\src\Gpt_Ptimer.c
+..\..\..\..\..\..\src\BSW\MCAL\Gpt\src\Gpt_Rtc.c
+..\..\..\..\..\..\src\BSW\MCAL\Gpt\src\Gpt_Tpu.c
+..\..\..\..\..\..\src\BSW\MCAL\Gpt\src\Gpt_Tstmp.c

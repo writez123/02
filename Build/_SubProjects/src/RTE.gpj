@@ -1,0 +1,5 @@
+#!gbuild
+[Subproject]
+RTE\APP.gpj
+RTE\Rte.gpj
+RTE\StaticCode.gpj

@@ -1,0 +1,11 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\Communication\Common\Xcp\Xcp.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Xcp\Xcp_Cal.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Xcp\Xcp_Daq.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Xcp\Xcp_Interface.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Xcp\Xcp_Pgm.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Xcp\Xcp_Ram.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Xcp\Xcp_Std.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Xcp\XcpOnCan.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Xcp\XcpOnEth.c

@@ -1,0 +1,9 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\Dcm.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\Dcm_Ext.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\DcmDsd.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\DcmDsl.c
+..\..\..\..\..\..\src\BSW\Communication\Common\Dcm\DcmDsp.c
+Dcm\OBD.gpj
+Dcm\UDS.gpj

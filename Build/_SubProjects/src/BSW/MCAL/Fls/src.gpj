@@ -1,0 +1,5 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\Fls\src\Fls.c
+..\..\..\..\..\..\src\BSW\MCAL\Fls\src\Fls_Flash.c
+..\..\..\..\..\..\src\BSW\MCAL\Fls\src\Fls_Hal.c

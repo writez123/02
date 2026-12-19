@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\src\Os_Mcu_Core.c
+..\..\..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\src\Os_Mcu_Timer.c

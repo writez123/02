@@ -1,0 +1,8 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\Common\src\Aontimer_Common.c
+..\..\..\..\..\..\src\BSW\MCAL\Common\src\Ftu_Common.c
+..\..\..\..\..\..\src\BSW\MCAL\Common\src\IRQRouter.c
+..\..\..\..\..\..\src\BSW\MCAL\Common\src\Port_Common.c
+..\..\..\..\..\..\src\BSW\MCAL\Common\src\SpinLock.c
+..\..\..\..\..\..\src\BSW\MCAL\Common\src\Tpu_Common.c

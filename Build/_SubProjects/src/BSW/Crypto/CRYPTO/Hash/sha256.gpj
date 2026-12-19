@@ -1,0 +1,3 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\..\src\BSW\Crypto\CRYPTO\Hash\sha256\sha256.c

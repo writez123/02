@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\src\BSW\Memory\NvM\NvM.c
+..\..\..\..\..\src\BSW\Memory\NvM\NvM_Inter.c

@@ -1,0 +1,5 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\Communication\CAN\J1939Tp\J1939Tp.c
+..\..\..\..\..\..\src\BSW\Communication\CAN\J1939Tp\J1939Tp_Rx.c
+..\..\..\..\..\..\src\BSW\Communication\CAN\J1939Tp\J1939Tp_Tx.c

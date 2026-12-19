@@ -1,0 +1,8 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\src\Os_Arch_Extend.c
+..\..\..\..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\src\Os_Arch_Irq.c
+..\..\..\..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\src\Os_Arch_Mpu.c
+..\..\..\..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\src\Os_Arch_Processor.c
+..\..\..\..\..\..\..\..\..\..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\src\Os_Arch_Trap.c
+src\ghs.gpj

@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\Communication\CAN\CanTp\CanTp.c
+..\..\..\..\..\..\src\BSW\Communication\CAN\CanTp\CanTp_Internal.c

@@ -1,0 +1,100 @@
+/**
+ * COPYRIGHT
+ * ---------------------------------------------------------------------------------------------------------------------
+ * Copyright (c) iSOFT INFRASTRUCTURE SOFTWARE CO., LTD. This software is proprietary to
+ * iSOFT INFRASTRUCTURE SOFTWARE CO., LTD., and all rights are reserved by iSOFT INFRASTRUCTURE SOFTWARE CO., LTD.
+ * Without the express written permission of the company, no organization or individual may copy, install, trial,
+ * distribute, or reverse engineer this software. For terms of use and further details, please refer to the End User
+ * License Agreement (EULA) or contact us business@i-soft.com.cn for more assistance.
+ *
+ * This file contains code from iSoft, which is licensed under the LGPL-2.1. However, due to a special exception,
+ * you are not required to comply with the provisions of section 6a of LGPL-2.1. Specifically, you may distribute
+ * your software, including this file, under terms of your choice, including proprietary licenses, without needing to
+ * provide the source code or object code as specified in section 6a. For more details, please refer to the project's
+ * LICENSE and EXCEPTION files and the specific exception statement.
+ * ---------------------------------------------------------------------------------------------------------------------
+ * FILE DESCRIPTION
+ * ---------------------------------------------------------------------------------------------------------------------
+ * @MCU               : FC7240F2MDS
+ * @file              : CpApTqSum.c
+ * @license           : 
+ * @licenseExpiryDate : 
+ * @date              : 2026-10-26 17:49:51
+ * @customer          : iSoft
+ * @description       : CpApTqSum implementation sample
+ * @toolVersion       : 2.2.0.3
+ **********************************************************************************************************************/
+
+
+/*******************************************************************************
+**                      Include Section                                       **
+*******************************************************************************/
+#include "Rte_CpApTqSum.h"
+/* Start of user include file section */
+/* End of user include file section */
+
+
+#define RCtApTqSum_Function_START_SEC_CODE_DEFAULT
+#include "CpApTqSum_MemMap.h"
+/*************************************************************************************************************************
+ * Runnable Entity Name: RCtApTqSum_Function
+ *------------------------------------------------------------------------------------------------------------------------
+ * Executed if at least one of the following trigger conditions occurred:
+ *   - triggered on TimingEvent every 2ms
+ *************************************************************************************************************************
+ *
+ *************************************************************************************************************************
+
+ * ======================================== SR interfaces =========================================== *
+ *  SR Read port by dataReceivePointByArguments
+ *  -------------------------------------------
+ *  Std_ReturnType Rte_Read_PpActDmpOutput_ActDmp_CompTorque_s16p10(sint16 *);
+ *  Std_ReturnType Rte_Read_PpActRetOutput_ActRet_CompTorque_s16p10(sint16 *);
+ *  Std_ReturnType Rte_Read_PpBattVoltCtrlOutput_BattVoltCtrl_AssisTorqueRedFac_u16p10(uint16 *);
+ *  Std_ReturnType Rte_Read_PpFricCompOutput_FricComp_CompTorque_s16p10(sint16 *);
+ *  Std_ReturnType Rte_Read_PpLacCalOutput_LacCal_MotorTorqueOffest_s16p10(sint16 *);
+ *  Std_ReturnType Rte_Read_PpLtcCalOutput_LtcCal_MotorTorqueOffest_s16p10(sint16 *);
+ *  Std_ReturnType Rte_Read_PpPdcOutput_Pdc_CompTorque_s16p10(sint16 *);
+ *  Std_ReturnType Rte_Read_PpPosEndCtrlOutput_PosEndCtrl_AssisTorqueRedFac_u16p10(uint16 *);
+ *  Std_ReturnType Rte_Read_PpSoftEndCtrlOutput_SoftEndCtrl_AssisTorqueRedFac_u16p10(uint16 *);
+ *  Std_ReturnType Rte_Read_PpSoftEndCtrlOutput_SoftEndCtrl_CompTorque_s16p10(sint16 *);
+ *  Std_ReturnType Rte_Read_PpStateMachineOutput_StateMachine_AppEnable_flag(boolean *);
+ *  Std_ReturnType Rte_Read_PpStateMachineOutput_StateMachine_UpDown_flag(boolean *);
+ *  Std_ReturnType Rte_Read_PpSteerCtrlOutput_SteerCtrl_AssistTorque_s16p10(sint16 *);
+ *  Std_ReturnType Rte_Read_PpSvcCalOutput_SvcCal_MotorTorqueOffest_s16p10(sint16 *);
+ *  Std_ReturnType Rte_Read_PpTempCtrlOutput_TempCtrl_AssisTorqueRedFac_u16p10(uint16 *);
+
+ *  SR Write port by dataSendPoints
+ *  -------------------------------------------
+ *  Std_ReturnType Rte_Write_PpTqSumOutput_TqSum_RequestTorqueLevel_u8p0(uint8);
+ *  Std_ReturnType Rte_Write_PpTqSumOutput_TqSum_RequestTorque_s16p10(sint16);
+ *  Std_ReturnType Rte_Write_PpTqSumOutput_TqSum_TotalTorqueRedLevel_u16p10(uint16);
+
+ * ======================================= CDATA interfaces ========================================= *
+ *  IdtTqSum_Con Rte_CData_CptTqSum_Con();
+
+*************************************************************************************************************************/
+
+void RCtApTqSum_Function(void)
+{
+
+    /* Local Data Declaration */
+
+    /*********************************************************************************************************************
+    * DO NOT REMOVE THIS COMMENT!           << Start of runnable implementation >>             DO NOT REMOVE THIS COMMENT!
+    * Start of example code                                                                     allows user customization
+    *********************************************************************************************************************/
+
+
+
+    /*********************************************************************************************************************
+    * End of example code                                                                       allows user customization
+    * DO NOT REMOVE THIS COMMENT!           << End of runnable implementation >>               DO NOT REMOVE THIS COMMENT!
+    *********************************************************************************************************************/
+
+}
+
+
+#define RCtApTqSum_Function_STOP_SEC_CODE_DEFAULT
+#include "CpApTqSum_MemMap.h"
+

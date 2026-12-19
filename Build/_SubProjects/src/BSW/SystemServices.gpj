@@ -1,0 +1,11 @@
+#!gbuild
+[Subproject]
+SystemServices\BswM.gpj
+SystemServices\ComM.gpj
+SystemServices\Dem.gpj
+SystemServices\Det.gpj
+SystemServices\EcuM.gpj
+SystemServices\RTOS.gpj
+SystemServices\StbM.gpj
+SystemServices\WdgIf.gpj
+SystemServices\WdgM.gpj

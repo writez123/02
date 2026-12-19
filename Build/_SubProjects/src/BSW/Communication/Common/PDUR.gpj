@@ -1,0 +1,6 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\Communication\Common\PDUR\PduR.c
+..\..\..\..\..\..\src\BSW\Communication\Common\PDUR\PduR_Buffer.c
+..\..\..\..\..\..\src\BSW\Communication\Common\PDUR\PduR_Internal.c
+..\..\..\..\..\..\src\BSW\Communication\Common\PDUR\PduR_Route.c

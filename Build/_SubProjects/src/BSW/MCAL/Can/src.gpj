@@ -1,0 +1,5 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\Can\src\Can.c
+..\..\..\..\..\..\src\BSW\MCAL\Can\src\Can_Hal.c
+..\..\..\..\..\..\src\BSW\MCAL\Can\src\Can_Hw.c

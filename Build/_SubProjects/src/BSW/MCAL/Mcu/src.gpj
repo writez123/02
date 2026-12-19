@@ -1,0 +1,14 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\..\src\BSW\MCAL\Mcu\src\Mcu.c
+..\..\..\..\..\..\src\BSW\MCAL\Mcu\src\Mcu_Cmu.c
+..\..\..\..\..\..\src\BSW\MCAL\Mcu\src\Mcu_Csc.c
+..\..\..\..\..\..\src\BSW\MCAL\Mcu\src\Mcu_Hw.c
+..\..\..\..\..\..\src\BSW\MCAL\Mcu\src\Mcu_Irq.c
+..\..\..\..\..\..\src\BSW\MCAL\Mcu\src\Mcu_Pcc.c
+..\..\..\..\..\..\src\BSW\MCAL\Mcu\src\Mcu_Pmc.c
+..\..\..\..\..\..\src\BSW\MCAL\Mcu\src\Mcu_Rgm.c
+..\..\..\..\..\..\src\BSW\MCAL\Mcu\src\Mcu_Scg.c
+..\..\..\..\..\..\src\BSW\MCAL\Mcu\src\Mcu_Scm.c
+..\..\..\..\..\..\src\BSW\MCAL\Mcu\src\Mcu_Smc.c
+..\..\..\..\..\..\src\BSW\MCAL\Mcu\src\Mcu_Wku.c

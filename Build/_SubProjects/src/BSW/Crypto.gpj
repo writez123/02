@@ -1,0 +1,5 @@
+#!gbuild
+[Subproject]
+Crypto\CryInterface.gpj
+Crypto\CRYPTO.gpj
+Crypto\CSM.gpj

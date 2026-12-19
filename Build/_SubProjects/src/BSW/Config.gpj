@@ -1,0 +1,4 @@
+#!gbuild
+[Subproject]
+Config\BSW_Config.gpj
+Config\MCAL_Config.gpj
