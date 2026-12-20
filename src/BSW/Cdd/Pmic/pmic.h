@@ -191,9 +191,46 @@ void Go_to_STANDBY(void);
 // void Go_to_SLEEP(void);
 
 /**
- * @brief 系统初始化
+ * @brief 系统初始化（旧接口，保留备查）
  */
+#if 0
 void Pmic_Init(void);
+#endif
+
+/**
+ * @brief 上电早期初始化（EcuM_AL_DriverInitBswM调用）
+ *        配置PMIC寄存器并关闭ERR引脚监控(ERREN=0)与窗口看门狗，防止600ms INIT定时器超时
+ */
+void Pmic_EarlyInit(void);
+
+/**
+ * @brief PMIC配置初始化服务（供状态机调用）
+ * @return PMIC_OK / PMIC_PENDING / PMIC_NOT_OK
+ */
+uint8 Pmic_CfgInit(void);
+
+/**
+ * @brief PMIC自检服务（供状态机调用）
+ * @return PMIC_OK / PMIC_PENDING / PMIC_NOT_OK
+ */
+uint8 Pmic_CheckSelfTest(void);
+
+/**
+ * @brief 清除PMIC故障/诊断标志服务（供状态机调用）
+ * @return PMIC_OK / PMIC_NOT_OK
+ */
+uint8 Pmic_ClearFault(void);
+
+/**
+ * @brief PMIC软件全局变量与状态初始化服务（供状态机调用）
+ */
+void Pmic_InitVal(void);
+
+/**
+ * @brief INIT→NORMAL状态切换服务（供状态机调用）
+ * @return PMIC_OK / PMIC_PENDING / PMIC_NOT_OK
+ */
+uint8 Pmic_SetNormalMode(void);
 
 /**
  * @brief 系统自检

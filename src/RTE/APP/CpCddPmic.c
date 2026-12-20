@@ -60,7 +60,11 @@ Std_ReturnType PpPmicService_Pmic_CfgInit(void)
     * DO NOT REMOVE THIS COMMENT!           << Start of runnable implementation >>             DO NOT REMOVE THIS COMMENT!
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
+#if 0
     Pmic_Init();
+#else
+    retValue = (Std_ReturnType)Pmic_CfgInit();
+#endif
 
 
     /*********************************************************************************************************************
@@ -101,10 +105,11 @@ Std_ReturnType PpPmicService_Pmic_CheckSelfTest(void)
     * DO NOT REMOVE THIS COMMENT!           << Start of runnable implementation >>             DO NOT REMOVE THIS COMMENT!
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
-
+#if 0
     retValue = Check_Byself();
-
-
+#else
+    retValue = (Std_ReturnType)Pmic_CheckSelfTest();
+#endif
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -144,8 +149,11 @@ Std_ReturnType PpPmicService_Pmic_ClearFault(void)
     * DO NOT REMOVE THIS COMMENT!           << Start of runnable implementation >>             DO NOT REMOVE THIS COMMENT!
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
-
+#if 0
     retValue = Clear_ABIST();
+#else
+    retValue = (Std_ReturnType)Pmic_ClearFault();
+#endif
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -180,7 +188,11 @@ void PpPmicService_Pmic_InitVal(void)
     * DO NOT REMOVE THIS COMMENT!           << Start of runnable implementation >>             DO NOT REMOVE THIS COMMENT!
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
+#if 0
     Pmic_Initval();
+#else
+    Pmic_InitVal();
+#endif
 
 
 
@@ -261,8 +273,11 @@ Std_ReturnType PpPmicService_Pmic_SetNormalMode(void)
     * DO NOT REMOVE THIS COMMENT!           << Start of runnable implementation >>             DO NOT REMOVE THIS COMMENT!
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
-
+#if 0
     retValue = Pmic_Work();
+#else
+    retValue = (Std_ReturnType)Pmic_SetNormalMode();
+#endif
 
 
 

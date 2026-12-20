@@ -991,15 +991,10 @@ void Go_to_test(void)
 /* ================================================================
  *  函数名称:   Pmic_Init
  *
- *  函数描述:   PMIC系统初始化
- *
- *  输入变量:   无
- *
- *  输出变量:   无  
- *
- *  返回值  :   无
+ *  函数描述:   PMIC系统初始化（旧实现，保留备查）
  *
  * ================================================================ */
+#if 0
 void Pmic_Init(void)
 {
     uint8 Pmic_Init_Return_u8p0 = PMIC_PENDING;
@@ -1022,6 +1017,126 @@ void Pmic_Init(void)
 
     //return Pmic_Init_Return_u8p0;
 
+}
+#endif
+
+/* ================================================================
+ *  内部辅助：完成PMIC寄存器配置、引脚初值与输出使能（不发起状态切换）
+ * ================================================================ */
+static void Pmic_ConfigHardware(void)
+{
+    Register_Init();
+
+    Dio_WriteChannel(DioConf_DioChannel_PMIC_DEBUG, 0U);        /* PROG拉低，正常工作模式 */
+    Dio_WriteChannel(DioConf_DioChannel_VCTRL_MCU, 0U);         /* WAKE拉低 */
+
+    Pmic_WriteRegister(0x15U,0xF8U);                            /* 各输出使能，STATEREQ=NONE */
+    Pmic_WriteRegister(0x16U,0x07U);                            /* 反相数据 */
+
+    EN_Refresh_Window_Watchdog_u8p0 = 0U;                       /* 初始化阶段不软件喂狗 */
+}
+
+/* ================================================================
+ *  函数名称:   Pmic_EarlyInit
+ *
+ *  函数描述:   上电早期初始化（由EcuM_AL_DriverInitBswM调用）
+ *              在PMIC上电默认的INIT定时器(典型600ms)内尽早完成寄存器配置、
+ *              关闭ERR引脚监控(ERREN=0)与窗口看门狗(WWDEN=0)，
+ *              并设置PROG/WAKE引脚初始电平；不在此处做电源状态切换。
+ *
+ *  输入变量:   无
+ *  输出变量:   无
+ *  返回值  :   无
+ *
+ * ================================================================ */
+void Pmic_EarlyInit(void)
+{
+    Pmic_ConfigHardware();
+}
+
+/* ================================================================
+ *  函数名称:   Pmic_CfgInit
+ *
+ *  函数描述:   PMIC配置初始化服务（供状态机调用）
+ *              Step0: 写入完整配置并等待保护寄存器配置生效(>60us)
+ *              Step1: 回读受保护配置状态，确认ERR监控/WWD均已关闭
+ *              返回 PMIC_OK / PMIC_PENDING / PMIC_NOT_OK
+ *
+ * ================================================================ */
+static uint8 Pmic_CfgInitSeqStep_u8p0 = 0U;
+
+uint8 Pmic_CfgInit(void)
+{
+    uint8 Pmic_CfgInit_Return_u8p0 = PMIC_PENDING;
+    uint8 Rsyspcfg1_u8p0 = 0xFFU;
+    uint8 Rwwdcfg0_u8p0 = 0xFFU;
+
+    if (Pmic_CfgInitSeqStep_u8p0 == 0U)
+    {
+        Pmic_ConfigHardware();
+        Pmic_CfgInitSeqStep_u8p0 = 1U;
+        Pmic_CfgInit_Return_u8p0 = PMIC_PENDING;
+    }
+    else if (Pmic_CfgInitSeqStep_u8p0 == 1U)
+    {
+        /* 调用方需保证两次调用间隔 >60us（状态机周期任务） */
+        Pmic_ReadRegister(CPDDPMIC_REG_RSYSPCFG1_r,&Rsyspcfg1_u8p0);
+        Pmic_ReadRegister(CPDDPMIC_REG_RWDCFG0_r,&Rwwdcfg0_u8p0);
+
+        if ((Rsyspcfg1_u8p0 == 0x00U) && (Rwwdcfg0_u8p0 == 0x90U))
+        {
+            Pmic_CfgInitSeqStep_u8p0 = 2U;
+            Pmic_CfgInit_Return_u8p0 = PMIC_OK;
+        }
+        else
+        {
+            Pmic_CfgInitSeqStep_u8p0 = 0U;
+            Pmic_CfgInit_Return_u8p0 = PMIC_NOT_OK;
+        }
+    }
+    else
+    {
+        Pmic_CfgInit_Return_u8p0 = PMIC_OK;
+    }
+
+    return Pmic_CfgInit_Return_u8p0;
+}
+
+/* ================================================================
+ *  函数名称:   Pmic_CheckSelfTest
+ *  函数描述:   PMIC ABIST自检服务（供状态机调用）
+ * ================================================================ */
+uint8 Pmic_CheckSelfTest(void)
+{
+    return Check_Byself();
+}
+
+/* ================================================================
+ *  函数名称:   Pmic_ClearFault
+ *  函数描述:   清除PMIC故障/诊断标志服务（供状态机调用）
+ * ================================================================ */
+uint8 Pmic_ClearFault(void)
+{
+    return Clear_ABIST();
+}
+
+/* ================================================================
+ *  函数名称:   Pmic_InitVal
+ *  函数描述:   PMIC软件全局变量与状态初始化服务（供状态机调用）
+ * ================================================================ */
+void Pmic_InitVal(void)
+{
+    Pmic_Initval();
+    Pmic_CfgInitSeqStep_u8p0 = 0U;
+}
+
+/* ================================================================
+ *  函数名称:   Pmic_SetNormalMode
+ *  函数描述:   INIT→NORMAL状态切换服务（供状态机调用）
+ * ================================================================ */
+uint8 Pmic_SetNormalMode(void)
+{
+    return Pmic_Work();
 }
 
 /* ================================================================

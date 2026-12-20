@@ -336,7 +336,7 @@ EcuM_AL_DriverInitBswM
          */
         /* custom code.... */
         Cdd_Init_Package();
-        Pmic_Init();
+        Pmic_EarlyInit();
         /** DO NOT CHANGE THIS COMMENT!
          * </USERBLOCK>
          */
