@@ -31,6 +31,7 @@
 *******************************************************************************/
 #include "Rte_CpCddMotCtrl.h"
 /* Start of user include file section */
+#include "CpCddMotCtrl.h"
 /* End of user include file section */
 
 
@@ -69,7 +70,7 @@ void PpMotCtrlService_MotCtrl_CurrentMidpointDetection(uint8 CurrentChannel, uin
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotCtrl_CurrentMidpointDetection(CurrentChannel, CalibrationStatus, CurMid);
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -117,7 +118,7 @@ void PpMotCtrlService_MotCtrl_DisableSvgenUpdateOutput(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotCtrl_DisableSvgenUpdateOutput();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -165,7 +166,7 @@ void PpMotCtrlService_MotCtrl_EnableSvgenUpdateOutput(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotCtrl_EnableSvgenUpdateOutput();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -217,7 +218,7 @@ void PpMotCtrlService_MotCtrl_MainFunction(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotCtrl_MainFunction();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -265,7 +266,7 @@ void PpMotCtrlService_MotCtrl_MotorOff(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotCtrl_MotorOff();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -313,7 +314,7 @@ void PpMotCtrlService_MotCtrl_MotorOn(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotCtrl_MotorOn();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -361,7 +362,7 @@ void PpMotCtrlService_MotCtrl_ResetSvgenOutput(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotCtrl_ResetSvgenOutput();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -446,7 +447,7 @@ void RCtCddMotCtrl_CheckDiag(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotCtrl_CheckDiag();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -519,7 +520,7 @@ void RCtCddMotCtrl_InputUpData(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotCtrl_InputUpData();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -589,7 +590,7 @@ void RCtCddMotCtrl_OutputUpData(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotCtrl_OutputUpData();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization

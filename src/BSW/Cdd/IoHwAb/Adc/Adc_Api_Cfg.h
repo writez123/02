@@ -8,6 +8,12 @@
 #define SCM_SOCMISC_OFFSET     (0x74UL)
 #define SCM_SOCMISC_REG        (*(volatile uint32 *)(SCM_BASE_ADDR + SCM_SOCMISC_OFFSET))
 
+/* ADC 结果缓冲区（定义于 Adc_Api.c） */
+extern uint16 ADC0_HW_GRP_RES[16];
+extern uint16 ADC0_SW_GRP_RES[16];
+extern uint16 ADC1_HW_GRP_RES[16];
+extern uint16 ADC1_SW_GRP_RES[16];
+
 /* ADC 结果寄存器定义 */
 #define ADC_IPHA            ADC0_HW_GRP_RES[0]      //ADC0_SE1  (PTE5)
 #define ADC_IPHB            ADC1_HW_GRP_RES[0]      //ADC1_SE1  (PTD0)

@@ -1,0 +1,6 @@
+#!gbuild
+[Subproject]
+..\..\..\..\..\src\BSW\Cdd\Pmsm\CddPmsmCrnt.c
+..\..\..\..\..\src\BSW\Cdd\Pmsm\CddPmsmFluxWeak.c
+..\..\..\..\..\src\BSW\Cdd\Pmsm\CddPmsmFoc.c
+..\..\..\..\..\src\BSW\Cdd\Pmsm\CddPmsmSvg.c

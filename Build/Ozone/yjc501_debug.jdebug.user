@@ -1,39 +1,58 @@
 
 
 
-Breakpoint=E:/02_WuHanFD/02_GitLibrary/02_app_basic_git/06_DTF006(DFG)/yjc501-basic -Template/src/RTE/APP/CpApStateMachine.c:1440, State=BP_STATE_DISABLED
-OpenDocument="main.c", FilePath="E:/02_WuHanFD/02_GitLibrary/02_app_basic_git/06_DTF006(DFG)/yjc501-basic -Template/src/CPU/main.c", Line=12
-OpenDocument="CpApStateMachine.c", FilePath="E:/02_WuHanFD/02_GitLibrary/02_app_basic_git/06_DTF006(DFG)/yjc501-basic -Template/src/RTE/APP/CpApStateMachine.c", Line=1429
-OpenDocument="Os_Task_Cfg.c", FilePath="E:/02_WuHanFD/02_GitLibrary/02_app_basic_git/06_DTF006(DFG)/yjc501-basic -Template/src/BSW/Config/BSW_Config/Os_Task_Cfg.c", Line=597
-OpenDocument="Os_Arch_Trap.c", FilePath="E:/02_WuHanFD/02_GitLibrary/02_app_basic_git/06_DTF006(DFG)/yjc501-basic -Template/src/BSW/SystemServices/RTOS/Portable/Processor/ARMV7/CortexM/src/Os_Arch_Trap.c", Line=130
-OpenDocument="EcuM_Callout_Stubs.c", FilePath="E:/02_WuHanFD/02_GitLibrary/02_app_basic_git/06_DTF006(DFG)/yjc501-basic -Template/src/BSW/Config/BSW_Config/EcuM_Callout_Stubs.c", Line=328
-OpenDocument="Spi_FCSpi.c", FilePath="E:/02_WuHanFD/02_GitLibrary/02_app_basic_git/06_DTF006(DFG)/yjc501-basic -Template/src/BSW/MCAL/Spi/src/Spi_FCSpi.c", Line=1745
+Breakpoint=D:/2026/project/Yisheng/02/src/RTE/APP/CpApStateMachine.c:945, State=BP_STATE_ON
+Breakpoint=D:/2026/project/Yisheng/02/src/RTE/APP/CpApStateMachine.c:1440, State=BP_STATE_DISABLED
+Breakpoint=D:/2026/project/Yisheng/02/src/BSW/Cdd/PreDriver/prdrv_sz9310.c:340, State=BP_STATE_DISABLED
+Breakpoint=D:/2026/project/Yisheng/02/src/BSW/Cdd/PreDriver/prdrv_sz9310.c:373, State=BP_STATE_DISABLED
+Breakpoint=D:/2026/project/Yisheng/02/src/BSW/Cdd/PreDriver/prdrv_sz9310.c:378, State=BP_STATE_DISABLED
+Breakpoint=D:/2026/project/Yisheng/02/src/BSW/Cdd/PreDriver/prdrv_sz9310.c:384, State=BP_STATE_DISABLED
+Breakpoint=D:/2026/project/Yisheng/02/src/BSW/Cdd/PreDriver/prdrv_sz9310.c:424, State=BP_STATE_DISABLED
+Breakpoint=D:/2026/project/Yisheng/02/src/BSW/Cdd/PreDriver/prdrv_sz9310.c:439, State=BP_STATE_DISABLED
+Breakpoint=D:/2026/project/Yisheng/02/src/BSW/Cdd/PreDriver/prdrv_sz9310.c:452, State=BP_STATE_DISABLED
+Breakpoint=D:/2026/project/Yisheng/02/src/BSW/Cdd/PreDriver/prdrv_sz9310.c:463, State=BP_STATE_DISABLED
+Breakpoint=D:/2026/project/Yisheng/02/src/BSW/Cdd/PreDriver/prdrv_sz9310.c:479, State=BP_STATE_DISABLED
+Breakpoint=D:/2026/project/Yisheng/02/src/BSW/SystemServices/RTOS/Portable/Processor/ARMV7/CortexM/src/Os_Arch_Trap.c:141, State=BP_STATE_ON
+Breakpoint=D:/2026/project/Yisheng/02/src/CPU/Startup/interrupt_manager.c:226, State=BP_STATE_DISABLED
+GraphedExpression="StateMachine_State_Prev", DisplayFormat=DISPLAY_FORMAT_DEC, Color=#e56a6f, Show=0
+OpenDocument="Os_Arch_Trap.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/SystemServices/RTOS/Portable/Processor/ARMV7/CortexM/src/Os_Arch_Trap.c", Line=126
+OpenDocument="main.c", FilePath="D:/2026/project/Yisheng/02/src/CPU/main.c", Line=0
+OpenDocument="Com_RxInternal.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/Communication/Common/Com/Com_RxInternal.c", Line=3888
+OpenDocument="Os_Task_Cfg.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/Config/BSW_Config/Os_Task_Cfg.c", Line=581
+OpenDocument="prdrv_sz9310.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/Cdd/PreDriver/prdrv_sz9310.c", Line=353
+OpenDocument="Rte_CpApStateMachine.c", FilePath="D:/2026/project/Yisheng/02/src/RTE/Rte/Rte_CpApStateMachine.c", Line=1137
+OpenDocument="CpApStateMachine.c", FilePath="D:/2026/project/Yisheng/02/src/RTE/APP/CpApStateMachine.c", Line=909
+OpenDocument="Os_Arch_Irq.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/SystemServices/RTOS/Portable/Processor/ARMV7/CortexM/src/Os_Arch_Irq.c", Line=551
+OpenDocument="Os_UserInf.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/Config/BSW_Config/Os_UserInf.c", Line=51
+OpenDocument="Os_Intvet.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/Config/BSW_Config/Os_Intvet.c", Line=65
+OpenDocument="CpCddPreDrive.c", FilePath="D:/2026/project/Yisheng/02/src/RTE/APP/CpCddPreDrive.c", Line=49
+OpenDocument="Pwm_Hw.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/MCAL/Pwm/src/Pwm_Hw.c", Line=520
+OpenDocument="Pwm.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/MCAL/Pwm/src/Pwm.c", Line=436
+OpenDocument="system_init.c", FilePath="D:/2026/project/Yisheng/02/src/CPU/Startup/system_init.c", Line=96
+OpenDocument="startup_FC7240.thm", FilePath="D:/2026/project/Yisheng/02/src/CPU/Startup/startup_FC7240.thm", Line=293
+OpenDocument="prdrv_sz9310_port.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/Cdd/PreDriver/prdrv_sz9310_port.c", Line=63
+OpenDocument="Adc_SarAdc_Irq.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/MCAL/Adc/src/Adc_SarAdc_Irq.c", Line=476
+OpenDocument="SchM_Spi.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/MCAL/Rte/src/SchM_Spi.c", Line=243
+OpenDocument="Init_Package.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/Cdd/Init/Init_Package.c", Line=0
+OpenDocument="Os_Sprot.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/SystemServices/RTOS/Kernel/src/Os_Sprot.c", Line=273
+OpenDocument="Spi_FCSpi.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/MCAL/Spi/src/Spi_FCSpi.c", Line=1738
+OpenDocument="Os_Arch_Context.S", FilePath="D:/2026/project/Yisheng/02/src/BSW/SystemServices/RTOS/Portable/Processor/ARMV7/CortexM/src/ghs/Os_Arch_Context.S", Line=228
+OpenDocument="Os_Interrupt.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/SystemServices/RTOS/Kernel/src/Os_Interrupt.c", Line=1631
+OpenDocument="Adc_Hal.c", FilePath="D:/2026/project/Yisheng/02/src/BSW/MCAL/Adc/src/Adc_Hal.c", Line=1001
 OpenToolbar="Debug", Floating=0, x=0, y=0
-OpenWindow="Registers 1", DockArea=RIGHT, x=0, y=0, w=855, h=613, TabPos=1, TopOfStack=0, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, FilteredItems=[], RefreshRate=1
-OpenWindow="Disassembly", DockArea=RIGHT, x=0, y=0, w=855, h=613, TabPos=2, TopOfStack=0, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
-OpenWindow="Memory 1", DockArea=BOTTOM, x=3, y=0, w=391, h=319, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, EditorAddress=0x180
-OpenWindow="Watched Data 1", DockArea=RIGHT, x=0, y=0, w=855, h=613, TabPos=0, TopOfStack=1, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
-OpenWindow="Functions", DockArea=LEFT, x=0, y=1, w=403, h=413, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
-OpenWindow="Code Profile", DockArea=LEFT, x=0, y=0, w=403, h=213, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, GroupByFiles=0, SortRespectsFilters=0, ParentRelativeLoad=0
-OpenWindow="Terminal", DockArea=BOTTOM, x=2, y=0, w=277, h=319, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
-OpenWindow="Data Sampling", DockArea=BOTTOM, x=0, y=0, w=315, h=319, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, VisibleTab=0, UniformSampleSpacing=0
-OpenWindow="Console", DockArea=BOTTOM, x=1, y=0, w=934, h=319, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Disassembly", DockArea=RIGHT, x=0, y=1, w=617, h=112, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Memory 1", DockArea=BOTTOM, x=2, y=0, w=211, h=110, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, EditorAddress=0x180
+OpenWindow="Watched Data 1", DockArea=RIGHT, x=0, y=0, w=617, h=723, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Functions", DockArea=LEFT, x=0, y=0, w=270, h=836, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
+OpenWindow="Data Sampling", DockArea=BOTTOM, x=1, y=0, w=795, h=110, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0, VisibleTab=1, UniformSampleSpacing=0
+OpenWindow="Console", DockArea=BOTTOM, x=0, y=0, w=912, h=110, FilterBarShown=0, TotalValueBarShown=0, ToolBarShown=0
 SmartViewPlugin="", Page="", Toolbar="Hidden", Window="SmartView 1"
-TableHeader="Registers 1", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Description"], ColWidths=[100;105;650]
 TableHeader="Functions", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Address";"Size";"#Insts";"Source"], ColWidths=[1100;100;100;100;236]
-TableHeader="Code Profile", SortCol="File / Function", SortOrder="ASCENDING", VisibleCols=["File / Function";"Source Coverage";"Inst. Coverage";"Run Count";"Fetch Count";"Load"], ColWidths=[1146;115;139;100;100;100]
-TableHeader="Data Sampling Table", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time"], ColWidths=[100;100]
-TableHeader="Data Sampling Setup", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Type";"Value";"Min";"Max";"Average";"# Changes";"Min. Change";"Max. Change"], ColWidths=[100;100;100;100;100;100;100;100;100]
 TableHeader="Power Sampling", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";"Ch 0"], ColWidths=[100;100;100]
 TableHeader="RegisterSelectionDialog", SortCol="None", SortOrder="ASCENDING", VisibleCols=[], ColWidths=[]
-TableHeader="Watched Data 1", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Value";"Location";"Refresh"], ColWidths=[238;288;100;229]
+TableHeader="Watched Data 1", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Value";"Location";"Refresh"], ColWidths=[219;286;100;100]
 TableHeader="TargetExceptionDialog", SortCol="Name", SortOrder="ASCENDING", VisibleCols=["Name";"Value";"Address";"Description"], ColWidths=[200;100;100;359]
-WatchedExpression="StateMachine_State", RefreshRate=1, Window=Watched Data 1
-WatchedExpression="StateMachine_State_Prev", RefreshRate=1, Window=Watched Data 1
-WatchedExpression="StateMachine_IgSt_u8p0", RefreshRate=1, Window=Watched Data 1
-WatchedExpression="RCpApStateMachine_EcuM_Status", RefreshRate=1, Window=Watched Data 1
-WatchedExpression="EcuMRunData.State", RefreshRate=1, Window=Watched Data 1
-WatchedExpression="OsTask_Trusted_BSW_179_1ms_Core0_Cnt", RefreshRate=1, Window=Watched Data 1
-WatchedExpression="OsTask_Trusted_SWC_55_100ms_Core0_cnt", RefreshRate=5, Window=Watched Data 1
-WatchedExpression="ADC1_SW_GRP_RES", Window=Watched Data 1
-WatchedExpression="ADC0_SW_GRP_RES", Window=Watched Data 1
+TableHeader="Data Sampling Setup", SortCol="Expression", SortOrder="ASCENDING", VisibleCols=["Expression";"Type";"Value";"Min";"Max";"Average";"# Changes";"Min. Change";"Max. Change"], ColWidths=[152;100;100;100;100;100;100;100;100]
+TableHeader="Data Sampling Table", SortCol="None", SortOrder="ASCENDING", VisibleCols=["Index";"Time";" StateMachine_State_Prev"], ColWidths=[100;100;578]
+WatchedExpression="PreDriver_SpiTestResult", DisplayFormat=DISPLAY_FORMAT_HEX, Window=Watched Data 1
+WatchedExpression="PreDriver_SpiRegDump", DisplayFormat=DISPLAY_FORMAT_HEX, Window=Watched Data 1

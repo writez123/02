@@ -31,7 +31,7 @@
 *******************************************************************************/
 #include "Rte_CpCddPreDrive.h"
 /* Start of user include file section */
-#include "PreDriver.h"
+#include "prdrv_sz9310.h"
 /* End of user include file section */
 
 
@@ -61,9 +61,9 @@ Std_ReturnType PpPreDriveService_PreDrive_CfgInit(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-    if (PREDRV_OK == PreDriver_CfgInit())
+    if (PREDRV_OK == PreDriver_Init())
     {
-        retValue = RTE_E_OK;
+        retValue = RTE_E_PiPreDriveService_PREDRIVE_OK;
     }
     else
     {
@@ -103,13 +103,16 @@ Std_ReturnType PpPreDriveService_PreDrive_CheckSelfTest(void)
 
     /* Local Data Declaration */
     Std_ReturnType retValue = RTE_E_OK;
+    /* 自检结果(逐项通过/失败) */
+    PreDriver_SelfTestReport_t PreDrive_CheckSelfTest_Report;
 
     /*********************************************************************************************************************
     * DO NOT REMOVE THIS COMMENT!           << Start of runnable implementation >>             DO NOT REMOVE THIS COMMENT!
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-    if (PREDRV_OK == PreDriver_CheckSelfTest())
+    /* 仅执行不开关功率管的安全自检项(AllowPowerStage = 0) */
+    if (PREDRV_OK == PreDriver_SelfTest(PREDRV_SELFTEST_SAFE_MASK, 0u, &PreDrive_CheckSelfTest_Report))
     {
         retValue = RTE_E_OK;
     }
@@ -157,7 +160,7 @@ Std_ReturnType PpPreDriveService_PreDrive_ClearFault(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-    if (PREDRV_OK == PreDriver_ClearFault())
+    if (PREDRV_OK == PreDriver_ResetFaultLatch())
     {
         retValue = RTE_E_OK;
     }
@@ -200,7 +203,8 @@ void PpPreDriveService_PreDrive_InitVal(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-    PreDriver_Init();
+    /* 确保预驱输出关断(未初始化时驱动内部返回 PREDRV_ERR_STATE，忽略) */
+    (void)PreDriver_EnableOutput(0u);
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -441,7 +445,10 @@ void RCtCddPreDrive_CheckDiag(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-    PreDriver_MainFunction();
+    /* 诊断快照(状态、Diag0/1/2、Verify0/1、故障汇总与建议动作) */
+    PreDriver_DiagInfo_t PreDrive_CheckDiag_Info;
+
+    (void)PreDriver_Diag(&PreDrive_CheckDiag_Info);
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization

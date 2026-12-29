@@ -4,7 +4,10 @@ Cdd\Fvm.gpj
 Cdd\Icu.gpj
 Cdd\Init.gpj
 Cdd\IoHwAb.gpj
+Cdd\MotCtrl.gpj
+Cdd\MotPos.gpj
 Cdd\Pmic.gpj
+Cdd\Pmsm.gpj
 Cdd\PreDriver.gpj
 Cdd\Sent.gpj
 Cdd\WdgInterface.gpj

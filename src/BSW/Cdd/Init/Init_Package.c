@@ -29,7 +29,3 @@ void Cdd_Init_Package(void)
     SMU_Init_Package();
     Cdd_Icu_Init();
 }
-
-
-
-

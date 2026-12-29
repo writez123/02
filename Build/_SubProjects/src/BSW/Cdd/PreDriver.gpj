@@ -1,3 +1,4 @@
 #!gbuild
 [Subproject]
-..\..\..\..\..\src\BSW\Cdd\PreDriver\PreDriver.c
+..\..\..\..\..\src\BSW\Cdd\PreDriver\prdrv_sz9310.c
+..\..\..\..\..\src\BSW\Cdd\PreDriver\prdrv_sz9310_port.c

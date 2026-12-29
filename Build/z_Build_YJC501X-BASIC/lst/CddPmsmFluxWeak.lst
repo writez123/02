@@ -1,0 +1,3635 @@
+                                                                      Page 1
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+Command Line: C:\ghs\comp_202314\asarm.exe -annotate_call_return -elf -b0 -I..\src\ASW\Handwritten\NvMBuffer -I..\src\BSW\Cdd\Fvm -I..\src\BSW\Cdd\Icu -I..\src\BSW\Cdd\Init -I..\src\BSW\Cdd\IoHwAb\Adc -I..\src\BSW\Cdd\IoHwAb\Diag -I..\src\BSW\Cdd\IoHwAb\Dio -I..\src\BSW\Cdd\IoHwAb\Smu -I..\src\BSW\Cdd\MotCtrl -I..\src\BSW\Cdd\MotPos -I..\src\BSW\Cdd\Pmic -I..\src\BSW\Cdd\Pmsm -I..\src\BSW\Cdd\PreDriver -I..\src\BSW\Cdd\Printf -I..\src\BSW\Cdd\Sent -I..\src\BSW\Cdd\WdgInterface -I..\src\BSW\Communication\CAN\CanIf -I..\src\BSW\Communication\CAN\CanNm -I..\src\BSW\Communication\CAN\CanSM -I..\src\BSW\Communication\CAN\CanTp -I..\src\BSW\Communication\CAN\CanTSyn -I..\src\BSW\Communication\CAN\J1939Dcm -I..\src\BSW\Communication\CAN\J1939Nm -I..\src\BSW\Communication\CAN\J1939Tp -I..\src\BSW\Communication\Common\Com -I..\src\BSW\Communication\Common\Dcm -I..\src\BSW\Communication\Common\NmIf -I..\src\BSW\Communication\Common\PDUR -I..\src\BSW\Communication\Common\SecOC -I..\src\BSW\Communication\Common\Xcp -I..\src\BSW\Config\BSW_Config -I..\src\BSW\Config\BSW_Config\FC7240Fxx -I..\src\BSW\Config\MCAL_Config\include -I..\src\BSW\Crypto\CryInterface -I..\src\BSW\Crypto\CRYPTO -I..\src\BSW\Crypto\CRYPTO\AES -I..\src\BSW\Crypto\CRYPTO\dh -I..\src\BSW\Crypto\CRYPTO\Hash\sha256 -I..\src\BSW\Crypto\CRYPTO\MAC\CMAC -I..\src\BSW\Crypto\CRYPTO\RandomGen\CTR_DRBG -I..\src\BSW\Crypto\CRYPTO\RSA -I..\src\BSW\Crypto\CSM -I..\src\BSW\Libraries\Crc -I..\src\BSW\Libraries\E2E -I..\src\BSW\Libraries\IStd -I..\src\BSW\MCAL\Adc\include -I..\src\BSW\MCAL\Base\include -I..\src\BSW\MCAL\Base\include\MemMap -I..\src\BSW\MCAL\Can\include -I..\src\BSW\MCAL\Common\include -I..\src\BSW\MCAL\Dio\include -I..\src\BSW\MCAL\Fee\include -I..\src\BSW\MCAL\Fls\include -I..\src\BSW\MCAL\Gpt\include -I..\src\BSW\MCAL\Icu\include -I..\src\BSW\MCAL\Mcu\include -I..\src\BSW\MCAL\Port\include -I..\src\BSW\MCAL\Pwm\include -I..\src\BSW\MCAL\Rte\include -I..\src\BSW\MCAL\Spi\include -I..\src\BSW\MCAL\TrgSel\include -I..\src\BSW\Memory\EEIf -I..\src\BSW\Memory\MemIf -I..\src\BSW\Memory\NvM -I..\src\BSW\SystemServices\BswM -I..\src\BSW\SystemServices\ComM -I..\src\BSW\SystemServices\Dem -I..\src\BSW\SystemServices\Det -I..\src\BSW\SystemServices\EcuM -I..\src\BSW\SystemServices\RTOS\Extend\inc -I..\src\BSW\SystemServices\RTOS\Kernel\inc -I..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\inc -I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc -I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc\ghs -I..\src\BSW\SystemServices\StbM -I..\src\BSW\SystemServices\WdgIf -I..\src\BSW\SystemServices\WdgM -I..\src\CommmonInclude -I..\src\CPU -I..\src\RTE\APP -I..\src\RTE\Rte -I..\src\RTE\StaticCode -IC:\ghs\comp_202314\lib\thumba2 -cpu=cortexm7 -fpu=vfpv5_d16 -fpu=single -thumb_divide -patch_dbo=D:\2026\project\Yisheng\02\Build\z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.dbo -source=CddPmsmFluxWeak.c -comp -o z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.o -list=z_Build_YJC501X-BASIC\lst\CddPmsmFluxWeak.lst z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s 
+Original File: z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+Source File: CddPmsmFluxWeak.c
+Directory: D:\2026\project\Yisheng\02\Build
+Host OS: Windows
+EASE: Copyright (C) 1983-2023 Green Hills Software.  All Rights Reserved.
+Release: Compiler v2023.1.4
+Build Directory: [Directory] merry:/export/comp_autobuild/v2023.1_co_2023-01-31/win64-cross-linux86-comp
+Revision: [VCInfo] http://toolsvc/branches/release-branch-2023-1-comp/src@731791 (built by auto-compiler)
+Revision Date: Wed Feb 01 11:08:58 2023
+
+Release Date: Wed Feb 01 11:00:00 2023
+
+                       1 ;Driver Command: ccarm -c -MD -I..\src\ASW\Handwritten\NvMBuffer
+                       2 ;		-I..\src\BSW\Cdd\Fvm -I..\src\BSW\Cdd\Icu -I..\src\BSW\Cdd\Init
+                       3 ;		-I..\src\BSW\Cdd\IoHwAb\Adc -I..\src\BSW\Cdd\IoHwAb\Diag
+                       4 ;		-I..\src\BSW\Cdd\IoHwAb\Dio -I..\src\BSW\Cdd\IoHwAb\Smu
+                       5 ;		-I..\src\BSW\Cdd\MotCtrl -I..\src\BSW\Cdd\MotPos
+                       6 ;		-I..\src\BSW\Cdd\Pmic -I..\src\BSW\Cdd\Pmsm
+                       7 ;		-I..\src\BSW\Cdd\PreDriver -I..\src\BSW\Cdd\Printf
+                       8 ;		-I..\src\BSW\Cdd\Sent -I..\src\BSW\Cdd\WdgInterface
+                       9 ;		-I..\src\BSW\Communication\CAN\CanIf
+                      10 ;		-I..\src\BSW\Communication\CAN\CanNm
+                      11 ;		-I..\src\BSW\Communication\CAN\CanSM
+                      12 ;		-I..\src\BSW\Communication\CAN\CanTp
+                      13 ;		-I..\src\BSW\Communication\CAN\CanTSyn
+                      14 ;		-I..\src\BSW\Communication\CAN\J1939Dcm
+                      15 ;		-I..\src\BSW\Communication\CAN\J1939Nm
+                      16 ;		-I..\src\BSW\Communication\CAN\J1939Tp
+                      17 ;		-I..\src\BSW\Communication\Common\Com
+                      18 ;		-I..\src\BSW\Communication\Common\Dcm
+                      19 ;		-I..\src\BSW\Communication\Common\NmIf
+                      20 ;		-I..\src\BSW\Communication\Common\PDUR
+                      21 ;		-I..\src\BSW\Communication\Common\SecOC
+                      22 ;		-I..\src\BSW\Communication\Common\Xcp
+                      23 ;		-I..\src\BSW\Config\BSW_Config
+                      24 ;		-I..\src\BSW\Config\BSW_Config\FC7240Fxx
+                      25 ;		-I..\src\BSW\Config\MCAL_Config\include
+                      26 ;		-I..\src\BSW\Crypto\CryInterface -I..\src\BSW\Crypto\CRYPTO
+                      27 ;		-I..\src\BSW\Crypto\CRYPTO\AES -I..\src\BSW\Crypto\CRYPTO\dh
+                      28 ;		-I..\src\BSW\Crypto\CRYPTO\Hash\sha256
+                      29 ;		-I..\src\BSW\Crypto\CRYPTO\MAC\CMAC
+                      30 ;		-I..\src\BSW\Crypto\CRYPTO\RandomGen\CTR_DRBG
+                      31 ;		-I..\src\BSW\Crypto\CRYPTO\RSA -I..\src\BSW\Crypto\CSM
+                      32 ;		-I..\src\BSW\Libraries\Crc -I..\src\BSW\Libraries\E2E
+                      33 ;		-I..\src\BSW\Libraries\IStd -I..\src\BSW\MCAL\Adc\include
+                      34 ;		-I..\src\BSW\MCAL\Base\include
+                      35 ;		-I..\src\BSW\MCAL\Base\include\MemMap
+                      36 ;		-I..\src\BSW\MCAL\Can\include -I..\src\BSW\MCAL\Common\include
+                      37 ;		-I..\src\BSW\MCAL\Dio\include -I..\src\BSW\MCAL\Fee\include
+                      38 ;		-I..\src\BSW\MCAL\Fls\include -I..\src\BSW\MCAL\Gpt\include
+                      39 ;		-I..\src\BSW\MCAL\Icu\include -I..\src\BSW\MCAL\Mcu\include
+                      40 ;		-I..\src\BSW\MCAL\Port\include -I..\src\BSW\MCAL\Pwm\include
+                      41 ;		-I..\src\BSW\MCAL\Rte\include -I..\src\BSW\MCAL\Spi\include
+                      42 ;		-I..\src\BSW\MCAL\TrgSel\include -I..\src\BSW\Memory\EEIf
+                      43 ;		-I..\src\BSW\Memory\MemIf -I..\src\BSW\Memory\NvM
+                      44 ;		-I..\src\BSW\SystemServices\BswM -I..\src\BSW\SystemServices\ComM
+                      45 ;		-I..\src\BSW\SystemServices\Dem -I..\src\BSW\SystemServices\Det
+                      46 ;		-I..\src\BSW\SystemServices\EcuM
+                      47 ;		-I..\src\BSW\SystemServices\RTOS\Extend\inc
+                      48 ;		-I..\src\BSW\SystemServices\RTOS\Kernel\inc
+                      49 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\inc
+                      50 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc
+
+                                                                      Page 2
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+                      51 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc\ghs
+                      52 ;		-I..\src\BSW\SystemServices\StbM
+                      53 ;		-I..\src\BSW\SystemServices\WdgIf
+                      54 ;		-I..\src\BSW\SystemServices\WdgM -I..\src\CommmonInclude
+                      55 ;		-I..\src\CPU -I..\src\RTE\APP -I..\src\RTE\Rte
+                      56 ;		-I..\src\RTE\StaticCode -bsp generic -cpu=cortexm7 -fsingle
+                      57 ;		-fpu=vfpv5_d16 -align8 -littleendian -G -Onone
+                      58 ;		--incorrect_pragma_warnings -Wimplicit-int -Wshadow -Wtrigraphs
+                      59 ;		--unsigned_chars --unsigned_fields --no_commons --ghstd=last
+                      60 ;		--no_exceptions --prototype_errors -keeptempfiles -list
+                      61 ;		-object_dir=z_Build_YJC501X-BASIC\objs
+                      62 ;		-list_dir=z_Build_YJC501X-BASIC/lst -DDEBUG -D__TARGET_USE_FPU
+                      63 ;		-DOS_ENABLE_FPU -DENABLE_I_D_CACHE -preprocess_assembly_files
+                      64 ;		--gnu_asm -dwarf2 -DUART_PRINTF -filetype.c
+                      65 ;		..\src\BSW\Cdd\Pmsm\CddPmsmFluxWeak.c -o
+                      66 ;		z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.o
+                      67 ;Source File:   ..\src\BSW\Cdd\Pmsm\CddPmsmFluxWeak.c
+                      68 ;Directory:     D:\2026\project\Yisheng\02\Build
+                      69 ;Compile Date:  Wed Dec 23 10:46:14 2026
+                      70 ;Host OS:       Win64
+                      71 ;Version:       C-ARM 2023.1.4 RELEASE VERSION
+                      72 ;Release:       Compiler v2023.1.4
+                      73 ;Revision Date: Wed Feb 01 11:14:05 2023
+                      74 ;Release Date:  Wed Feb 01 11:00:00 2023
+                      75 ; ecom  -g -w
+                      76 	.text
+                      77 ..bof.D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak...44.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild..6B2B35FD..0::
+                      78 	.align	2
+                      79 ..gh.f.a.1.e.0:
+                      80 	.endo	..gh.f.a.1.e.0
+                      81 	.thumb2
+                      82 	.global	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+                      83 IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.:
+                      84 IntplVarXY_u16_u16Xu16Y_Cnt:
+                      85 .LDW01:
+00000000 b4f0         86 	push	{r4-r7}
+                      87 .LDW11:
+00000002 f04f0400     88 	mov	r4,0
+00000006 f04f0400     89 	mov	r4,0
+0000000a f04f0500     90 	mov	r5,0
+0000000e f04f0600     91 	mov	r6,0
+00000012 f04f0700     92 	mov	r7,0
+00000016 f04f0500     93 	mov	r5,0
+0000001a f04f0500     94 	mov	r5,0
+0000001e 8805         95 	ldrh	r5,[r0]
+00000020 42ab         96 	cmp	r3,r5
+00000022 d801*        97 	bhi	.L4
+                      98 ;line22
+                      99 ..lin.17b85b47..2249c52d.0_1::
+                     100 .LDWlin1:
+00000024 880c        101 	ldrh	r4,[r1]
+00000026 e046*       102 	b	.L6
+                     103 .L4:
+                     104 ;line24
+                     105 ..lin.17b85b47..2249c52d.0_2::
+                     106 .LDWlin2:
+00000028 f1a20501    107 	sub	r5,r2,1
+0000002c ea4f0545    108 	lsl	r5,r5,1
+00000030 4405        109 	add	r5,r5,r0
+00000032 882d        110 	ldrh	r5,[r5]
+00000034 42ab        111 	cmp	r3,r5
+
+                                                                      Page 3
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000036 d309*       112 	blo	.L10
+                     113 .L8:
+                     114 ;line26
+                     115 ..lin.17b85b47..2249c52d.0_3::
+                     116 .LDWlin3:
+00000038 f1a20001    117 	sub	r0,r2,1
+0000003c ea4f0040    118 	lsl	r0,r0,1
+00000040 4408        119 	add	r0,r0,r1
+00000042 8804        120 	ldrh	r4,[r0]
+00000044 e037*       121 	b	.L6
+                     122 .L12:
+                     123 ;line32
+                     124 ..lin.17b85b47..2249c52d.0_4::
+                     125 .LDWlin4:
+00000046 f1040201    126 	add	r2,r4,1
+0000004a b294        127 	uxth	r4,r2
+                     128 .L10:
+0000004c f1040201    129 	add	r2,r4,1
+00000050 ea4f0242    130 	lsl	r2,r2,1
+00000054 4402        131 	add	r2,r2,r0
+00000056 8812        132 	ldrh	r2,[r2]
+00000058 429a        133 	cmp	r2,r3
+0000005a d3f4*       134 	blo	.L12
+                     135 ;line34
+                     136 ..lin.17b85b47..2249c52d.0_5::
+                     137 .LDWlin5:
+0000005c f1040201    138 	add	r2,r4,1
+00000060 ea4f0242    139 	lsl	r2,r2,1
+00000064 440a        140 	add	r2,r2,r1
+00000066 ea4f0544    141 	lsl	r5,r4,1
+0000006a 440d        142 	add	r5,r5,r1
+0000006c 8812        143 	ldrh	r2,[r2]
+0000006e 882d        144 	ldrh	r5,[r5]
+00000070 eba20505    145 	sub	r5,r2,r5
+00000074 f1040201    146 	add	r2,r4,1
+00000078 ea4f0242    147 	lsl	r2,r2,1
+0000007c 4402        148 	add	r2,r2,r0
+0000007e ea4f0644    149 	lsl	r6,r4,1
+00000082 4406        150 	add	r6,r6,r0
+00000084 8812        151 	ldrh	r2,[r2]
+00000086 8836        152 	ldrh	r6,[r6]
+00000088 eba20606    153 	sub	r6,r2,r6
+0000008c ea4f0244    154 	lsl	r2,r4,1
+00000090 4410        155 	add	r0,r0,r2
+00000092 8800        156 	ldrh	r0,[r0]
+00000094 eba30700    157 	sub	r7,r3,r0
+00000098 fb07f505    158 	mul	r5,r7,r5
+0000009c b916*       159 	cbnz	r6,.L13
+                     160 ;line40
+                     161 ..lin.17b85b47..2249c52d.0_6::
+                     162 .LDWlin6:
+0000009e f04f0500    163 	mov	r5,0
+000000a2 e001*       164 	b	.L15
+                     165 .L13:
+                     166 ;line44
+                     167 ..lin.17b85b47..2249c52d.0_7::
+                     168 .LDWlin7:
+000000a4 fb95f5f6    169 	sdiv	r5,r5,r6
+                     170 .L15:
+000000a8 ea4f0044    171 	lsl	r0,r4,1
+000000ac 4408        172 	add	r0,r0,r1
+
+                                                                      Page 4
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000000ae 8800        173 	ldrh	r0,[r0]
+000000b0 4428        174 	add	r0,r0,r5
+000000b2 b280        175 	uxth	r0,r0
+000000b4 4604        176 	cpy	r4,r0
+                     177 .L6:
+000000b6 4620        178 	cpy	r0,r4
+                     179 .LDW21:
+000000b8 bcf0        180 	pop	{r4-r7}
+                     181 .L104:
+                     182 
+000000ba 4770        183 	ret
+                     184 __ghs_eofn_IntplVarXY_u16_u16Xu16Y_Cnt:
+                     185 	.endf	IntplVarXY_u16_u16Xu16Y_Cnt
+                     186 	.endf	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+                     187 ;output	r4	local
+                     188 ;index	r4	local
+                     189 ;diffY	r5	local
+                     190 ;diffX	r6	local
+                     191 ;diffXinput	r7	local
+                     192 ;tmpout1	r5	local
+                     193 ;tmpout2	r5	local
+                     194 
+                     195 ;TableX	r0	param
+                     196 ;TableY	r1	param
+                     197 ;Size	r2	param
+                     198 ;input	r3	param
+                     199 
+                     200 	.section ".ghrettbl",""
+                     201 	.align	4
+00000000 00000000*   202 .L105:	.data.w	.L104
+                     203 	.endo	.L105
+                     204 	.text
+                     205 ..gh.f.a.1.e.1:
+                     206 	.endo	..gh.f.a.1.e.1
+                     207 CddPmsm_FluxweakCompensate::
+                     208 .LDW31:
+000000bc e92d4df0    209 	push	{r4-r8,r10-fp,lr}
+000000c0 ed2d8b04    210 	vpush	{d8,d9}
+000000c4 4605        211 	cpy	r5,r0
+000000c6 460c        212 	cpy	r4,r1
+000000c8 4692        213 	mov	r10,r2
+000000ca 461e        214 	cpy	r6,r3
+000000cc f9bdc030    215 	ldrsh	r12,[sp,48]
+000000d0 f9bdb034    216 	ldrsh	fp,[sp,52]
+                     217 .LDW41:
+000000d4 f04f0700    218 	mov	r7,0
+000000d8 f04f0000    219 	mov	r0,0
+000000dc f04f0000    220 	mov	r0,0
+000000e0 f04f0700    221 	mov	r7,0
+000000e4 ed1f9a65*   222 	vldr	s18,.L232
+000000e8 ed5f8a64*   223 	vldr	s17,.L232
+000000ec ed1f8a63*   224 	vldr	s16,.L232
+000000f0 ed5f8a62*   225 	vldr	s17,.L232
+000000f4 ed1f0a61*   226 	vldr	s0,.L232
+000000f8 4660        227 	mov	r0,r12
+                     228 .L235:
+                     229 
+000000fa f000f800*   230 	bl	abs
+000000fe b280        231 	uxth	r0,r0
+00000100 4607        232 	cpy	r7,r0
+00000102 4638        233 	cpy	r0,r7
+
+                                                                      Page 5
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000104 4603        234 	cpy	r3,r0
+00000106 f2400100*   235 	movw	r1,%lo(FluxweakTable_TorqueFactor)
+0000010a f2c00100*   236 	movt	r1,%hi(FluxweakTable_TorqueFactor)
+0000010e 4620        237 	cpy	r0,r4
+00000110 f04f0214    238 	mov	r2,20
+                     239 .L237:
+                     240 
+00000114 f7ffff74*   241 	bl	IntplVarXY_u16_u16Xu16Y_Cnt
+00000118 ee080a90    242 	vmov	s17,r0
+0000011c eef88a68    243 	vcvt.f32.u32	s17,s17
+00000120 f8ba0000    244 	ldrh	r0,[r10]
+00000124 4286        245 	cmp	r6,r0
+00000126 d807*       246 	bhi	.L108
+                     247 ;line93
+                     248 ..lin.17b85b47..28a3bea2.0_8::
+                     249 .LDWlin8:
+00000128 463b        250 	cpy	r3,r7
+0000012a 4629        251 	cpy	r1,r5
+0000012c 4620        252 	cpy	r0,r4
+0000012e f04f0214    253 	mov	r2,20
+                     254 .L239:
+                     255 
+00000132 f7ffff65*   256 	bl	IntplVarXY_u16_u16Xu16Y_Cnt
+00000136 e026*       257 	b	.L110
+                     258 .L108:
+                     259 ;line96
+                     260 ..lin.17b85b47..28a3bea2.0_9::
+                     261 .LDWlin9:
+00000138 f10a0002    262 	add	r0,r10,2
+0000013c 8800        263 	ldrh	r0,[r0]
+0000013e 4286        264 	cmp	r6,r0
+00000140 d809*       265 	bhi	.L111
+                     266 ;line98
+                     267 ..lin.17b85b47..28a3bea2.0_10::
+                     268 .LDWlin10:
+00000142 463b        269 	cpy	r3,r7
+00000144 f1050128    270 	add	r1,r5,40
+00000148 f1040028    271 	add	r0,r4,40
+0000014c f04f0214    272 	mov	r2,20
+                     273 .L241:
+                     274 
+00000150 f7ffff56*   275 	bl	IntplVarXY_u16_u16Xu16Y_Cnt
+00000154 e017*       276 	b	.L110
+                     277 .L111:
+                     278 ;line101
+                     279 ..lin.17b85b47..28a3bea2.0_11::
+                     280 .LDWlin11:
+00000156 f10a0004    281 	add	r0,r10,4
+0000015a 8800        282 	ldrh	r0,[r0]
+0000015c 4286        283 	cmp	r6,r0
+0000015e d809*       284 	bhi	.L114
+                     285 ;line103
+                     286 ..lin.17b85b47..28a3bea2.0_12::
+                     287 .LDWlin12:
+00000160 463b        288 	cpy	r3,r7
+00000162 f1050150    289 	add	r1,r5,80
+00000166 f1040050    290 	add	r0,r4,80
+0000016a f04f0214    291 	mov	r2,20
+                     292 .L243:
+                     293 
+0000016e f7ffff47*   294 	bl	IntplVarXY_u16_u16Xu16Y_Cnt
+
+                                                                      Page 6
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000172 e008*       295 	b	.L110
+                     296 .L114:
+                     297 ;line108
+                     298 ..lin.17b85b47..28a3bea2.0_13::
+                     299 .LDWlin13:
+00000174 463b        300 	cpy	r3,r7
+00000176 f1050150    301 	add	r1,r5,80
+0000017a f1040050    302 	add	r0,r4,80
+0000017e f04f0214    303 	mov	r2,20
+                     304 .L245:
+                     305 
+00000182 f7ffff3d*   306 	bl	IntplVarXY_u16_u16Xu16Y_Cnt
+                     307 .L110:
+00000186 ee090a10    308 	vmov	s18,r0
+0000018a eeb89a49    309 	vcvt.f32.u32	s18,s18
+0000018e ed1f0a3c*   310 	vldr	s0,.L233
+00000192 ee299a00    311 	vmul.f32	s18,s18,s0
+00000196 4658        312 	mov	r0,fp
+                     313 .L247:
+                     314 
+00000198 f000f800*   315 	bl	abs
+0000019c ee000a10    316 	vmov	s0,r0
+000001a0 eeb80ac0    317 	vcvt.f32.s32	s0,s0
+000001a4 eeb40a68    318 	vcmp.f32	s0,s17
+000001a8 eef1fa10    319 	vmrs apsr_nzcv, fpscr	
+000001ac d90b*       320 	bls	.L117
+                     321 ;line116
+                     322 ..lin.17b85b47..28a3bea2.0_14::
+                     323 .LDWlin14:
+000001ae f2400000*   324 	movw	r0,%lo(IsMax_abs_f32p0)
+000001b2 f2c00000*   325 	movt	r0,%hi(IsMax_abs_f32p0)
+000001b6 ed908a00    326 	vldr	s16,[r0]
+000001ba eefd0ae8    327 	vcvt.s32.f32	s1,s17
+000001be ee100a90    328 	vmov	r0,s1
+000001c2 b207        329 	sxth	r7,r0
+000001c4 e015*       330 	b	.L119
+                     331 .L117:
+                     332 ;line121
+                     333 ..lin.17b85b47..28a3bea2.0_15::
+                     334 .LDWlin15:
+000001c6 4658        335 	mov	r0,fp
+                     336 .L249:
+                     337 
+000001c8 f000f800*   338 	bl	abs
+000001cc ee080a10    339 	vmov	s16,r0
+000001d0 eeb88ac8    340 	vcvt.f32.s32	s16,s16
+000001d4 f2400000*   341 	movw	r0,%lo(IsMax_abs_f32p0)
+000001d8 f2c00000*   342 	movt	r0,%hi(IsMax_abs_f32p0)
+000001dc ed900a00    343 	vldr	s0,[r0]
+000001e0 ee208a08    344 	vmul.f32	s16,s0,s16
+000001e4 ee888a28    345 	vdiv.f32	s16,s16,s17
+000001e8 4658        346 	mov	r0,fp
+                     347 .L251:
+                     348 
+000001ea f000f800*   349 	bl	abs
+000001ee b200        350 	sxth	r0,r0
+000001f0 4607        351 	cpy	r7,r0
+                     352 .L119:
+000001f2 ee688a09    353 	vmul.f32	s17,s16,s18
+000001f6 ee686a08    354 	vmul.f32	s13,s16,s16
+000001fa ee685aa8    355 	vmul.f32	s11,s17,s17
+
+                                                                      Page 7
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000001fe ee766ae5    356 	vsub.f32	s13,s13,s11
+00000202 eeb00a66    357 	vmov.f32	s0,s13
+                     358 .L253:
+                     359 
+00000206 f000f800*   360 	bl	sqrtf
+0000020a eeb00a40    361 	vmov.f32	s0,s0
+0000020e eeb00a40    362 	vmov.f32	s0,s0
+00000212 ed1f2a1c*   363 	vldr	s4,.L234
+00000216 eef48a42    364 	vcmp.f32	s17,s4
+0000021a eef1fa10    365 	vmrs apsr_nzcv, fpscr	
+0000021e d901*       366 	bls	.L120
+                     367 ;line130
+                     368 ..lin.17b85b47..28a3bea2.0_16::
+                     369 .LDWlin16:
+00000220 ed5f8a18*   370 	vldr	s17,.L234
+                     371 .L120:
+00000224 ed5f1a17*   372 	vldr	s3,.L234
+00000228 eeb40a61    373 	vcmp.f32	s0,s3
+0000022c eef1fa10    374 	vmrs apsr_nzcv, fpscr	
+00000230 d901*       375 	bls	.L122
+                     376 ;line134
+                     377 ..lin.17b85b47..28a3bea2.0_17::
+                     378 .LDWlin17:
+00000232 ed1f0a14*   379 	vldr	s0,.L234
+                     380 .L122:
+00000236 f1bb0f00    381 	cmp	fp,0
+0000023a da0d*       382 	bge	.L124
+                     383 ;line139
+                     384 ..lin.17b85b47..28a3bea2.0_18::
+                     385 .LDWlin18:
+0000023c eef10a40    386 	vneg.f32	s1,s0
+00000240 f8dd803c    387 	ldr.w	r8,[sp,60]
+00000244 edc80a00    388 	vstr	s1,[r8]
+00000248 f1c70000    389 	rsb	r0,r7,0
+0000024c b200        390 	sxth	r0,r0
+0000024e f8dd8038    391 	ldr.w	r8,[sp,56]
+00000252 f8a80000    392 	strh	r0,[r8]
+00000256 e007*       393 	b	.L126
+                     394 .L124:
+                     395 ;line144
+                     396 ..lin.17b85b47..28a3bea2.0_19::
+                     397 .LDWlin19:
+00000258 f8dd803c    398 	ldr.w	r8,[sp,60]
+0000025c ed880a00    399 	vstr	s0,[r8]
+00000260 f8dd8038    400 	ldr.w	r8,[sp,56]
+00000264 f8a87000    401 	strh	r7,[r8]
+                     402 .L126:
+00000268 eeb11a68    403 	vneg.f32	s2,s17
+0000026c f8dd8040    404 	ldr.w	r8,[sp,64]
+00000270 ed881a00    405 	vstr	s2,[r8]
+                     406 .LDW51:
+00000274 ecbd8b04    407 	vpop	{d8,d9}
+                     408 .L255:
+                     409 
+00000278 e8bd8df0    410 	pop	{r4-r8,r10-fp,pc}
+                     411 __ghs_eofn_CddPmsm_FluxweakCompensate::
+                     412 	.endf	CddPmsm_FluxweakCompensate
+                     413 ;SpeedRpmAbs_u16p0	r7	local
+                     414 ;VehicleSpeedAbs_u16p6	r0	local
+                     415 ;SpeedPowerFactor_u16p0	r0	local
+                     416 ;AimTorque_s16p10	r7	local
+
+                                                                      Page 8
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+                     417 ;PowerFactor_f32p0	s18	local
+                     418 ;TorqueFactor_f32p0	s17	local
+                     419 ;IsRefAbs_f32p0	s16	local
+                     420 ;IdRefAbs_f32p0	s17	local
+                     421 ;IqRefAbs_f32p0	s0	local
+                     422 
+                     423 ;FluxWeakFspTablePowerFactor_ptr	r5	param
+                     424 ;FluxWeakFspTableSpeed_ptr	r4	param
+                     425 ;FluxWeakFspTableVsLimit_u16p6_ptr	r10	param
+                     426 ;VehicleSpeed_u16p6	r6	param
+                     427 ;SpeedRpm_s16p0	r12	param
+                     428 ;RequestTorque_s16p10	fp	param
+                     429 ;AimTorque_s16p10_ptr	[sp,56]	param
+                     430 ;IqRefFlux_f32p0_ptr	[sp,60]	param
+                     431 ;IdRefFlux_f32p0_ptr	[sp,64]	param
+                     432 
+                     433 	.data
+                     434 	.align	4
+00000000 3f8cd4d0    435 IsMax_abs_f32p0::	.data.b	208,212,140,63
+                     436 	.endo	IsMax_abs_f32p0
+                     437 	.section ".ghcalltbl",""
+                     438 	.align	4
+00000000 00000000*   439 .L236:	.data.w	.L235
+                     440 	.endo	.L236
+00000004 00000000*   441 .L238:	.data.w	.L237
+                     442 	.endo	.L238
+00000008 00000000*   443 .L240:	.data.w	.L239
+                     444 	.endo	.L240
+0000000c 00000000*   445 .L242:	.data.w	.L241
+                     446 	.endo	.L242
+00000010 00000000*   447 .L244:	.data.w	.L243
+                     448 	.endo	.L244
+00000014 00000000*   449 .L246:	.data.w	.L245
+                     450 	.endo	.L246
+00000018 00000000*   451 .L248:	.data.w	.L247
+                     452 	.endo	.L248
+0000001c 00000000*   453 .L250:	.data.w	.L249
+                     454 	.endo	.L250
+00000020 00000000*   455 .L252:	.data.w	.L251
+                     456 	.endo	.L252
+00000024 00000000*   457 .L254:	.data.w	.L253
+                     458 	.endo	.L254
+                     459 	.section ".ghrettbl",""
+00000004 00000000*   460 .L256:	.data.w	.L255
+                     461 	.endo	.L256
+                     462 	.text
+                     463 	.align	4
+0000027c 00000000    464 .L232:	.data.w	0
+                     465 	.endo	.L232
+                     466 
+00000280 3a800000    467 .L233:	.data.w	234<<22
+                     468 	.endo	.L233
+                     469 
+00000284 3f8cd4d0    470 .L234:	.data.w	0x3f8cd4d0
+                     471 	.endo	.L234
+                     472 
+                     473 ;IdMax_abs_f32p0	IdMax_abs_f32p0	export
+                     474 ;IqMax_abs_f32p0	IqMax_abs_f32p0	export
+                     475 ;IsMax_abs_f32p0	IsMax_abs_f32p0	export
+                     476 ;FluxweakTable_TorqueFactor	FluxweakTable_TorqueFactor	export
+                     477 
+
+                                                                      Page 9
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+                     478 	.data
+00000004 3f8cd4d0    479 IdMax_abs_f32p0::	.data.b	208,212,140,63
+                     480 	.endo	IdMax_abs_f32p0
+00000008 3f8cd4d0    481 IqMax_abs_f32p0::	.data.b	208,212,140,63
+                     482 	.endo	IqMax_abs_f32p0
+0000000c 243a24a0    483 FluxweakTable_TorqueFactor::	.data.b	160,36,58,36
+00000010 230b23be    484 	.data.b	190,35,11,35
+00000014 20592214    485 	.data.b	20,34,89,32
+00000018 1c001dff    486 	.data.b	255,29,0,28
+0000001c 198f1aab    487 	.data.b	171,26,143,25
+00000020 17b118a4    488 	.data.b	164,24,177,23
+00000024 155c168a    489 	.data.b	138,22,92,21
+00000028 138a145c    490 	.data.b	92,20,138,19
+0000002c 121712c7    491 	.data.b	199,18,23,18
+00000030 110a1182    492 	.data.b	130,17,10,17
+                     493 	.endo	FluxweakTable_TorqueFactor
+                     494 	.ghsnote info, 29, 3, 640
+                     495 	.text
+                     496 ..eof.D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak...44.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild..6B2B35FD..0::
+                     497 	.section	.debug_abbrev		;off: 0
+                     498 .Ldw_abbr_begin:
+                     499 	.section	.debug_str		;off: 0
+                     500 .Ldw_str_begin:
+                     501 	.section	.debug_info		;off: 0
+                     502 .Ldw_begin:
+00000000 000004e4    503 	.data.b	228,4,0,0
+00000004 0002        504 	.data.b	2,0
+00000006 00000000*   505 	.data.w	.Ldw_abbr_begin
+0000000a 04          506 	.data.b	4
+0000000b 01          507 	.data.b	1
+0000000c 00000000*   508 	.data.w	..bof.D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak...44.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild..6B2B35FD..0
+00000010 00000000*   509 	.data.w	..eof.D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak...44.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild..6B2B35FD..0
+                     510 	.section	.debug_str		;off: 0
+00000000 735c2e2e    511 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,100,100,92,80,109,115,109,92,67,100,100,80,109,115,109,70,108,117,120,87,101,97,107,46,99,0
+00000004 425c6372 
+00000008 435c5753 
+0000000c 505c6464 
+00000010 5c6d736d 
+00000014 50646443 
+00000018 466d736d 
+0000001c 5778756c 
+00000020 2e6b6165 
+00000024 0063 
+                     512 	.section	.debug_info		;off: 20
+00000014 00000000*   513 	.data.w	.Ldw_str_begin
+                     514 	.section	.debug_str		;off: 38
+00000026 325c3a44    515 	.data.b	68,58,92,50,48,50,54,92,112,114,111,106,101,99,116,92,89,105,115,104,101,110,103,92,48,50,92,66,117,105,108,100,0
+0000002a 5c363230 
+0000002e 6a6f7270 
+00000032 5c746365 
+00000036 68736959 
+0000003a 5c676e65 
+0000003e 425c3230 
+00000042 646c6975 
+00000046 00 
+                     516 	.section	.debug_info		;off: 24
+00000018 00000000*   517 	.data.w	.Ldw_str_begin+38
+                     518 	.section	.debug_str		;off: 71
+00000047 20534847    519 	.data.b	71,72,83,32,67,32,50,48,50,51,46,49,46,52,32,91,100,117,97,108,93,0
+0000004b 30322043 
+0000004f 312e3332 
+
+                                                                      Page 10
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000053 5b20342e 
+00000057 6c617564 
+0000005b 005d 
+                     520 	.section	.debug_info		;off: 28
+0000001c 00000000*   521 	.data.w	.Ldw_str_begin+71
+00000020 0001        522 	.data.b	1,0
+00000022 00000000*   523 	.data.w	.Ldw_line_begin
+00000026 00000000*   524 	.data.w	.Ldw_macinfo_begin
+0000002a 00          525 	.data.b	0
+                     526 
+                     527 	.section	.debug_abbrev		;off: 0
+00000000 01          528 	.data.b	1
+00000001 11          529 	.data.b	17
+00000002 01          530 	.data.b	1
+00000003 0111        531 	.data.b	17,1
+00000005 0112        532 	.data.b	18,1
+00000007 0e03        533 	.data.b	3,14
+00000009 0e1b        534 	.data.b	27,14
+0000000b 0e25        535 	.data.b	37,14
+0000000d 0513        536 	.data.b	19,5
+0000000f 0610        537 	.data.b	16,6
+00000011 0643        538 	.data.b	67,6
+00000013 0b42        539 	.data.b	66,11
+00000015 0000        540 	.data.b	0,0
+                     541 
+                     542 	.section	.debug_line		;off: 0
+                     543 .Ldw_line_begin:
+00000000 00000549    544 	.data.b	73,5,0,0
+00000004 0002        545 	.data.b	2,0
+00000006 0000042b    546 	.data.b	43,4,0,0
+0000000a 01          547 	.data.b	1
+0000000b 00          548 	.data.b	0
+0000000c 00          549 	.data.b	0
+0000000d 04          550 	.data.b	4
+0000000e 0a          551 	.data.b	10
+0000000f 010100      552 	.data.b	0,1,1
+00000012 000101      553 	.data.b	1,1,0
+00000015 010000      554 	.data.b	0,0,1
+00000018 00          555 	.data.b	0
+00000019 735c2e2e    556 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,100,100,92,80,109,115,109,92,67,100,100,80,109,115,109,70,108,117,120,87,101,97,107,46,99,0
+0000001d 425c6372 
+00000021 435c5753 
+00000025 505c6464 
+00000029 5c6d736d 
+0000002d 50646443 
+00000031 466d736d 
+00000035 5778756c 
+00000039 2e6b6165 
+0000003d 0063 
+0000003f 000000      557 	.data.b	0,0,0
+00000042 735c2e2e    558 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,100,100,92,80,109,115,109,92,67,100,100,80,109,115,109,70,108,117,120,119,101,97,107,46,104,0
+00000046 425c6372 
+0000004a 435c5753 
+0000004e 505c6464 
+00000052 5c6d736d 
+00000056 50646443 
+0000005a 466d736d 
+0000005e 7778756c 
+00000062 2e6b6165 
+00000066 0068 
+00000068 000000      559 	.data.b	0,0,0
+
+                                                                      Page 11
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+0000006b 735c2e2e    560 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,83,116,100,95,84,121,112,101,115,46,104,0
+0000006f 435c6372 
+00000073 6d6d6d6f 
+00000077 6e496e6f 
+0000007b 64756c63 
+0000007f 74535c65 
+00000083 79545f64 
+00000087 2e736570 
+0000008b 0068 
+0000008d 000000      561 	.data.b	0,0,0
+00000090 735c2e2e    562 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,80,108,97,116,102,111,114,109,95,84,121,112,101,115,46,104,0
+00000094 435c6372 
+00000098 6d6d6d6f 
+0000009c 6e496e6f 
+000000a0 64756c63 
+000000a4 6c505c65 
+000000a8 6f667461 
+000000ac 545f6d72 
+000000b0 73657079 
+000000b4 00682e 
+000000b7 000000      563 	.data.b	0,0,0
+000000ba 735c2e2e    564 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,46,104,0
+000000be 435c6372 
+000000c2 6d6d6d6f 
+000000c6 6e496e6f 
+000000ca 64756c63 
+000000ce 6f435c65 
+000000d2 6c69706d 
+000000d6 682e7265 
+000000da 00 
+000000db 000000      565 	.data.b	0,0,0
+000000de 735c2e2e    566 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,95,67,102,103,46,104,0
+000000e2 435c6372 
+000000e6 6d6d6d6f 
+000000ea 6e496e6f 
+000000ee 64756c63 
+000000f2 6f435c65 
+000000f6 6c69706d 
+000000fa 435f7265 
+000000fe 682e6766 
+00000102 00 
+00000103 000000      567 	.data.b	0,0,0
+00000106 735c2e2e    568 	.data.b	46,46,92,115,114,99,92,66,83,87,92,77,67,65,76,92,66,97,115,101,92,105,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,68,101,102,105,110,105,116,105,111,110,46,104,0
+0000010a 425c6372 
+0000010e 4d5c5753 
+00000112 5c4c4143 
+00000116 65736142 
+0000011a 636e695c 
+0000011e 6564756c 
+00000122 6d6f435c 
+00000126 656c6970 
+0000012a 66654472 
+0000012e 74696e69 
+00000132 2e6e6f69 
+00000136 0068 
+00000138 000000      569 	.data.b	0,0,0
+0000013b 735c2e2e    570 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,100,100,92,80,109,115,109,92,67,100,100,80,109,115,109,70,111,99,46,104,0
+0000013f 425c6372 
+00000143 435c5753 
+00000147 505c6464 
+0000014b 5c6d736d 
+
+                                                                      Page 12
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+0000014f 50646443 
+00000153 466d736d 
+00000157 682e636f 
+0000015b 00 
+0000015c 000000      571 	.data.b	0,0,0
+0000015f 735c2e2e    572 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,100,100,92,80,109,115,109,92,67,100,100,80,109,115,109,67,114,110,116,46,104,0
+00000163 425c6372 
+00000167 435c5753 
+0000016b 505c6464 
+0000016f 5c6d736d 
+00000173 50646443 
+00000177 436d736d 
+0000017b 2e746e72 
+0000017f 0068 
+00000181 000000      573 	.data.b	0,0,0
+00000184 735c2e2e    574 	.data.b	46,46,92,115,114,99,92,66,83,87,92,77,67,65,76,92,67,111,109,109,111,110,92,105,110,99,108,117,100,101,92,80,108,97,116,102,111,114,109,95,84,121,112,101,115,46,104,0
+00000188 425c6372 
+0000018c 4d5c5753 
+00000190 5c4c4143 
+00000194 6d6d6f43 
+00000198 695c6e6f 
+0000019c 756c636e 
+000001a0 505c6564 
+000001a4 6674616c 
+000001a8 5f6d726f 
+000001ac 65707954 
+000001b0 00682e73 
+000001b4 000000      575 	.data.b	0,0,0
+000001b7 735c2e2e    576 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,100,100,92,80,109,115,109,92,67,100,100,80,109,115,109,67,114,110,116,95,67,102,103,46,104,0
+000001bb 425c6372 
+000001bf 435c5753 
+000001c3 505c6464 
+000001c7 5c6d736d 
+000001cb 50646443 
+000001cf 436d736d 
+000001d3 5f746e72 
+000001d7 2e676643 
+000001db 0068 
+000001dd 000000      577 	.data.b	0,0,0
+000001e0 735c2e2e    578 	.data.b	46,46,92,115,114,99,92,82,84,69,92,65,80,80,92,77,111,116,111,114,95,67,102,103,46,104,0
+000001e4 525c6372 
+000001e8 415c4554 
+000001ec 4d5c5050 
+000001f0 726f746f 
+000001f4 6766435f 
+000001f8 00682e 
+000001fb 000000      579 	.data.b	0,0,0
+000001fe 735c2e2e    580 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,100,100,92,73,111,72,119,65,98,92,65,100,99,92,65,100,99,95,65,112,105,95,67,102,103,46,104,0
+00000202 425c6372 
+00000206 435c5753 
+0000020a 495c6464 
+0000020e 4177486f 
+00000212 64415c62 
+00000216 64415c63 
+0000021a 70415f63 
+0000021e 66435f69 
+00000222 00682e67 
+00000226 000000      581 	.data.b	0,0,0
+00000229 735c2e2e    582 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,100,100,92,80,109,115,109,92,67,100,100,80,109,115,109,70,111,99,95,67,102,103,46,104,0
+0000022d 425c6372 
+00000231 435c5753 
+
+                                                                      Page 13
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000235 505c6464 
+00000239 5c6d736d 
+0000023d 50646443 
+00000241 466d736d 
+00000245 435f636f 
+00000249 682e6766 
+0000024d 00 
+0000024e 000000      583 	.data.b	0,0,0
+00000251 735c2e2e    584 	.data.b	46,46,92,115,114,99,92,82,84,69,92,82,116,101,92,82,116,101,95,84,121,112,101,46,104,0
+00000255 525c6372 
+00000259 525c4554 
+0000025d 525c6574 
+00000261 545f6574 
+00000265 2e657079 
+00000269 0068 
+0000026b 000000      585 	.data.b	0,0,0
+0000026e 735c2e2e    586 	.data.b	46,46,92,115,114,99,92,82,84,69,92,82,116,101,92,82,116,101,46,104,0
+00000272 525c6372 
+00000276 525c4554 
+0000027a 525c6574 
+0000027e 682e6574 
+00000282 00 
+00000283 000000      587 	.data.b	0,0,0
+00000286 735c2e2e    588 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,83,116,97,99,107,95,84,121,112,101,115,46,104,0
+0000028a 435c6372 
+0000028e 6d6d6d6f 
+00000292 6e496e6f 
+00000296 64756c63 
+0000029a 6f435c65 
+0000029e 6174536d 
+000002a2 545f6b63 
+000002a6 73657079 
+000002aa 00682e 
+000002ad 000000      589 	.data.b	0,0,0
+000002b0 735c2e2e    590 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,67,111,109,83,116,97,99,107,95,67,102,103,46,104,0
+000002b4 425c6372 
+000002b8 435c5753 
+000002bc 69666e6f 
+000002c0 53425c67 
+000002c4 6f435f57 
+000002c8 6769666e 
+000002cc 6d6f435c 
+000002d0 63617453 
+000002d4 66435f6b 
+000002d8 00682e67 
+000002dc 000000      591 	.data.b	0,0,0
+000002df 735c2e2e    592 	.data.b	46,46,92,115,114,99,92,66,83,87,92,76,105,98,114,97,114,105,101,115,92,73,83,116,100,92,105,115,116,100,95,108,105,98,46,104,0
+000002e3 425c6372 
+000002e7 4c5c5753 
+000002eb 61726269 
+000002ef 73656972 
+000002f3 7453495c 
+000002f7 73695c64 
+000002fb 6c5f6474 
+000002ff 682e6269 
+00000303 00 
+00000304 000000      593 	.data.b	0,0,0
+00000307 735c2e2e    594 	.data.b	46,46,92,115,114,99,92,82,84,69,92,83,116,97,116,105,99,67,111,100,101,92,83,99,104,77,46,104,0
+0000030b 525c6372 
+0000030f 535c4554 
+00000313 69746174 
+
+                                                                      Page 14
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000317 646f4363 
+0000031b 63535c65 
+0000031f 682e4d68 
+00000323 00 
+00000324 000000      595 	.data.b	0,0,0
+00000327 735c2e2e    596 	.data.b	46,46,92,115,114,99,92,82,84,69,92,83,116,97,116,105,99,67,111,100,101,92,83,99,104,77,95,84,121,112,101,46,104,0
+0000032b 525c6372 
+0000032f 535c4554 
+00000333 69746174 
+00000337 646f4363 
+0000033b 63535c65 
+0000033f 545f4d68 
+00000343 2e657079 
+00000347 0068 
+00000349 000000      597 	.data.b	0,0,0
+0000034c 675c3a43    598 	.data.b	67,58,92,103,104,115,92,99,111,109,112,95,50,48,50,51,49,52,92,97,110,115,105,92,109,97,116,104,46,104,0
+00000350 635c7368 
+00000354 5f706d6f 
+00000358 33323032 
+0000035c 615c3431 
+00000360 5c69736e 
+00000364 6874616d 
+00000368 00682e 
+0000036b 000000      599 	.data.b	0,0,0
+0000036e 675c3a43    600 	.data.b	67,58,92,103,104,115,92,99,111,109,112,95,50,48,50,51,49,52,92,97,110,115,105,92,103,104,115,95,102,112,99,108,97,115,115,105,102,121,46,104,0
+00000372 635c7368 
+00000376 5f706d6f 
+0000037a 33323032 
+0000037e 615c3431 
+00000382 5c69736e 
+00000386 5f736867 
+0000038a 6c637066 
+0000038e 69737361 
+00000392 682e7966 
+00000396 00 
+00000397 000000      601 	.data.b	0,0,0
+0000039a 675c3a43    602 	.data.b	67,58,92,103,104,115,92,99,111,109,112,95,50,48,50,51,49,52,92,97,110,115,105,92,115,116,100,108,105,98,46,104,0
+0000039e 635c7368 
+000003a2 5f706d6f 
+000003a6 33323032 
+000003aa 615c3431 
+000003ae 5c69736e 
+000003b2 6c647473 
+000003b6 682e6269 
+000003ba 00 
+000003bb 000000      603 	.data.b	0,0,0
+000003be 675c3a43    604 	.data.b	67,58,92,103,104,115,92,99,111,109,112,95,50,48,50,51,49,52,92,97,110,115,105,92,103,104,115,95,110,117,108,108,46,104,0
+000003c2 635c7368 
+000003c6 5f706d6f 
+000003ca 33323032 
+000003ce 615c3431 
+000003d2 5c69736e 
+000003d6 5f736867 
+000003da 6c6c756e 
+000003de 00682e 
+000003e1 000000      605 	.data.b	0,0,0
+000003e4 675c3a43    606 	.data.b	67,58,92,103,104,115,92,99,111,109,112,95,50,48,50,51,49,52,92,97,110,115,105,92,103,104,115,95,119,99,104,97,114,46,104,0
+000003e8 635c7368 
+000003ec 5f706d6f 
+000003f0 33323032 
+000003f4 615c3431 
+
+                                                                      Page 15
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000003f8 5c69736e 
+000003fc 5f736867 
+00000400 61686377 
+00000404 00682e72 
+00000408 000000      607 	.data.b	0,0,0
+0000040b 675c3a43    608 	.data.b	67,58,92,103,104,115,92,99,111,109,112,95,50,48,50,51,49,52,92,97,110,115,105,92,103,104,115,95,97,110,110,101,120,95,107,46,104,0
+0000040f 635c7368 
+00000413 5f706d6f 
+00000417 33323032 
+0000041b 615c3431 
+0000041f 5c69736e 
+00000423 5f736867 
+00000427 656e6e61 
+0000042b 2e6b5f78 
+0000042f 0068 
+00000431 000000      609 	.data.b	0,0,0
+00000434 00          610 	.data.b	0
+                     611 	.section	.debug_macinfo		;off: 0
+                     612 .Ldw_macinfo_begin:
+                     613 	.section	.debug_frame		;off: 0
+                     614 .Ldw_frame_begin:
+00000000 0000008c    615 	.data.b	140,0,0,0
+00000004 ffffffff    616 	.data.b	255,255,255,255
+00000008 01          617 	.data.b	1
+00000009 00          618 	.data.b	0
+0000000a 01          619 	.data.b	1
+0000000b 01          620 	.data.b	1
+0000000c 00          621 	.data.b	0
+0000000d 0c          622 	.data.b	12
+0000000e 0d          623 	.data.b	13
+0000000f 00          624 	.data.b	0
+00000010 07          625 	.data.b	7
+00000011 00          626 	.data.b	0
+00000012 07          627 	.data.b	7
+00000013 01          628 	.data.b	1
+00000014 07          629 	.data.b	7
+00000015 02          630 	.data.b	2
+00000016 07          631 	.data.b	7
+00000017 03          632 	.data.b	3
+00000018 07          633 	.data.b	7
+00000019 04          634 	.data.b	4
+0000001a 07          635 	.data.b	7
+0000001b 05          636 	.data.b	5
+0000001c 07          637 	.data.b	7
+0000001d 06          638 	.data.b	6
+0000001e 07          639 	.data.b	7
+0000001f 07          640 	.data.b	7
+00000020 07          641 	.data.b	7
+00000021 08          642 	.data.b	8
+00000022 07          643 	.data.b	7
+00000023 09          644 	.data.b	9
+00000024 07          645 	.data.b	7
+00000025 0a          646 	.data.b	10
+00000026 07          647 	.data.b	7
+00000027 0b          648 	.data.b	11
+00000028 07          649 	.data.b	7
+00000029 0c          650 	.data.b	12
+0000002a 07          651 	.data.b	7
+0000002b 0d          652 	.data.b	13
+0000002c 07          653 	.data.b	7
+0000002d 0e          654 	.data.b	14
+
+                                                                      Page 16
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+0000002e 07          655 	.data.b	7
+0000002f 0f          656 	.data.b	15
+00000030 07          657 	.data.b	7
+00000031 10          658 	.data.b	16
+00000032 07          659 	.data.b	7
+00000033 11          660 	.data.b	17
+00000034 07          661 	.data.b	7
+00000035 12          662 	.data.b	18
+00000036 07          663 	.data.b	7
+00000037 13          664 	.data.b	19
+00000038 07          665 	.data.b	7
+00000039 14          666 	.data.b	20
+0000003a 07          667 	.data.b	7
+0000003b 15          668 	.data.b	21
+0000003c 07          669 	.data.b	7
+0000003d 16          670 	.data.b	22
+0000003e 07          671 	.data.b	7
+0000003f 17          672 	.data.b	23
+00000040 07          673 	.data.b	7
+00000041 18          674 	.data.b	24
+00000042 07          675 	.data.b	7
+00000043 19          676 	.data.b	25
+00000044 07          677 	.data.b	7
+00000045 1a          678 	.data.b	26
+00000046 07          679 	.data.b	7
+00000047 1b          680 	.data.b	27
+00000048 07          681 	.data.b	7
+00000049 1c          682 	.data.b	28
+0000004a 07          683 	.data.b	7
+0000004b 1d          684 	.data.b	29
+0000004c 07          685 	.data.b	7
+0000004d 1e          686 	.data.b	30
+0000004e 07          687 	.data.b	7
+0000004f 1f          688 	.data.b	31
+00000050 07          689 	.data.b	7
+00000051 20          690 	.data.b	32
+00000052 07          691 	.data.b	7
+00000053 21          692 	.data.b	33
+00000054 07          693 	.data.b	7
+00000055 22          694 	.data.b	34
+00000056 07          695 	.data.b	7
+00000057 23          696 	.data.b	35
+00000058 07          697 	.data.b	7
+00000059 24          698 	.data.b	36
+0000005a 07          699 	.data.b	7
+0000005b 25          700 	.data.b	37
+0000005c 07          701 	.data.b	7
+0000005d 26          702 	.data.b	38
+0000005e 07          703 	.data.b	7
+0000005f 27          704 	.data.b	39
+00000060 07          705 	.data.b	7
+00000061 28          706 	.data.b	40
+00000062 07          707 	.data.b	7
+00000063 29          708 	.data.b	41
+00000064 07          709 	.data.b	7
+00000065 2a          710 	.data.b	42
+00000066 07          711 	.data.b	7
+00000067 2b          712 	.data.b	43
+00000068 07          713 	.data.b	7
+00000069 2c          714 	.data.b	44
+0000006a 07          715 	.data.b	7
+
+                                                                      Page 17
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+0000006b 2d          716 	.data.b	45
+0000006c 07          717 	.data.b	7
+0000006d 2e          718 	.data.b	46
+0000006e 07          719 	.data.b	7
+0000006f 2f          720 	.data.b	47
+00000070 07          721 	.data.b	7
+00000071 30          722 	.data.b	48
+00000072 07          723 	.data.b	7
+00000073 31          724 	.data.b	49
+00000074 07          725 	.data.b	7
+00000075 32          726 	.data.b	50
+00000076 07          727 	.data.b	7
+00000077 33          728 	.data.b	51
+00000078 07          729 	.data.b	7
+00000079 34          730 	.data.b	52
+0000007a 07          731 	.data.b	7
+0000007b 35          732 	.data.b	53
+0000007c 07          733 	.data.b	7
+0000007d 36          734 	.data.b	54
+0000007e 07          735 	.data.b	7
+0000007f 37          736 	.data.b	55
+00000080 07          737 	.data.b	7
+00000081 38          738 	.data.b	56
+00000082 07          739 	.data.b	7
+00000083 39          740 	.data.b	57
+00000084 07          741 	.data.b	7
+00000085 3a          742 	.data.b	58
+00000086 07          743 	.data.b	7
+00000087 3b          744 	.data.b	59
+00000088 07          745 	.data.b	7
+00000089 3c          746 	.data.b	60
+0000008a 07          747 	.data.b	7
+0000008b 3d          748 	.data.b	61
+0000008c 07          749 	.data.b	7
+0000008d 3e          750 	.data.b	62
+0000008e 07          751 	.data.b	7
+0000008f 3f          752 	.data.b	63
+                     753 	.section	.debug_info		;off: 43
+0000002b 2a          754 	.data.b	42
+                     755 	.section	.debug_str		;off: 93
+0000005d 00746e69    756 	.data.b	105,110,116,0
+                     757 	.section	.debug_info		;off: 44
+0000002c 00000000*   758 	.data.w	.Ldw_str_begin+93
+00000030 05          759 	.data.b	5
+00000031 04          760 	.data.b	4
+                     761 
+                     762 	.section	.debug_abbrev		;off: 23
+00000017 2a          763 	.data.b	42
+00000018 24          764 	.data.b	36
+00000019 00          765 	.data.b	0
+0000001a 0e03        766 	.data.b	3,14
+0000001c 0b3e        767 	.data.b	62,11
+0000001e 0b0b        768 	.data.b	11,11
+00000020 0000        769 	.data.b	0,0
+                     770 
+                     771 	.section	.debug_info		;off: 50
+00000032 2a          772 	.data.b	42
+                     773 	.section	.debug_str		;off: 97
+00000061 616f6c66    774 	.data.b	102,108,111,97,116,0
+00000065 0074 
+                     775 	.section	.debug_info		;off: 51
+
+                                                                      Page 18
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000033 00000000*   776 	.data.w	.Ldw_str_begin+97
+00000037 04          777 	.data.b	4
+00000038 04          778 	.data.b	4
+                     779 
+00000039 2a          780 	.data.b	42
+                     781 	.section	.debug_str		;off: 103
+00000067 69736e75    782 	.data.b	117,110,115,105,103,110,101,100,32,105,110,116,0
+0000006b 64656e67 
+0000006f 746e6920 
+00000073 00 
+                     783 	.section	.debug_info		;off: 58
+0000003a 00000000*   784 	.data.w	.Ldw_str_begin+103
+0000003e 07          785 	.data.b	7
+0000003f 04          786 	.data.b	4
+                     787 
+00000040 2a          788 	.data.b	42
+                     789 	.section	.debug_str		;off: 116
+00000074 69736e75    790 	.data.b	117,110,115,105,103,110,101,100,32,115,104,111,114,116,0
+00000078 64656e67 
+0000007c 6f687320 
+00000080 007472 
+                     791 	.section	.debug_info		;off: 65
+00000041 00000000*   792 	.data.w	.Ldw_str_begin+116
+00000045 07          793 	.data.b	7
+00000046 02          794 	.data.b	2
+                     795 
+00000047 2f          796 	.data.b	47
+00000048 00000000*   797 	.data.w	.Ldw_begin+353
+                     798 
+                     799 	.section	.debug_abbrev		;off: 34
+00000022 2f          800 	.data.b	47
+00000023 26          801 	.data.b	38
+00000024 00          802 	.data.b	0
+00000025 1049        803 	.data.b	73,16
+00000027 0000        804 	.data.b	0,0
+                     805 
+                     806 	.section	.debug_info		;off: 76
+0000004c 35          807 	.data.b	53
+0000004d 00000000*   808 	.data.w	.Ldw_begin+71
+                     809 
+                     810 	.section	.debug_abbrev		;off: 41
+00000029 35          811 	.data.b	53
+0000002a 0f          812 	.data.b	15
+0000002b 00          813 	.data.b	0
+0000002c 1049        814 	.data.b	73,16
+0000002e 0000        815 	.data.b	0,0
+                     816 
+                     817 	.section	.debug_info		;off: 81
+00000051 4a          818 	.data.b	74
+00000052 00000000*   819 	.data.w	.Ldw_begin+353
+00000056 01          820 	.data.b	1
+                     821 
+                     822 	.section	.debug_abbrev		;off: 48
+00000030 4a          823 	.data.b	74
+00000031 15          824 	.data.b	21
+00000032 01          825 	.data.b	1
+00000033 1049        826 	.data.b	73,16
+00000035 0c27        827 	.data.b	39,12
+00000037 0000        828 	.data.b	0,0
+                     829 
+                     830 	.section	.debug_info		;off: 87
+
+                                                                      Page 19
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000057 17          831 	.data.b	23
+00000058 00000000*   832 	.data.w	.Ldw_begin+76
+0000005c 00          833 	.data.b	0
+                     834 
+                     835 	.section	.debug_abbrev		;off: 57
+00000039 17          836 	.data.b	23
+0000003a 05          837 	.data.b	5
+0000003b 00          838 	.data.b	0
+0000003c 1049        839 	.data.b	73,16
+0000003e 0c4b        840 	.data.b	75,12
+00000040 0000        841 	.data.b	0,0
+                     842 
+                     843 	.section	.debug_info		;off: 93
+0000005d 17          844 	.data.b	23
+0000005e 00000000*   845 	.data.w	.Ldw_begin+76
+00000062 00          846 	.data.b	0
+                     847 
+00000063 17          848 	.data.b	23
+00000064 00000000*   849 	.data.w	.Ldw_begin+353
+00000068 00          850 	.data.b	0
+                     851 
+00000069 17          852 	.data.b	23
+0000006a 00000000*   853 	.data.w	.Ldw_begin+353
+0000006e 00          854 	.data.b	0
+                     855 
+0000006f 00          856 	.data.b	0
+                     857 
+00000070 2a          858 	.data.b	42
+                     859 	.section	.debug_str		;off: 131
+00000083 676e6f6c    860 	.data.b	108,111,110,103,0
+00000087 00 
+                     861 	.section	.debug_info		;off: 113
+00000071 00000000*   862 	.data.w	.Ldw_str_begin+131
+00000075 05          863 	.data.b	5
+00000076 04          864 	.data.b	4
+                     865 
+00000077 35          866 	.data.b	53
+00000078 00000000*   867 	.data.w	.Ldw_begin+460
+                     868 
+0000007c 35          869 	.data.b	53
+0000007d 00000000*   870 	.data.w	.Ldw_begin+527
+                     871 
+00000081 35          872 	.data.b	53
+00000082 00000000*   873 	.data.w	.Ldw_begin+353
+                     874 
+00000086 2a          875 	.data.b	42
+                     876 	.section	.debug_str		;off: 136
+00000088 726f6873    877 	.data.b	115,104,111,114,116,0
+0000008c 0074 
+                     878 	.section	.debug_info		;off: 135
+00000087 00000000*   879 	.data.w	.Ldw_str_begin+136
+0000008b 05          880 	.data.b	5
+0000008c 02          881 	.data.b	2
+                     882 
+0000008d 35          883 	.data.b	53
+0000008e 00000000*   884 	.data.w	.Ldw_begin+366
+                     885 
+00000092 35          886 	.data.b	53
+00000093 00000000*   887 	.data.w	.Ldw_begin+392
+                     888 
+00000097 4b          889 	.data.b	75
+
+                                                                      Page 20
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000098 01          890 	.data.b	1
+                     891 
+                     892 	.section	.debug_abbrev		;off: 66
+00000042 4b          893 	.data.b	75
+00000043 15          894 	.data.b	21
+00000044 01          895 	.data.b	1
+00000045 0c27        896 	.data.b	39,12
+00000047 0000        897 	.data.b	0,0
+                     898 
+                     899 	.section	.debug_info		;off: 153
+00000099 17          900 	.data.b	23
+0000009a 00000000*   901 	.data.w	.Ldw_begin+119
+0000009e 00          902 	.data.b	0
+                     903 
+0000009f 17          904 	.data.b	23
+000000a0 00000000*   905 	.data.w	.Ldw_begin+124
+000000a4 00          906 	.data.b	0
+                     907 
+000000a5 17          908 	.data.b	23
+000000a6 00000000*   909 	.data.w	.Ldw_begin+129
+000000aa 00          910 	.data.b	0
+                     911 
+000000ab 17          912 	.data.b	23
+000000ac 00000000*   913 	.data.w	.Ldw_begin+353
+000000b0 00          914 	.data.b	0
+                     915 
+000000b1 17          916 	.data.b	23
+000000b2 00000000*   917 	.data.w	.Ldw_begin+366
+000000b6 00          918 	.data.b	0
+                     919 
+000000b7 17          920 	.data.b	23
+000000b8 00000000*   921 	.data.w	.Ldw_begin+366
+000000bc 00          922 	.data.b	0
+                     923 
+000000bd 17          924 	.data.b	23
+000000be 00000000*   925 	.data.w	.Ldw_begin+141
+000000c2 00          926 	.data.b	0
+                     927 
+000000c3 17          928 	.data.b	23
+000000c4 00000000*   929 	.data.w	.Ldw_begin+146
+000000c8 00          930 	.data.b	0
+                     931 
+000000c9 17          932 	.data.b	23
+000000ca 00000000*   933 	.data.w	.Ldw_begin+146
+000000ce 00          934 	.data.b	0
+                     935 
+000000cf 00          936 	.data.b	0
+                     937 
+000000d0 40          938 	.data.b	64
+000000d1 00          939 	.data.b	0
+000000d2 28          940 	.data.b	40
+000000d3 00000000*   941 	.data.w	.Ldw_begin+353
+                     942 
+                     943 	.section	.debug_abbrev		;off: 73
+00000049 40          944 	.data.b	64
+0000004a 01          945 	.data.b	1
+0000004b 01          946 	.data.b	1
+0000004c 0b09        947 	.data.b	9,11
+0000004e 0f0b        948 	.data.b	11,15
+00000050 1049        949 	.data.b	73,16
+00000052 0000        950 	.data.b	0,0
+
+                                                                      Page 21
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+                     951 
+                     952 	.section	.debug_info		;off: 215
+000000d7 38          953 	.data.b	56
+000000d8 00000000*   954 	.data.w	.Ldw_begin+43
+000000dc 04          955 	.data.b	4
+000000dd 00          956 	.data.b	0
+000000de 13          957 	.data.b	19
+                     958 
+                     959 	.section	.debug_abbrev		;off: 84
+00000054 38          960 	.data.b	56
+00000055 21          961 	.data.b	33
+00000056 00          962 	.data.b	0
+00000057 1049        963 	.data.b	73,16
+00000059 0f0b        964 	.data.b	11,15
+0000005b 0d22        965 	.data.b	34,13
+0000005d 0d2f        966 	.data.b	47,13
+0000005f 0000        967 	.data.b	0,0
+                     968 
+                     969 	.section	.debug_info		;off: 223
+000000df 00          970 	.data.b	0
+                     971 
+000000e0 40          972 	.data.b	64
+000000e1 00          973 	.data.b	0
+000000e2 28          974 	.data.b	40
+000000e3 00000000*   975 	.data.w	.Ldw_begin+353
+                     976 
+000000e7 38          977 	.data.b	56
+000000e8 00000000*   978 	.data.w	.Ldw_begin+43
+000000ec 04          979 	.data.b	4
+000000ed 00          980 	.data.b	0
+000000ee 13          981 	.data.b	19
+                     982 
+000000ef 00          983 	.data.b	0
+                     984 
+000000f0 40          985 	.data.b	64
+000000f1 00          986 	.data.b	0
+000000f2 28          987 	.data.b	40
+000000f3 00000000*   988 	.data.w	.Ldw_begin+353
+                     989 
+000000f7 38          990 	.data.b	56
+000000f8 00000000*   991 	.data.w	.Ldw_begin+43
+000000fc 04          992 	.data.b	4
+000000fd 00          993 	.data.b	0
+000000fe 13          994 	.data.b	19
+                     995 
+000000ff 00          996 	.data.b	0
+                     997 
+00000100 40          998 	.data.b	64
+00000101 00          999 	.data.b	0
+00000102 28         1000 	.data.b	40
+00000103 00000000*  1001 	.data.w	.Ldw_begin+353
+                    1002 
+00000107 38         1003 	.data.b	56
+00000108 00000000*  1004 	.data.w	.Ldw_begin+43
+0000010c 04         1005 	.data.b	4
+0000010d 00         1006 	.data.b	0
+0000010e 13         1007 	.data.b	19
+                    1008 
+0000010f 00         1009 	.data.b	0
+                    1010 
+00000110 40         1011 	.data.b	64
+
+                                                                      Page 22
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000111 00         1012 	.data.b	0
+00000112 28         1013 	.data.b	40
+00000113 00000000*  1014 	.data.w	.Ldw_begin+353
+                    1015 
+00000117 38         1016 	.data.b	56
+00000118 00000000*  1017 	.data.w	.Ldw_begin+43
+0000011c 04         1018 	.data.b	4
+0000011d 00         1019 	.data.b	0
+0000011e 13         1020 	.data.b	19
+                    1021 
+0000011f 00         1022 	.data.b	0
+                    1023 
+00000120 40         1024 	.data.b	64
+00000121 00         1025 	.data.b	0
+00000122 28         1026 	.data.b	40
+00000123 00000000*  1027 	.data.w	.Ldw_begin+353
+                    1028 
+00000127 38         1029 	.data.b	56
+00000128 00000000*  1030 	.data.w	.Ldw_begin+43
+0000012c 04         1031 	.data.b	4
+0000012d 00         1032 	.data.b	0
+0000012e 13         1033 	.data.b	19
+                    1034 
+0000012f 00         1035 	.data.b	0
+                    1036 
+00000130 2a         1037 	.data.b	42
+                    1038 	.section	.debug_str		;off: 142
+0000008e 676e6f6c   1039 	.data.b	108,111,110,103,0
+00000092 00 
+                    1040 	.section	.debug_info		;off: 305
+00000131 00000000*  1041 	.data.w	.Ldw_str_begin+142
+00000135 05         1042 	.data.b	5
+00000136 04         1043 	.data.b	4
+                    1044 
+00000137 40         1045 	.data.b	64
+00000138 00         1046 	.data.b	0
+00000139 28         1047 	.data.b	40
+0000013a 00000000*  1048 	.data.w	.Ldw_begin+353
+                    1049 
+0000013e 38         1050 	.data.b	56
+0000013f 00000000*  1051 	.data.w	.Ldw_begin+43
+00000143 04         1052 	.data.b	4
+00000144 00         1053 	.data.b	0
+00000145 13         1054 	.data.b	19
+                    1055 
+00000146 00         1056 	.data.b	0
+                    1057 
+00000147 4a         1058 	.data.b	74
+00000148 00000000*  1059 	.data.w	.Ldw_begin+50
+0000014c 01         1060 	.data.b	1
+                    1061 
+0000014d 17         1062 	.data.b	23
+0000014e 00000000*  1063 	.data.w	.Ldw_begin+50
+00000152 00         1064 	.data.b	0
+                    1065 
+00000153 00         1066 	.data.b	0
+                    1067 
+00000154 4a         1068 	.data.b	74
+00000155 00000000*  1069 	.data.w	.Ldw_begin+43
+00000159 01         1070 	.data.b	1
+                    1071 
+
+                                                                      Page 23
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+0000015a 17         1072 	.data.b	23
+0000015b 00000000*  1073 	.data.w	.Ldw_begin+43
+0000015f 00         1074 	.data.b	0
+                    1075 
+00000160 00         1076 	.data.b	0
+                    1077 
+00000161 2d         1078 	.data.b	45
+                    1079 	.section	.debug_str		;off: 147
+00000093 746e6975   1080 	.data.b	117,105,110,116,49,54,0
+00000097 003631 
+                    1081 	.section	.debug_info		;off: 354
+00000162 00000000*  1082 	.data.w	.Ldw_str_begin+147
+00000166 02b9       1083 	.data.b	185,2
+00000168 18         1084 	.data.b	24
+00000169 04         1085 	.data.b	4
+0000016a 00000000*  1086 	.data.w	.Ldw_begin+64
+                    1087 
+                    1088 	.section	.debug_abbrev		;off: 97
+00000061 2d         1089 	.data.b	45
+00000062 16         1090 	.data.b	22
+00000063 00         1091 	.data.b	0
+00000064 0e03       1092 	.data.b	3,14
+00000066 0f3b       1093 	.data.b	59,15
+00000068 0f39       1094 	.data.b	57,15
+0000006a 0f3a       1095 	.data.b	58,15
+0000006c 1049       1096 	.data.b	73,16
+0000006e 0000       1097 	.data.b	0,0
+                    1098 
+                    1099 	.section	.debug_info		;off: 366
+0000016e 2d         1100 	.data.b	45
+                    1101 	.section	.debug_str		;off: 154
+0000009a 746e6973   1102 	.data.b	115,105,110,116,49,54,0
+0000009e 003631 
+                    1103 	.section	.debug_info		;off: 367
+0000016f 00000000*  1104 	.data.w	.Ldw_str_begin+154
+00000173 02d5       1105 	.data.b	213,2
+00000175 16         1106 	.data.b	22
+00000176 04         1107 	.data.b	4
+00000177 00000000*  1108 	.data.w	.Ldw_begin+134
+                    1109 
+0000017b 2d         1110 	.data.b	45
+                    1111 	.section	.debug_str		;off: 161
+000000a1 746e6973   1112 	.data.b	115,105,110,116,51,50,0
+000000a5 003233 
+                    1113 	.section	.debug_info		;off: 380
+0000017c 00000000*  1114 	.data.w	.Ldw_str_begin+161
+00000180 02dc       1115 	.data.b	220,2
+00000182 15         1116 	.data.b	21
+00000183 04         1117 	.data.b	4
+00000184 00000000*  1118 	.data.w	.Ldw_begin+112
+                    1119 
+00000188 2d         1120 	.data.b	45
+                    1121 	.section	.debug_str		;off: 168
+000000a8 616f6c66   1122 	.data.b	102,108,111,97,116,51,50,0
+000000ac 00323374 
+                    1123 	.section	.debug_info		;off: 393
+00000189 00000000*  1124 	.data.w	.Ldw_str_begin+168
+0000018d 0393       1125 	.data.b	147,3
+0000018f 0f         1126 	.data.b	15
+00000190 04         1127 	.data.b	4
+00000191 00000000*  1128 	.data.w	.Ldw_begin+50
+
+                                                                      Page 24
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+                    1129 
+00000195 47         1130 	.data.b	71
+00000196 0f         1131 	.data.b	15
+00000197 01         1132 	.data.b	1
+00000198 02         1133 	.data.b	2
+00000199 78         1134 	.data.b	120
+0000019a 01         1135 	.data.b	1
+                    1136 
+                    1137 	.section	.debug_abbrev		;off: 112
+00000070 47         1138 	.data.b	71
+00000071 13         1139 	.data.b	19
+00000072 01         1140 	.data.b	1
+00000073 0f3b       1141 	.data.b	59,15
+00000075 0f39       1142 	.data.b	57,15
+00000077 0f3a       1143 	.data.b	58,15
+00000079 0f0b       1144 	.data.b	11,15
+0000007b 0b32       1145 	.data.b	50,11
+0000007d 0000       1146 	.data.b	0,0
+                    1147 
+                    1148 	.section	.debug_info		;off: 411
+0000019b 28         1149 	.data.b	40
+                    1150 	.section	.debug_str		;off: 176
+000000b0 65776f50   1151 	.data.b	80,111,119,101,114,70,97,99,116,111,114,49,0
+000000b4 63614672 
+000000b8 31726f74 
+000000bc 00 
+                    1152 	.section	.debug_info		;off: 412
+0000019c 00000000*  1153 	.data.w	.Ldw_str_begin+176
+000001a0 10         1154 	.data.b	16
+000001a1 0c         1155 	.data.b	12
+000001a2 02         1156 	.data.b	2
+000001a3 00000000*  1157 	.data.w	.Ldw_begin+208
+000001a7 2302       1158 	.data.b	2,35
+000001a9 00         1159 	.data.b	0
+000001aa 01         1160 	.data.b	1
+                    1161 
+                    1162 	.section	.debug_abbrev		;off: 127
+0000007f 28         1163 	.data.b	40
+00000080 0d         1164 	.data.b	13
+00000081 00         1165 	.data.b	0
+00000082 0e03       1166 	.data.b	3,14
+00000084 0f3b       1167 	.data.b	59,15
+00000086 0f39       1168 	.data.b	57,15
+00000088 0f3a       1169 	.data.b	58,15
+0000008a 1049       1170 	.data.b	73,16
+0000008c 0a38       1171 	.data.b	56,10
+0000008e 0b32       1172 	.data.b	50,11
+00000090 0000       1173 	.data.b	0,0
+                    1174 
+                    1175 	.section	.debug_info		;off: 427
+000001ab 28         1176 	.data.b	40
+                    1177 	.section	.debug_str		;off: 189
+000000bd 65776f50   1178 	.data.b	80,111,119,101,114,70,97,99,116,111,114,50,0
+000000c1 63614672 
+000000c5 32726f74 
+000000c9 00 
+                    1179 	.section	.debug_info		;off: 428
+000001ac 00000000*  1180 	.data.w	.Ldw_str_begin+189
+000001b0 11         1181 	.data.b	17
+000001b1 0c         1182 	.data.b	12
+000001b2 02         1183 	.data.b	2
+
+                                                                      Page 25
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000001b3 00000000*  1184 	.data.w	.Ldw_begin+224
+000001b7 2302       1185 	.data.b	2,35
+000001b9 28         1186 	.data.b	40
+000001ba 01         1187 	.data.b	1
+                    1188 
+000001bb 28         1189 	.data.b	40
+                    1190 	.section	.debug_str		;off: 202
+000000ca 65776f50   1191 	.data.b	80,111,119,101,114,70,97,99,116,111,114,51,0
+000000ce 63614672 
+000000d2 33726f74 
+000000d6 00 
+                    1192 	.section	.debug_info		;off: 444
+000001bc 00000000*  1193 	.data.w	.Ldw_str_begin+202
+000001c0 12         1194 	.data.b	18
+000001c1 0c         1195 	.data.b	12
+000001c2 02         1196 	.data.b	2
+000001c3 00000000*  1197 	.data.w	.Ldw_begin+240
+000001c7 2302       1198 	.data.b	2,35
+000001c9 50         1199 	.data.b	80
+000001ca 01         1200 	.data.b	1
+                    1201 
+000001cb 00         1202 	.data.b	0
+                    1203 
+000001cc 2d         1204 	.data.b	45
+                    1205 	.section	.debug_str		;off: 215
+000000d7 78756c46   1206 	.data.b	70,108,117,120,119,101,97,107,84,97,98,108,101,95,80,111,119,101,114,70,97,99,116,111,114,68,97,116,97,84,121,112,101,0
+000000db 6b616577 
+000000df 6c626154 
+000000e3 6f505f65 
+000000e7 46726577 
+000000eb 6f746361 
+000000ef 74614472 
+000000f3 70795461 
+000000f7 0065 
+                    1207 	.section	.debug_info		;off: 461
+000001cd 00000000*  1208 	.data.w	.Ldw_str_begin+215
+000001d1 13         1209 	.data.b	19
+000001d2 03         1210 	.data.b	3
+000001d3 02         1211 	.data.b	2
+000001d4 00000000*  1212 	.data.w	.Ldw_begin+405
+                    1213 
+000001d8 47         1214 	.data.b	71
+000001d9 16         1215 	.data.b	22
+000001da 01         1216 	.data.b	1
+000001db 02         1217 	.data.b	2
+000001dc 78         1218 	.data.b	120
+000001dd 01         1219 	.data.b	1
+                    1220 
+000001de 28         1221 	.data.b	40
+                    1222 	.section	.debug_str		;off: 249
+000000f9 65657053   1223 	.data.b	83,112,101,101,100,49,0
+000000fd 003164 
+                    1224 	.section	.debug_info		;off: 479
+000001df 00000000*  1225 	.data.w	.Ldw_str_begin+249
+000001e3 17         1226 	.data.b	23
+000001e4 0c         1227 	.data.b	12
+000001e5 02         1228 	.data.b	2
+000001e6 00000000*  1229 	.data.w	.Ldw_begin+256
+000001ea 2302       1230 	.data.b	2,35
+000001ec 00         1231 	.data.b	0
+000001ed 01         1232 	.data.b	1
+
+                                                                      Page 26
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+                    1233 
+000001ee 28         1234 	.data.b	40
+                    1235 	.section	.debug_str		;off: 256
+00000100 65657053   1236 	.data.b	83,112,101,101,100,50,0
+00000104 003264 
+                    1237 	.section	.debug_info		;off: 495
+000001ef 00000000*  1238 	.data.w	.Ldw_str_begin+256
+000001f3 18         1239 	.data.b	24
+000001f4 0c         1240 	.data.b	12
+000001f5 02         1241 	.data.b	2
+000001f6 00000000*  1242 	.data.w	.Ldw_begin+272
+000001fa 2302       1243 	.data.b	2,35
+000001fc 28         1244 	.data.b	40
+000001fd 01         1245 	.data.b	1
+                    1246 
+000001fe 28         1247 	.data.b	40
+                    1248 	.section	.debug_str		;off: 263
+00000107 65657053   1249 	.data.b	83,112,101,101,100,51,0
+0000010b 003364 
+                    1250 	.section	.debug_info		;off: 511
+000001ff 00000000*  1251 	.data.w	.Ldw_str_begin+263
+00000203 19         1252 	.data.b	25
+00000204 0c         1253 	.data.b	12
+00000205 02         1254 	.data.b	2
+00000206 00000000*  1255 	.data.w	.Ldw_begin+288
+0000020a 2302       1256 	.data.b	2,35
+0000020c 50         1257 	.data.b	80
+0000020d 01         1258 	.data.b	1
+                    1259 
+0000020e 00         1260 	.data.b	0
+                    1261 
+0000020f 2d         1262 	.data.b	45
+                    1263 	.section	.debug_str		;off: 270
+0000010e 78756c46   1264 	.data.b	70,108,117,120,119,101,97,107,84,97,98,108,101,95,83,112,101,101,100,68,97,116,97,84,121,112,101,0
+00000112 6b616577 
+00000116 6c626154 
+0000011a 70535f65 
+0000011e 44646565 
+00000122 54617461 
+00000126 00657079 
+                    1265 	.section	.debug_info		;off: 528
+00000210 00000000*  1266 	.data.w	.Ldw_str_begin+270
+00000214 1a         1267 	.data.b	26
+00000215 03         1268 	.data.b	3
+00000216 02         1269 	.data.b	2
+00000217 00000000*  1270 	.data.w	.Ldw_begin+472
+                    1271 
+0000021b 06         1272 	.data.b	6
+                    1273 	.section	.debug_str		;off: 298
+0000012a 614d6449   1274 	.data.b	73,100,77,97,120,95,97,98,115,95,102,51,50,112,48,0
+0000012e 62615f78 
+00000132 33665f73 
+00000136 00307032 
+                    1275 	.section	.debug_info		;off: 540
+0000021c 00000000*  1276 	.data.w	.Ldw_str_begin+298
+00000220 33         1277 	.data.b	51
+00000221 09         1278 	.data.b	9
+00000222 01         1279 	.data.b	1
+00000223 00000000*  1280 	.data.w	.Ldw_begin+392
+00000227 01         1281 	.data.b	1
+00000228 00         1282 	.data.b	0
+
+                                                                      Page 27
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000229 05         1283 	.data.b	5
+0000022a 03         1284 	.data.b	3
+0000022b 00000000*  1285 	.data.w	IdMax_abs_f32p0
+                    1286 
+                    1287 	.section	.debug_abbrev		;off: 146
+00000092 06         1288 	.data.b	6
+00000093 34         1289 	.data.b	52
+00000094 00         1290 	.data.b	0
+00000095 0e03       1291 	.data.b	3,14
+00000097 0f3b       1292 	.data.b	59,15
+00000099 0f39       1293 	.data.b	57,15
+0000009b 0f3a       1294 	.data.b	58,15
+0000009d 1049       1295 	.data.b	73,16
+0000009f 0c3f       1296 	.data.b	63,12
+000000a1 0c3c       1297 	.data.b	60,12
+000000a3 0a02       1298 	.data.b	2,10
+000000a5 0000       1299 	.data.b	0,0
+                    1300 
+                    1301 	.section	.debug_info		;off: 559
+0000022f 06         1302 	.data.b	6
+                    1303 	.section	.debug_str		;off: 314
+0000013a 614d7149   1304 	.data.b	73,113,77,97,120,95,97,98,115,95,102,51,50,112,48,0
+0000013e 62615f78 
+00000142 33665f73 
+00000146 00307032 
+                    1305 	.section	.debug_info		;off: 560
+00000230 00000000*  1306 	.data.w	.Ldw_str_begin+314
+00000234 34         1307 	.data.b	52
+00000235 09         1308 	.data.b	9
+00000236 01         1309 	.data.b	1
+00000237 00000000*  1310 	.data.w	.Ldw_begin+392
+0000023b 01         1311 	.data.b	1
+0000023c 00         1312 	.data.b	0
+0000023d 05         1313 	.data.b	5
+0000023e 03         1314 	.data.b	3
+0000023f 00000000*  1315 	.data.w	IqMax_abs_f32p0
+                    1316 
+00000243 06         1317 	.data.b	6
+                    1318 	.section	.debug_str		;off: 330
+0000014a 614d7349   1319 	.data.b	73,115,77,97,120,95,97,98,115,95,102,51,50,112,48,0
+0000014e 62615f78 
+00000152 33665f73 
+00000156 00307032 
+                    1320 	.section	.debug_info		;off: 580
+00000244 00000000*  1321 	.data.w	.Ldw_str_begin+330
+00000248 35         1322 	.data.b	53
+00000249 09         1323 	.data.b	9
+0000024a 01         1324 	.data.b	1
+0000024b 00000000*  1325 	.data.w	.Ldw_begin+392
+0000024f 01         1326 	.data.b	1
+00000250 00         1327 	.data.b	0
+00000251 05         1328 	.data.b	5
+00000252 03         1329 	.data.b	3
+00000253 00000000*  1330 	.data.w	IsMax_abs_f32p0
+                    1331 
+00000257 06         1332 	.data.b	6
+                    1333 	.section	.debug_str		;off: 346
+0000015a 78756c46   1334 	.data.b	70,108,117,120,119,101,97,107,84,97,98,108,101,95,84,111,114,113,117,101,70,97,99,116,111,114,0
+0000015e 6b616577 
+00000162 6c626154 
+00000166 6f545f65 
+
+                                                                      Page 28
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+0000016a 65757172 
+0000016e 74636146 
+00000172 00726f 
+                    1335 	.section	.debug_info		;off: 600
+00000258 00000000*  1336 	.data.w	.Ldw_str_begin+346
+0000025c 38         1337 	.data.b	56
+0000025d 08         1338 	.data.b	8
+0000025e 01         1339 	.data.b	1
+0000025f 00000000*  1340 	.data.w	.Ldw_begin+311
+00000263 01         1341 	.data.b	1
+00000264 00         1342 	.data.b	0
+00000265 05         1343 	.data.b	5
+00000266 03         1344 	.data.b	3
+00000267 00000000*  1345 	.data.w	FluxweakTable_TorqueFactor
+                    1346 
+0000026b 1b         1347 	.data.b	27
+                    1348 	.section	.debug_str		;off: 373
+00000175 74727173   1349 	.data.b	115,113,114,116,102,0
+00000179 0066 
+                    1350 	.section	.debug_info		;off: 620
+0000026c 00000000*  1351 	.data.w	.Ldw_str_begin+373
+00000270 03ad       1352 	.data.b	173,3
+00000272 07         1353 	.data.b	7
+00000273 16         1354 	.data.b	22
+00000274 00000000*  1355 	.data.w	.Ldw_begin+50
+00000278 01         1356 	.data.b	1
+00000279 00         1357 	.data.b	0
+0000027a 01         1358 	.data.b	1
+0000027b 01         1359 	.data.b	1
+0000027c 00         1360 	.data.b	0
+0000027d 01         1361 	.data.b	1
+                    1362 
+                    1363 	.section	.debug_abbrev		;off: 167
+000000a7 1b         1364 	.data.b	27
+000000a8 2e         1365 	.data.b	46
+000000a9 01         1366 	.data.b	1
+000000aa 0e03       1367 	.data.b	3,14
+000000ac 0f3b       1368 	.data.b	59,15
+000000ae 0f39       1369 	.data.b	57,15
+000000b0 0f3a       1370 	.data.b	58,15
+000000b2 1049       1371 	.data.b	73,16
+000000b4 0c3c       1372 	.data.b	60,12
+000000b6 0b20       1373 	.data.b	32,11
+000000b8 0c3f       1374 	.data.b	63,12
+000000ba 0b32       1375 	.data.b	50,11
+000000bc 0b4c       1376 	.data.b	76,11
+000000be 0c27       1377 	.data.b	39,12
+000000c0 0000       1378 	.data.b	0,0
+                    1379 
+                    1380 	.section	.debug_info		;off: 638
+0000027e 00         1381 	.data.b	0
+                    1382 
+0000027f 1b         1383 	.data.b	27
+                    1384 	.section	.debug_str		;off: 379
+0000017b 00736261   1385 	.data.b	97,98,115,0
+                    1386 	.section	.debug_info		;off: 640
+00000280 00000000*  1387 	.data.w	.Ldw_str_begin+379
+00000284 66         1388 	.data.b	102
+00000285 08         1389 	.data.b	8
+00000286 18         1390 	.data.b	24
+00000287 00000000*  1391 	.data.w	.Ldw_begin+43
+
+                                                                      Page 29
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+0000028b 01         1392 	.data.b	1
+0000028c 00         1393 	.data.b	0
+0000028d 01         1394 	.data.b	1
+0000028e 01         1395 	.data.b	1
+0000028f 00         1396 	.data.b	0
+00000290 01         1397 	.data.b	1
+                    1398 
+00000291 00         1399 	.data.b	0
+                    1400 
+00000292 19         1401 	.data.b	25
+                    1402 	.section	.debug_str		;off: 383
+0000017f 70746e49   1403 	.data.b	73,110,116,112,108,86,97,114,88,89,95,117,49,54,95,117,49,54,88,117,49,54,89,95,67,110,116,0
+00000183 7261566c 
+00000187 755f5958 
+0000018b 755f3631 
+0000018f 75583631 
+00000193 5f593631 
+00000197 00746e43 
+                    1404 	.section	.debug_info		;off: 659
+00000293 00000000*  1405 	.data.w	.Ldw_str_begin+383
+00000297 0a         1406 	.data.b	10
+00000298 0f         1407 	.data.b	15
+00000299 01         1408 	.data.b	1
+0000029a 00000000*  1409 	.data.w	.Ldw_begin+353
+0000029e 00000000*  1410 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000002a2 00000000*  1411 	.data.w	__ghs_eofn_IntplVarXY_u16_u16Xu16Y_Cnt
+000002a6 01         1412 	.data.b	1
+000002a7 5d         1413 	.data.b	93
+000002a8 01f0       1414 	.data.b	240,1
+000002aa 74         1415 	.data.b	116
+000002ab 00         1416 	.data.b	0
+000002ac 0c         1417 	.data.b	12
+000002ad 01         1418 	.data.b	1
+000002ae 00         1419 	.data.b	0
+000002af 00         1420 	.data.b	0
+000002b0 00         1421 	.data.b	0
+000002b1 01         1422 	.data.b	1
+000002b2 00         1423 	.data.b	0
+000002b3 01         1424 	.data.b	1
+                    1425 
+                    1426 	.section	.debug_abbrev		;off: 194
+000000c2 19         1427 	.data.b	25
+000000c3 2e         1428 	.data.b	46
+000000c4 01         1429 	.data.b	1
+000000c5 0e03       1430 	.data.b	3,14
+000000c7 0f3b       1431 	.data.b	59,15
+000000c9 0f39       1432 	.data.b	57,15
+000000cb 0f3a       1433 	.data.b	58,15
+000000cd 1049       1434 	.data.b	73,16
+000000cf 0111       1435 	.data.b	17,1
+000000d1 0112       1436 	.data.b	18,1
+000000d3 0a40       1437 	.data.b	64,10
+000000d5 4183       1438 	.data.b	131,65
+000000d7 0f         1439 	.data.b	15
+000000d8 4187       1440 	.data.b	135,65
+000000da 0d         1441 	.data.b	13
+000000db 4185       1442 	.data.b	133,65
+000000dd 0f         1443 	.data.b	15
+000000de 4186       1444 	.data.b	134,65
+000000e0 0d         1445 	.data.b	13
+000000e1 4192       1446 	.data.b	146,65
+
+                                                                      Page 30
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000000e3 0f         1447 	.data.b	15
+000000e4 0c3c       1448 	.data.b	60,12
+000000e6 0b20       1449 	.data.b	32,11
+000000e8 0c3f       1450 	.data.b	63,12
+000000ea 0b32       1451 	.data.b	50,11
+000000ec 0b4c       1452 	.data.b	76,11
+000000ee 0c27       1453 	.data.b	39,12
+000000f0 0000       1454 	.data.b	0,0
+                    1455 
+                    1456 	.section	.debug_frame		;off: 144
+00000090 00000014   1457 	.data.b	20,0,0,0
+00000094 00000000*  1458 	.data.w	.Ldw_frame_begin
+00000098 00000000*  1459 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+0000009c 000000bc   1460 	.data.w	__ghs_eofn_IntplVarXY_u16_u16Xu16Y_Cnt-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000000a0 01         1461 	.data.b	1
+000000a1 00000000*  1462 	.data.w	.LDW21
+000000a5 00         1463 	.data.b	0
+000000a6 00         1464 	.data.b	0
+000000a7 00         1465 	.data.b	0
+                    1466 	.section	.debug_line		;off: 1077
+00000435 020500     1467 	.data.b	0,5,2
+00000438 00000000*  1468 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+0000043c 06         1469 	.data.b	6
+0000043d 03         1470 	.data.b	3
+0000043e 0a         1471 	.data.b	10
+0000043f 02         1472 	.data.b	2
+00000440 00         1473 	.data.b	0
+00000441 01         1474 	.data.b	1
+00000442 13         1475 	.data.b	19
+00000443 1b         1476 	.data.b	27
+00000444 1b         1477 	.data.b	27
+00000445 1b         1478 	.data.b	27
+00000446 1b         1479 	.data.b	27
+00000447 1b         1480 	.data.b	27
+00000448 1b         1481 	.data.b	27
+00000449 1c         1482 	.data.b	28
+0000044a 020500     1483 	.data.b	0,5,2
+0000044d 00000000*  1484 	.data.w	.LDWlin1
+00000451 0b         1485 	.data.b	11
+00000452 0b         1486 	.data.b	11
+00000453 020500     1487 	.data.b	0,5,2
+00000456 00000000*  1488 	.data.w	.LDWlin2
+0000045a 0b         1489 	.data.b	11
+0000045b 0b         1490 	.data.b	11
+0000045c 020500     1491 	.data.b	0,5,2
+0000045f 00000000*  1492 	.data.w	.LDWlin3
+00000463 0b         1493 	.data.b	11
+00000464 0b         1494 	.data.b	11
+00000465 020500     1495 	.data.b	0,5,2
+00000468 00000000*  1496 	.data.w	.LDWlin4
+0000046c 0b         1497 	.data.b	11
+0000046d 0c         1498 	.data.b	12
+0000046e 0b         1499 	.data.b	11
+0000046f 0c         1500 	.data.b	12
+00000470 03         1501 	.data.b	3
+00000471 7e         1502 	.data.b	126
+00000472 02         1503 	.data.b	2
+00000473 06         1504 	.data.b	6
+00000474 01         1505 	.data.b	1
+00000475 020500     1506 	.data.b	0,5,2
+00000478 00000000*  1507 	.data.w	.LDWlin5
+
+                                                                      Page 31
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+0000047c 0d         1508 	.data.b	13
+0000047d 0b         1509 	.data.b	11
+0000047e 6b         1510 	.data.b	107
+0000047f 6b         1511 	.data.b	107
+00000480 3b         1512 	.data.b	59
+00000481 1b         1513 	.data.b	27
+00000482 020500     1514 	.data.b	0,5,2
+00000485 00000000*  1515 	.data.w	.LDWlin6
+00000489 0b         1516 	.data.b	11
+0000048a 0b         1517 	.data.b	11
+0000048b 020500     1518 	.data.b	0,5,2
+0000048e 00000000*  1519 	.data.w	.LDWlin7
+00000492 0b         1520 	.data.b	11
+00000493 0c         1521 	.data.b	12
+00000494 0b         1522 	.data.b	11
+00000495 1b         1523 	.data.b	27
+00000496 02         1524 	.data.b	2
+00000497 00         1525 	.data.b	0
+00000498 0b         1526 	.data.b	11
+00000499 43         1527 	.data.b	67
+0000049a 02         1528 	.data.b	2
+0000049b 00         1529 	.data.b	0
+0000049c 0b         1530 	.data.b	11
+0000049d 13         1531 	.data.b	19
+0000049e 02         1532 	.data.b	2
+0000049f 04         1533 	.data.b	4
+000004a0 010100     1534 	.data.b	0,1,1
+                    1535 	.section	.debug_info		;off: 692
+000002b4 16         1536 	.data.b	22
+                    1537 	.section	.debug_str		;off: 411
+0000019b 6c626154   1538 	.data.b	84,97,98,108,101,88,0
+0000019f 005865 
+                    1539 	.section	.debug_info		;off: 693
+000002b5 00000000*  1540 	.data.w	.Ldw_str_begin+411
+000002b9 0a         1541 	.data.b	10
+000002ba 39         1542 	.data.b	57
+000002bb 01         1543 	.data.b	1
+000002bc 00000000*  1544 	.data.w	.Ldw_begin+76
+000002c0 00         1545 	.data.b	0
+000002c1 00000000*  1546 	.data.w	.Ldw_loc_begin
+                    1547 	.section	.debug_loc		;off: 0
+                    1548 .Ldw_loc_begin:
+00000000 ffffffff   1549 	.data.w	0xffffffff
+00000004 00000000*  1550 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000008 00000000   1551 	.data.w	.LDW01-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+0000000c 000000b8   1552 	.data.w	.LDW21-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000010 0001       1553 	.data.b	1,0
+00000012 50         1554 	.data.b	80
+00000013 00000000   1555 	.data.w	0x0
+00000017 00000000   1556 	.data.w	0x0
+                    1557 
+                    1558 	.section	.debug_abbrev		;off: 242
+000000f2 16         1559 	.data.b	22
+000000f3 05         1560 	.data.b	5
+000000f4 00         1561 	.data.b	0
+000000f5 0e03       1562 	.data.b	3,14
+000000f7 0f3b       1563 	.data.b	59,15
+000000f9 0f39       1564 	.data.b	57,15
+000000fb 0f3a       1565 	.data.b	58,15
+000000fd 1049       1566 	.data.b	73,16
+000000ff 0c4b       1567 	.data.b	75,12
+
+                                                                      Page 32
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000101 0602       1568 	.data.b	2,6
+00000103 0000       1569 	.data.b	0,0
+                    1570 
+                    1571 	.section	.debug_info		;off: 709
+000002c5 16         1572 	.data.b	22
+                    1573 	.section	.debug_str		;off: 418
+000001a2 6c626154   1574 	.data.b	84,97,98,108,101,89,0
+000001a6 005965 
+                    1575 	.section	.debug_info		;off: 710
+000002c6 00000000*  1576 	.data.w	.Ldw_str_begin+418
+000002ca 0a         1577 	.data.b	10
+000002cb 4f         1578 	.data.b	79
+000002cc 01         1579 	.data.b	1
+000002cd 00000000*  1580 	.data.w	.Ldw_begin+76
+000002d1 00         1581 	.data.b	0
+000002d2 00000000*  1582 	.data.w	.Ldw_loc_begin+27
+                    1583 	.section	.debug_loc		;off: 27
+0000001b ffffffff   1584 	.data.w	0xffffffff
+0000001f 00000000*  1585 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000023 00000000   1586 	.data.w	.LDW01-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000027 000000b8   1587 	.data.w	.LDW21-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+0000002b 0001       1588 	.data.b	1,0
+0000002d 51         1589 	.data.b	81
+0000002e 00000000   1590 	.data.w	0x0
+00000032 00000000   1591 	.data.w	0x0
+                    1592 
+                    1593 	.section	.debug_info		;off: 726
+000002d6 16         1594 	.data.b	22
+                    1595 	.section	.debug_str		;off: 425
+000001a9 657a6953   1596 	.data.b	83,105,122,101,0
+000001ad 00 
+                    1597 	.section	.debug_info		;off: 727
+000002d7 00000000*  1598 	.data.w	.Ldw_str_begin+425
+000002db 0a         1599 	.data.b	10
+000002dc 5e         1600 	.data.b	94
+000002dd 01         1601 	.data.b	1
+000002de 00000000*  1602 	.data.w	.Ldw_begin+353
+000002e2 00         1603 	.data.b	0
+000002e3 00000000*  1604 	.data.w	.Ldw_loc_begin+54
+                    1605 	.section	.debug_loc		;off: 54
+00000036 ffffffff   1606 	.data.w	0xffffffff
+0000003a 00000000*  1607 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+0000003e 00000000   1608 	.data.w	.LDW01-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000042 000000b8   1609 	.data.w	.LDW21-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000046 0001       1610 	.data.b	1,0
+00000048 52         1611 	.data.b	82
+00000049 00000000   1612 	.data.w	0x0
+0000004d 00000000   1613 	.data.w	0x0
+                    1614 
+                    1615 	.section	.debug_info		;off: 743
+000002e7 16         1616 	.data.b	22
+                    1617 	.section	.debug_str		;off: 430
+000001ae 75706e69   1618 	.data.b	105,110,112,117,116,0
+000001b2 0074 
+                    1619 	.section	.debug_info		;off: 744
+000002e8 00000000*  1620 	.data.w	.Ldw_str_begin+430
+000002ec 0a         1621 	.data.b	10
+000002ed 6b         1622 	.data.b	107
+000002ee 01         1623 	.data.b	1
+000002ef 00000000*  1624 	.data.w	.Ldw_begin+353
+000002f3 00         1625 	.data.b	0
+
+                                                                      Page 33
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000002f4 00000000*  1626 	.data.w	.Ldw_loc_begin+81
+                    1627 	.section	.debug_loc		;off: 81
+00000051 ffffffff   1628 	.data.w	0xffffffff
+00000055 00000000*  1629 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000059 00000000   1630 	.data.w	.LDW01-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+0000005d 000000b8   1631 	.data.w	.LDW21-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000061 0001       1632 	.data.b	1,0
+00000063 53         1633 	.data.b	83
+00000064 00000000   1634 	.data.w	0x0
+00000068 00000000   1635 	.data.w	0x0
+                    1636 
+                    1637 	.section	.debug_info		;off: 760
+000002f8 22         1638 	.data.b	34
+000002f9 00000000*  1639 	.data.w	.LDW11
+000002fd 00000000*  1640 	.data.w	.LDW21
+                    1641 
+                    1642 	.section	.debug_abbrev		;off: 261
+00000105 22         1643 	.data.b	34
+00000106 0b         1644 	.data.b	11
+00000107 01         1645 	.data.b	1
+00000108 0111       1646 	.data.b	17,1
+0000010a 0112       1647 	.data.b	18,1
+0000010c 0000       1648 	.data.b	0,0
+                    1649 
+                    1650 	.section	.debug_info		;off: 769
+00000301 07         1651 	.data.b	7
+                    1652 	.section	.debug_str		;off: 436
+000001b4 7074756f   1653 	.data.b	111,117,116,112,117,116,0
+000001b8 007475 
+                    1654 	.section	.debug_info		;off: 770
+00000302 00000000*  1655 	.data.w	.Ldw_str_begin+436
+00000306 0c         1656 	.data.b	12
+00000307 0c         1657 	.data.b	12
+00000308 01         1658 	.data.b	1
+00000309 00000000*  1659 	.data.w	.Ldw_begin+353
+0000030d 00         1660 	.data.b	0
+0000030e 00         1661 	.data.b	0
+0000030f 00000000*  1662 	.data.w	.Ldw_loc_begin+108
+                    1663 	.section	.debug_loc		;off: 108
+0000006c ffffffff   1664 	.data.w	0xffffffff
+00000070 00000000*  1665 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000074 00000002   1666 	.data.w	.LDW11-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000078 000000b8   1667 	.data.w	.LDW21-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+0000007c 0001       1668 	.data.b	1,0
+0000007e 54         1669 	.data.b	84
+0000007f 00000000   1670 	.data.w	0x0
+00000083 00000000   1671 	.data.w	0x0
+                    1672 
+                    1673 	.section	.debug_abbrev		;off: 270
+0000010e 07         1674 	.data.b	7
+0000010f 34         1675 	.data.b	52
+00000110 00         1676 	.data.b	0
+00000111 0e03       1677 	.data.b	3,14
+00000113 0f3b       1678 	.data.b	59,15
+00000115 0f39       1679 	.data.b	57,15
+00000117 0f3a       1680 	.data.b	58,15
+00000119 1049       1681 	.data.b	73,16
+0000011b 0c3f       1682 	.data.b	63,12
+0000011d 0c3c       1683 	.data.b	60,12
+0000011f 0602       1684 	.data.b	2,6
+00000121 0000       1685 	.data.b	0,0
+
+                                                                      Page 34
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+                    1686 
+                    1687 	.section	.debug_info		;off: 787
+00000313 07         1688 	.data.b	7
+                    1689 	.section	.debug_str		;off: 443
+000001bb 65646e69   1690 	.data.b	105,110,100,101,120,0
+000001bf 0078 
+                    1691 	.section	.debug_info		;off: 788
+00000314 00000000*  1692 	.data.w	.Ldw_str_begin+443
+00000318 0d         1693 	.data.b	13
+00000319 0c         1694 	.data.b	12
+0000031a 01         1695 	.data.b	1
+0000031b 00000000*  1696 	.data.w	.Ldw_begin+353
+0000031f 00         1697 	.data.b	0
+00000320 00         1698 	.data.b	0
+00000321 00000000*  1699 	.data.w	.Ldw_loc_begin+135
+                    1700 	.section	.debug_loc		;off: 135
+00000087 ffffffff   1701 	.data.w	0xffffffff
+0000008b 00000000*  1702 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+0000008f 00000002   1703 	.data.w	.LDW11-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000093 000000b8   1704 	.data.w	.LDW21-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000097 0001       1705 	.data.b	1,0
+00000099 54         1706 	.data.b	84
+0000009a 00000000   1707 	.data.w	0x0
+0000009e 00000000   1708 	.data.w	0x0
+                    1709 
+                    1710 	.section	.debug_info		;off: 805
+00000325 07         1711 	.data.b	7
+                    1712 	.section	.debug_str		;off: 449
+000001c1 66666964   1713 	.data.b	100,105,102,102,89,0
+000001c5 0059 
+                    1714 	.section	.debug_info		;off: 806
+00000326 00000000*  1715 	.data.w	.Ldw_str_begin+449
+0000032a 0e         1716 	.data.b	14
+0000032b 0c         1717 	.data.b	12
+0000032c 01         1718 	.data.b	1
+0000032d 00000000*  1719 	.data.w	.Ldw_begin+379
+00000331 00         1720 	.data.b	0
+00000332 00         1721 	.data.b	0
+00000333 00000000*  1722 	.data.w	.Ldw_loc_begin+162
+                    1723 	.section	.debug_loc		;off: 162
+000000a2 ffffffff   1724 	.data.w	0xffffffff
+000000a6 00000000*  1725 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000000aa 00000002   1726 	.data.w	.LDW11-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000000ae 000000b8   1727 	.data.w	.LDW21-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000000b2 0001       1728 	.data.b	1,0
+000000b4 55         1729 	.data.b	85
+000000b5 00000000   1730 	.data.w	0x0
+000000b9 00000000   1731 	.data.w	0x0
+                    1732 
+                    1733 	.section	.debug_info		;off: 823
+00000337 07         1734 	.data.b	7
+                    1735 	.section	.debug_str		;off: 455
+000001c7 66666964   1736 	.data.b	100,105,102,102,88,0
+000001cb 0058 
+                    1737 	.section	.debug_info		;off: 824
+00000338 00000000*  1738 	.data.w	.Ldw_str_begin+455
+0000033c 0f         1739 	.data.b	15
+0000033d 0c         1740 	.data.b	12
+0000033e 01         1741 	.data.b	1
+0000033f 00000000*  1742 	.data.w	.Ldw_begin+379
+00000343 00         1743 	.data.b	0
+
+                                                                      Page 35
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000344 00         1744 	.data.b	0
+00000345 00000000*  1745 	.data.w	.Ldw_loc_begin+189
+                    1746 	.section	.debug_loc		;off: 189
+000000bd ffffffff   1747 	.data.w	0xffffffff
+000000c1 00000000*  1748 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000000c5 00000002   1749 	.data.w	.LDW11-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000000c9 000000b8   1750 	.data.w	.LDW21-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000000cd 0001       1751 	.data.b	1,0
+000000cf 56         1752 	.data.b	86
+000000d0 00000000   1753 	.data.w	0x0
+000000d4 00000000   1754 	.data.w	0x0
+                    1755 
+                    1756 	.section	.debug_info		;off: 841
+00000349 07         1757 	.data.b	7
+                    1758 	.section	.debug_str		;off: 461
+000001cd 66666964   1759 	.data.b	100,105,102,102,88,105,110,112,117,116,0
+000001d1 706e6958 
+000001d5 007475 
+                    1760 	.section	.debug_info		;off: 842
+0000034a 00000000*  1761 	.data.w	.Ldw_str_begin+461
+0000034e 10         1762 	.data.b	16
+0000034f 0c         1763 	.data.b	12
+00000350 01         1764 	.data.b	1
+00000351 00000000*  1765 	.data.w	.Ldw_begin+379
+00000355 00         1766 	.data.b	0
+00000356 00         1767 	.data.b	0
+00000357 00000000*  1768 	.data.w	.Ldw_loc_begin+216
+                    1769 	.section	.debug_loc		;off: 216
+000000d8 ffffffff   1770 	.data.w	0xffffffff
+000000dc 00000000*  1771 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000000e0 00000002   1772 	.data.w	.LDW11-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000000e4 000000b8   1773 	.data.w	.LDW21-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000000e8 0001       1774 	.data.b	1,0
+000000ea 57         1775 	.data.b	87
+000000eb 00000000   1776 	.data.w	0x0
+000000ef 00000000   1777 	.data.w	0x0
+                    1778 
+                    1779 	.section	.debug_info		;off: 859
+0000035b 07         1780 	.data.b	7
+                    1781 	.section	.debug_str		;off: 472
+000001d8 6f706d74   1782 	.data.b	116,109,112,111,117,116,49,0
+000001dc 00317475 
+                    1783 	.section	.debug_info		;off: 860
+0000035c 00000000*  1784 	.data.w	.Ldw_str_begin+472
+00000360 11         1785 	.data.b	17
+00000361 0c         1786 	.data.b	12
+00000362 01         1787 	.data.b	1
+00000363 00000000*  1788 	.data.w	.Ldw_begin+379
+00000367 00         1789 	.data.b	0
+00000368 00         1790 	.data.b	0
+00000369 00000000*  1791 	.data.w	.Ldw_loc_begin+243
+                    1792 	.section	.debug_loc		;off: 243
+000000f3 ffffffff   1793 	.data.w	0xffffffff
+000000f7 00000000*  1794 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000000fb 00000002   1795 	.data.w	.LDW11-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+000000ff 000000b8   1796 	.data.w	.LDW21-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000103 0001       1797 	.data.b	1,0
+00000105 55         1798 	.data.b	85
+00000106 00000000   1799 	.data.w	0x0
+0000010a 00000000   1800 	.data.w	0x0
+                    1801 
+
+                                                                      Page 36
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+                    1802 	.section	.debug_info		;off: 877
+0000036d 07         1803 	.data.b	7
+                    1804 	.section	.debug_str		;off: 480
+000001e0 6f706d74   1805 	.data.b	116,109,112,111,117,116,50,0
+000001e4 00327475 
+                    1806 	.section	.debug_info		;off: 878
+0000036e 00000000*  1807 	.data.w	.Ldw_str_begin+480
+00000372 12         1808 	.data.b	18
+00000373 0c         1809 	.data.b	12
+00000374 01         1810 	.data.b	1
+00000375 00000000*  1811 	.data.w	.Ldw_begin+379
+00000379 00         1812 	.data.b	0
+0000037a 00         1813 	.data.b	0
+0000037b 00000000*  1814 	.data.w	.Ldw_loc_begin+270
+                    1815 	.section	.debug_loc		;off: 270
+0000010e ffffffff   1816 	.data.w	0xffffffff
+00000112 00000000*  1817 	.data.w	IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+00000116 00000002   1818 	.data.w	.LDW11-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+0000011a 000000b8   1819 	.data.w	.LDW21-IntplVarXY_u16_u16Xu16Y_Cnt..D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5CCddPmsmFluxWeak.
+0000011e 0001       1820 	.data.b	1,0
+00000120 55         1821 	.data.b	85
+00000121 00000000   1822 	.data.w	0x0
+00000125 00000000   1823 	.data.w	0x0
+                    1824 
+                    1825 	.section	.debug_info		;off: 895
+0000037f 00         1826 	.data.b	0
+                    1827 
+00000380 00         1828 	.data.b	0
+                    1829 
+00000381 18         1830 	.data.b	24
+                    1831 	.section	.debug_str		;off: 488
+000001e8 50646443   1832 	.data.b	67,100,100,80,109,115,109,95,70,108,117,120,119,101,97,107,67,111,109,112,101,110,115,97,116,101,0
+000001ec 5f6d736d 
+000001f0 78756c46 
+000001f4 6b616577 
+000001f8 706d6f43 
+000001fc 61736e65 
+00000200 006574 
+                    1833 	.section	.debug_info		;off: 898
+00000382 00000000*  1834 	.data.w	.Ldw_str_begin+488
+00000386 40         1835 	.data.b	64
+00000387 06         1836 	.data.b	6
+00000388 01         1837 	.data.b	1
+00000389 00000000*  1838 	.data.w	CddPmsm_FluxweakCompensate
+0000038d 00000000*  1839 	.data.w	__ghs_eofn_CddPmsm_FluxweakCompensate
+00000391 01         1840 	.data.b	1
+00000392 5d         1841 	.data.b	93
+00000393 019bf0     1842 	.data.b	240,155,1
+00000396 54         1843 	.data.b	84
+00000397 0680       1844 	.data.b	128,6
+00000399 2c         1845 	.data.b	44
+0000039a 01         1846 	.data.b	1
+0000039b 00         1847 	.data.b	0
+0000039c 00         1848 	.data.b	0
+0000039d 01         1849 	.data.b	1
+0000039e 01         1850 	.data.b	1
+0000039f 00         1851 	.data.b	0
+000003a0 01         1852 	.data.b	1
+                    1853 
+                    1854 	.section	.debug_abbrev		;off: 291
+00000123 18         1855 	.data.b	24
+
+                                                                      Page 37
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000124 2e         1856 	.data.b	46
+00000125 01         1857 	.data.b	1
+00000126 0e03       1858 	.data.b	3,14
+00000128 0f3b       1859 	.data.b	59,15
+0000012a 0f39       1860 	.data.b	57,15
+0000012c 0f3a       1861 	.data.b	58,15
+0000012e 0111       1862 	.data.b	17,1
+00000130 0112       1863 	.data.b	18,1
+00000132 0a40       1864 	.data.b	64,10
+00000134 4183       1865 	.data.b	131,65
+00000136 0f         1866 	.data.b	15
+00000137 4187       1867 	.data.b	135,65
+00000139 0d         1868 	.data.b	13
+0000013a 4185       1869 	.data.b	133,65
+0000013c 0f         1870 	.data.b	15
+0000013d 4186       1871 	.data.b	134,65
+0000013f 0d         1872 	.data.b	13
+00000140 4192       1873 	.data.b	146,65
+00000142 0f         1874 	.data.b	15
+00000143 0c3c       1875 	.data.b	60,12
+00000145 0b20       1876 	.data.b	32,11
+00000147 0c3f       1877 	.data.b	63,12
+00000149 0b32       1878 	.data.b	50,11
+0000014b 0b4c       1879 	.data.b	76,11
+0000014d 0c27       1880 	.data.b	39,12
+0000014f 0000       1881 	.data.b	0,0
+                    1882 
+                    1883 	.section	.debug_frame		;off: 168
+000000a8 00000014   1884 	.data.b	20,0,0,0
+000000ac 00000000*  1885 	.data.w	.Ldw_frame_begin
+000000b0 00000000*  1886 	.data.w	CddPmsm_FluxweakCompensate
+000000b4 000001c0   1887 	.data.w	__ghs_eofn_CddPmsm_FluxweakCompensate-CddPmsm_FluxweakCompensate
+000000b8 01         1888 	.data.b	1
+000000b9 00000000*  1889 	.data.w	.LDW51
+000000bd 00         1890 	.data.b	0
+000000be 00         1891 	.data.b	0
+000000bf 00         1892 	.data.b	0
+                    1893 	.section	.debug_line		;off: 1187
+000004a3 020500     1894 	.data.b	0,5,2
+000004a6 00000000*  1895 	.data.w	CddPmsm_FluxweakCompensate
+000004aa 06         1896 	.data.b	6
+000004ab 03         1897 	.data.b	3
+000004ac 00cb       1898 	.data.b	203,0
+000004ae 02         1899 	.data.b	2
+000004af 00         1900 	.data.b	0
+000004b0 01         1901 	.data.b	1
+000004b1 6b         1902 	.data.b	107
+000004b2 1b         1903 	.data.b	27
+000004b3 1b         1904 	.data.b	27
+000004b4 1b         1905 	.data.b	27
+000004b5 1b         1906 	.data.b	27
+000004b6 1b         1907 	.data.b	27
+000004b7 1b         1908 	.data.b	27
+000004b8 1b         1909 	.data.b	27
+000004b9 1b         1910 	.data.b	27
+000004ba 1b         1911 	.data.b	27
+000004bb 34         1912 	.data.b	52
+000004bc 85         1913 	.data.b	133
+000004bd 020500     1914 	.data.b	0,5,2
+000004c0 00000000*  1915 	.data.w	.LDWlin8
+000004c4 0b         1916 	.data.b	11
+
+                                                                      Page 38
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000004c5 0b         1917 	.data.b	11
+000004c6 020500     1918 	.data.b	0,5,2
+000004c9 00000000*  1919 	.data.w	.LDWlin9
+000004cd 0c         1920 	.data.b	12
+000004ce 0b         1921 	.data.b	11
+000004cf 020500     1922 	.data.b	0,5,2
+000004d2 00000000*  1923 	.data.w	.LDWlin10
+000004d6 0b         1924 	.data.b	11
+000004d7 0b         1925 	.data.b	11
+000004d8 020500     1926 	.data.b	0,5,2
+000004db 00000000*  1927 	.data.w	.LDWlin11
+000004df 0c         1928 	.data.b	12
+000004e0 0b         1929 	.data.b	11
+000004e1 020500     1930 	.data.b	0,5,2
+000004e4 00000000*  1931 	.data.w	.LDWlin12
+000004e8 0b         1932 	.data.b	11
+000004e9 0b         1933 	.data.b	11
+000004ea 020500     1934 	.data.b	0,5,2
+000004ed 00000000*  1935 	.data.w	.LDWlin13
+000004f1 0c         1936 	.data.b	12
+000004f2 0c         1937 	.data.b	12
+000004f3 0b         1938 	.data.b	11
+000004f4 54         1939 	.data.b	84
+000004f5 02         1940 	.data.b	2
+000004f6 00         1941 	.data.b	0
+000004f7 0c         1942 	.data.b	12
+000004f8 4c         1943 	.data.b	76
+000004f9 020500     1944 	.data.b	0,5,2
+000004fc 00000000*  1945 	.data.w	.LDWlin14
+00000500 0b         1946 	.data.b	11
+00000501 0b         1947 	.data.b	11
+00000502 3b         1948 	.data.b	59
+00000503 020500     1949 	.data.b	0,5,2
+00000506 00000000*  1950 	.data.w	.LDWlin15
+0000050a 0b         1951 	.data.b	11
+0000050b 0c         1952 	.data.b	12
+0000050c 0b         1953 	.data.b	11
+0000050d 93         1954 	.data.b	147
+0000050e 33         1955 	.data.b	51
+0000050f 02         1956 	.data.b	2
+00000510 00         1957 	.data.b	0
+00000511 0c         1958 	.data.b	12
+00000512 1b         1959 	.data.b	27
+00000513 7c         1960 	.data.b	124
+00000514 020500     1961 	.data.b	0,5,2
+00000517 00000000*  1962 	.data.w	.LDWlin16
+0000051b 0b         1963 	.data.b	11
+0000051c 0b         1964 	.data.b	11
+0000051d 1b         1965 	.data.b	27
+0000051e 02         1966 	.data.b	2
+0000051f 00         1967 	.data.b	0
+00000520 0b         1968 	.data.b	11
+00000521 020500     1969 	.data.b	0,5,2
+00000524 00000000*  1970 	.data.w	.LDWlin17
+00000528 0b         1971 	.data.b	11
+00000529 0b         1972 	.data.b	11
+0000052a 1b         1973 	.data.b	27
+0000052b 02         1974 	.data.b	2
+0000052c 00         1975 	.data.b	0
+0000052d 0c         1976 	.data.b	12
+0000052e 020500     1977 	.data.b	0,5,2
+
+                                                                      Page 39
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000531 00000000*  1978 	.data.w	.LDWlin18
+00000535 0b         1979 	.data.b	11
+00000536 0b         1980 	.data.b	11
+00000537 3b         1981 	.data.b	59
+00000538 020500     1982 	.data.b	0,5,2
+0000053b 00000000*  1983 	.data.w	.LDWlin19
+0000053f 0b         1984 	.data.b	11
+00000540 0c         1985 	.data.b	12
+00000541 0b         1986 	.data.b	11
+00000542 2b         1987 	.data.b	43
+00000543 2b         1988 	.data.b	43
+00000544 02         1989 	.data.b	2
+00000545 00         1990 	.data.b	0
+00000546 0b         1991 	.data.b	11
+00000547 3b         1992 	.data.b	59
+00000548 02         1993 	.data.b	2
+00000549 08         1994 	.data.b	8
+0000054a 010100     1995 	.data.b	0,1,1
+                    1996 	.section	.debug_info		;off: 929
+000003a1 16         1997 	.data.b	22
+                    1998 	.section	.debug_str		;off: 515
+00000203 78756c46   1999 	.data.b	70,108,117,120,87,101,97,107,70,115,112,84,97,98,108,101,80,111,119,101,114,70,97,99,116,111,114,95,112,116,114,0
+00000207 6b616557 
+0000020b 54707346 
+0000020f 656c6261 
+00000213 65776f50 
+00000217 63614672 
+0000021b 5f726f74 
+0000021f 00727470 
+                    2000 	.section	.debug_info		;off: 930
+000003a2 00000000*  2001 	.data.w	.Ldw_str_begin+515
+000003a6 42         2002 	.data.b	66
+000003a7 25         2003 	.data.b	37
+000003a8 01         2004 	.data.b	1
+000003a9 00000000*  2005 	.data.w	.Ldw_begin+119
+000003ad 00         2006 	.data.b	0
+000003ae 00000000*  2007 	.data.w	.Ldw_loc_begin+297
+                    2008 	.section	.debug_loc		;off: 297
+00000129 ffffffff   2009 	.data.w	0xffffffff
+0000012d 00000000*  2010 	.data.w	CddPmsm_FluxweakCompensate
+00000131 00000000   2011 	.data.w	.LDW31-CddPmsm_FluxweakCompensate
+00000135 00000018   2012 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+00000139 0001       2013 	.data.b	1,0
+0000013b 50         2014 	.data.b	80
+0000013c 00000018   2015 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+00000140 000001b8   2016 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+00000144 0001       2017 	.data.b	1,0
+00000146 55         2018 	.data.b	85
+00000147 00000000   2019 	.data.w	0x0
+0000014b 00000000   2020 	.data.w	0x0
+                    2021 
+                    2022 	.section	.debug_info		;off: 946
+000003b2 16         2023 	.data.b	22
+                    2024 	.section	.debug_str		;off: 547
+00000223 78756c46   2025 	.data.b	70,108,117,120,87,101,97,107,70,115,112,84,97,98,108,101,83,112,101,101,100,95,112,116,114,0
+00000227 6b616557 
+0000022b 54707346 
+0000022f 656c6261 
+00000233 65657053 
+00000237 74705f64 
+0000023b 0072 
+
+                                                                      Page 40
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+                    2026 	.section	.debug_info		;off: 947
+000003b3 00000000*  2027 	.data.w	.Ldw_str_begin+547
+000003b7 43         2028 	.data.b	67
+000003b8 1f         2029 	.data.b	31
+000003b9 01         2030 	.data.b	1
+000003ba 00000000*  2031 	.data.w	.Ldw_begin+124
+000003be 00         2032 	.data.b	0
+000003bf 00000000*  2033 	.data.w	.Ldw_loc_begin+335
+                    2034 	.section	.debug_loc		;off: 335
+0000014f ffffffff   2035 	.data.w	0xffffffff
+00000153 00000000*  2036 	.data.w	CddPmsm_FluxweakCompensate
+00000157 00000000   2037 	.data.w	.LDW31-CddPmsm_FluxweakCompensate
+0000015b 00000018   2038 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+0000015f 0001       2039 	.data.b	1,0
+00000161 51         2040 	.data.b	81
+00000162 00000018   2041 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+00000166 000001b8   2042 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+0000016a 0001       2043 	.data.b	1,0
+0000016c 54         2044 	.data.b	84
+0000016d 00000000   2045 	.data.w	0x0
+00000171 00000000   2046 	.data.w	0x0
+                    2047 
+                    2048 	.section	.debug_info		;off: 963
+000003c3 16         2049 	.data.b	22
+                    2050 	.section	.debug_str		;off: 573
+0000023d 78756c46   2051 	.data.b	70,108,117,120,87,101,97,107,70,115,112,84,97,98,108,101,86,115,76,105,109,105,116,95,117,49,54,112,54,95,112,116,114,0
+00000241 6b616557 
+00000245 54707346 
+00000249 656c6261 
+0000024d 694c7356 
+00000251 5f74696d 
+00000255 70363175 
+00000259 74705f36 
+0000025d 0072 
+                    2052 	.section	.debug_info		;off: 964
+000003c4 00000000*  2053 	.data.w	.Ldw_str_begin+573
+000003c8 44         2054 	.data.b	68
+000003c9 0a         2055 	.data.b	10
+000003ca 01         2056 	.data.b	1
+000003cb 00000000*  2057 	.data.w	.Ldw_begin+129
+000003cf 00         2058 	.data.b	0
+000003d0 00000000*  2059 	.data.w	.Ldw_loc_begin+373
+                    2060 	.section	.debug_loc		;off: 373
+00000175 ffffffff   2061 	.data.w	0xffffffff
+00000179 00000000*  2062 	.data.w	CddPmsm_FluxweakCompensate
+0000017d 00000000   2063 	.data.w	.LDW31-CddPmsm_FluxweakCompensate
+00000181 00000018   2064 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+00000185 0001       2065 	.data.b	1,0
+00000187 52         2066 	.data.b	82
+00000188 00000018   2067 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+0000018c 000001b8   2068 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+00000190 0001       2069 	.data.b	1,0
+00000192 5a         2070 	.data.b	90
+00000193 00000000   2071 	.data.w	0x0
+00000197 00000000   2072 	.data.w	0x0
+                    2073 
+                    2074 	.section	.debug_info		;off: 980
+000003d4 16         2075 	.data.b	22
+                    2076 	.section	.debug_str		;off: 607
+0000025f 69686556   2077 	.data.b	86,101,104,105,99,108,101,83,112,101,101,100,95,117,49,54,112,54,0
+00000263 53656c63 
+
+                                                                      Page 41
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000267 64656570 
+0000026b 3631755f 
+0000026f 003670 
+                    2078 	.section	.debug_info		;off: 981
+000003d5 00000000*  2079 	.data.w	.Ldw_str_begin+607
+000003d9 45         2080 	.data.b	69
+000003da 09         2081 	.data.b	9
+000003db 01         2082 	.data.b	1
+000003dc 00000000*  2083 	.data.w	.Ldw_begin+353
+000003e0 00         2084 	.data.b	0
+000003e1 00000000*  2085 	.data.w	.Ldw_loc_begin+411
+                    2086 	.section	.debug_loc		;off: 411
+0000019b ffffffff   2087 	.data.w	0xffffffff
+0000019f 00000000*  2088 	.data.w	CddPmsm_FluxweakCompensate
+000001a3 00000000   2089 	.data.w	.LDW31-CddPmsm_FluxweakCompensate
+000001a7 00000018   2090 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+000001ab 0001       2091 	.data.b	1,0
+000001ad 53         2092 	.data.b	83
+000001ae 00000018   2093 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+000001b2 000001b8   2094 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+000001b6 0001       2095 	.data.b	1,0
+000001b8 56         2096 	.data.b	86
+000001b9 00000000   2097 	.data.w	0x0
+000001bd 00000000   2098 	.data.w	0x0
+                    2099 
+                    2100 	.section	.debug_info		;off: 997
+000003e5 16         2101 	.data.b	22
+                    2102 	.section	.debug_str		;off: 626
+00000272 65657053   2103 	.data.b	83,112,101,101,100,82,112,109,95,115,49,54,112,48,0
+00000276 6d705264 
+0000027a 3631735f 
+0000027e 003070 
+                    2104 	.section	.debug_info		;off: 998
+000003e6 00000000*  2105 	.data.w	.Ldw_str_begin+626
+000003ea 46         2106 	.data.b	70
+000003eb 09         2107 	.data.b	9
+000003ec 01         2108 	.data.b	1
+000003ed 00000000*  2109 	.data.w	.Ldw_begin+366
+000003f1 00         2110 	.data.b	0
+000003f2 00000000*  2111 	.data.w	.Ldw_loc_begin+449
+                    2112 	.section	.debug_loc		;off: 449
+000001c1 ffffffff   2113 	.data.w	0xffffffff
+000001c5 00000000*  2114 	.data.w	CddPmsm_FluxweakCompensate
+000001c9 00000000   2115 	.data.w	.LDW31-CddPmsm_FluxweakCompensate
+000001cd 00000018   2116 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+000001d1 0002       2117 	.data.b	2,0
+000001d3 7d         2118 	.data.b	125
+000001d4 30         2119 	.data.b	48
+000001d5 00000018   2120 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+000001d9 000001b8   2121 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+000001dd 0001       2122 	.data.b	1,0
+000001df 5c         2123 	.data.b	92
+000001e0 00000000   2124 	.data.w	0x0
+000001e4 00000000   2125 	.data.w	0x0
+                    2126 
+                    2127 	.section	.debug_info		;off: 1014
+000003f6 16         2128 	.data.b	22
+                    2129 	.section	.debug_str		;off: 641
+00000281 75716552   2130 	.data.b	82,101,113,117,101,115,116,84,111,114,113,117,101,95,115,49,54,112,49,48,0
+00000285 54747365 
+00000289 7571726f 
+
+                                                                      Page 42
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+0000028d 31735f65 
+00000291 30317036 
+00000295 00 
+                    2131 	.section	.debug_info		;off: 1015
+000003f7 00000000*  2132 	.data.w	.Ldw_str_begin+641
+000003fb 47         2133 	.data.b	71
+000003fc 0c         2134 	.data.b	12
+000003fd 01         2135 	.data.b	1
+000003fe 00000000*  2136 	.data.w	.Ldw_begin+366
+00000402 00         2137 	.data.b	0
+00000403 00000000*  2138 	.data.w	.Ldw_loc_begin+488
+                    2139 	.section	.debug_loc		;off: 488
+000001e8 ffffffff   2140 	.data.w	0xffffffff
+000001ec 00000000*  2141 	.data.w	CddPmsm_FluxweakCompensate
+000001f0 00000000   2142 	.data.w	.LDW31-CddPmsm_FluxweakCompensate
+000001f4 00000018   2143 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+000001f8 0002       2144 	.data.b	2,0
+000001fa 7d         2145 	.data.b	125
+000001fb 34         2146 	.data.b	52
+000001fc 00000018   2147 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+00000200 000001b8   2148 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+00000204 0001       2149 	.data.b	1,0
+00000206 5b         2150 	.data.b	91
+00000207 00000000   2151 	.data.w	0x0
+0000020b 00000000   2152 	.data.w	0x0
+                    2153 
+                    2154 	.section	.debug_info		;off: 1031
+00000407 16         2155 	.data.b	22
+                    2156 	.section	.debug_str		;off: 662
+00000296 546d6941   2157 	.data.b	65,105,109,84,111,114,113,117,101,95,115,49,54,112,49,48,95,112,116,114,0
+0000029a 7571726f 
+0000029e 31735f65 
+000002a2 30317036 
+000002a6 7274705f 
+000002aa 00 
+                    2158 	.section	.debug_info		;off: 1032
+00000408 00000000*  2159 	.data.w	.Ldw_str_begin+662
+0000040c 48         2160 	.data.b	72
+0000040d 0d         2161 	.data.b	13
+0000040e 01         2162 	.data.b	1
+0000040f 00000000*  2163 	.data.w	.Ldw_begin+141
+00000413 00         2164 	.data.b	0
+00000414 00000000*  2165 	.data.w	.Ldw_loc_begin+527
+                    2166 	.section	.debug_loc		;off: 527
+0000020f ffffffff   2167 	.data.w	0xffffffff
+00000213 00000000*  2168 	.data.w	CddPmsm_FluxweakCompensate
+00000217 00000000   2169 	.data.w	.LDW31-CddPmsm_FluxweakCompensate
+0000021b 000001b8   2170 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+0000021f 0002       2171 	.data.b	2,0
+00000221 7d         2172 	.data.b	125
+00000222 38         2173 	.data.b	56
+00000223 00000000   2174 	.data.w	0x0
+00000227 00000000   2175 	.data.w	0x0
+                    2176 
+                    2177 	.section	.debug_info		;off: 1048
+00000418 16         2178 	.data.b	22
+                    2179 	.section	.debug_str		;off: 683
+000002ab 65527149   2180 	.data.b	73,113,82,101,102,70,108,117,120,95,102,51,50,112,48,95,112,116,114,0
+000002af 756c4666 
+000002b3 33665f78 
+000002b7 5f307032 
+
+                                                                      Page 43
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000002bb 00727470 
+                    2181 	.section	.debug_info		;off: 1049
+00000419 00000000*  2182 	.data.w	.Ldw_str_begin+683
+0000041d 49         2183 	.data.b	73
+0000041e 0b         2184 	.data.b	11
+0000041f 01         2185 	.data.b	1
+00000420 00000000*  2186 	.data.w	.Ldw_begin+146
+00000424 00         2187 	.data.b	0
+00000425 00000000*  2188 	.data.w	.Ldw_loc_begin+555
+                    2189 	.section	.debug_loc		;off: 555
+0000022b ffffffff   2190 	.data.w	0xffffffff
+0000022f 00000000*  2191 	.data.w	CddPmsm_FluxweakCompensate
+00000233 00000000   2192 	.data.w	.LDW31-CddPmsm_FluxweakCompensate
+00000237 000001b8   2193 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+0000023b 0002       2194 	.data.b	2,0
+0000023d 7d         2195 	.data.b	125
+0000023e 3c         2196 	.data.b	60
+0000023f 00000000   2197 	.data.w	0x0
+00000243 00000000   2198 	.data.w	0x0
+                    2199 
+                    2200 	.section	.debug_info		;off: 1065
+00000429 16         2201 	.data.b	22
+                    2202 	.section	.debug_str		;off: 703
+000002bf 65526449   2203 	.data.b	73,100,82,101,102,70,108,117,120,95,102,51,50,112,48,95,112,116,114,0
+000002c3 756c4666 
+000002c7 33665f78 
+000002cb 5f307032 
+000002cf 00727470 
+                    2204 	.section	.debug_info		;off: 1066
+0000042a 00000000*  2205 	.data.w	.Ldw_str_begin+703
+0000042e 4a         2206 	.data.b	74
+0000042f 0b         2207 	.data.b	11
+00000430 01         2208 	.data.b	1
+00000431 00000000*  2209 	.data.w	.Ldw_begin+146
+00000435 00         2210 	.data.b	0
+00000436 00000000*  2211 	.data.w	.Ldw_loc_begin+583
+                    2212 	.section	.debug_loc		;off: 583
+00000247 ffffffff   2213 	.data.w	0xffffffff
+0000024b 00000000*  2214 	.data.w	CddPmsm_FluxweakCompensate
+0000024f 00000000   2215 	.data.w	.LDW31-CddPmsm_FluxweakCompensate
+00000253 000001b8   2216 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+00000257 0003       2217 	.data.b	3,0
+00000259 7d         2218 	.data.b	125
+0000025a 00c0       2219 	.data.b	192,0
+0000025c 00000000   2220 	.data.w	0x0
+00000260 00000000   2221 	.data.w	0x0
+                    2222 
+                    2223 	.section	.debug_info		;off: 1082
+0000043a 22         2224 	.data.b	34
+0000043b 00000000*  2225 	.data.w	.LDW41
+0000043f 00000000*  2226 	.data.w	.LDW51
+                    2227 
+00000443 07         2228 	.data.b	7
+                    2229 	.section	.debug_str		;off: 723
+000002d3 65657053   2230 	.data.b	83,112,101,101,100,82,112,109,65,98,115,95,117,49,54,112,48,0
+000002d7 6d705264 
+000002db 5f736241 
+000002df 70363175 
+000002e3 0030 
+                    2231 	.section	.debug_info		;off: 1092
+00000444 00000000*  2232 	.data.w	.Ldw_str_begin+723
+
+                                                                      Page 44
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000448 4d         2233 	.data.b	77
+00000449 09         2234 	.data.b	9
+0000044a 01         2235 	.data.b	1
+0000044b 00000000*  2236 	.data.w	.Ldw_begin+353
+0000044f 00         2237 	.data.b	0
+00000450 00         2238 	.data.b	0
+00000451 00000000*  2239 	.data.w	.Ldw_loc_begin+612
+                    2240 	.section	.debug_loc		;off: 612
+00000264 ffffffff   2241 	.data.w	0xffffffff
+00000268 00000000*  2242 	.data.w	CddPmsm_FluxweakCompensate
+0000026c 00000018   2243 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+00000270 000001b8   2244 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+00000274 0001       2245 	.data.b	1,0
+00000276 57         2246 	.data.b	87
+00000277 00000000   2247 	.data.w	0x0
+0000027b 00000000   2248 	.data.w	0x0
+                    2249 
+                    2250 	.section	.debug_info		;off: 1109
+00000455 07         2251 	.data.b	7
+                    2252 	.section	.debug_str		;off: 741
+000002e5 69686556   2253 	.data.b	86,101,104,105,99,108,101,83,112,101,101,100,65,98,115,95,117,49,54,112,54,0
+000002e9 53656c63 
+000002ed 64656570 
+000002f1 5f736241 
+000002f5 70363175 
+000002f9 0036 
+                    2254 	.section	.debug_info		;off: 1110
+00000456 00000000*  2255 	.data.w	.Ldw_str_begin+741
+0000045a 4e         2256 	.data.b	78
+0000045b 09         2257 	.data.b	9
+0000045c 01         2258 	.data.b	1
+0000045d 00000000*  2259 	.data.w	.Ldw_begin+353
+00000461 00         2260 	.data.b	0
+00000462 00         2261 	.data.b	0
+00000463 00000000*  2262 	.data.w	.Ldw_loc_begin+639
+                    2263 	.section	.debug_loc		;off: 639
+0000027f ffffffff   2264 	.data.w	0xffffffff
+00000283 00000000*  2265 	.data.w	CddPmsm_FluxweakCompensate
+00000287 00000018   2266 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+0000028b 000001b8   2267 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+0000028f 0001       2268 	.data.b	1,0
+00000291 50         2269 	.data.b	80
+00000292 00000000   2270 	.data.w	0x0
+00000296 00000000   2271 	.data.w	0x0
+                    2272 
+                    2273 	.section	.debug_info		;off: 1127
+00000467 07         2274 	.data.b	7
+                    2275 	.section	.debug_str		;off: 763
+000002fb 65657053   2276 	.data.b	83,112,101,101,100,80,111,119,101,114,70,97,99,116,111,114,95,117,49,54,112,48,0
+000002ff 776f5064 
+00000303 61467265 
+00000307 726f7463 
+0000030b 3631755f 
+0000030f 003070 
+                    2277 	.section	.debug_info		;off: 1128
+00000468 00000000*  2278 	.data.w	.Ldw_str_begin+763
+0000046c 4f         2279 	.data.b	79
+0000046d 09         2280 	.data.b	9
+0000046e 01         2281 	.data.b	1
+0000046f 00000000*  2282 	.data.w	.Ldw_begin+353
+00000473 00         2283 	.data.b	0
+
+                                                                      Page 45
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000474 00         2284 	.data.b	0
+00000475 00000000*  2285 	.data.w	.Ldw_loc_begin+666
+                    2286 	.section	.debug_loc		;off: 666
+0000029a ffffffff   2287 	.data.w	0xffffffff
+0000029e 00000000*  2288 	.data.w	CddPmsm_FluxweakCompensate
+000002a2 00000018   2289 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+000002a6 000001b8   2290 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+000002aa 0001       2291 	.data.b	1,0
+000002ac 50         2292 	.data.b	80
+000002ad 00000000   2293 	.data.w	0x0
+000002b1 00000000   2294 	.data.w	0x0
+                    2295 
+                    2296 	.section	.debug_info		;off: 1145
+00000479 07         2297 	.data.b	7
+                    2298 	.section	.debug_str		;off: 786
+00000312 546d6941   2299 	.data.b	65,105,109,84,111,114,113,117,101,95,115,49,54,112,49,48,0
+00000316 7571726f 
+0000031a 31735f65 
+0000031e 30317036 
+00000322 00 
+                    2300 	.section	.debug_info		;off: 1146
+0000047a 00000000*  2301 	.data.w	.Ldw_str_begin+786
+0000047e 50         2302 	.data.b	80
+0000047f 09         2303 	.data.b	9
+00000480 01         2304 	.data.b	1
+00000481 00000000*  2305 	.data.w	.Ldw_begin+366
+00000485 00         2306 	.data.b	0
+00000486 00         2307 	.data.b	0
+00000487 00000000*  2308 	.data.w	.Ldw_loc_begin+693
+                    2309 	.section	.debug_loc		;off: 693
+000002b5 ffffffff   2310 	.data.w	0xffffffff
+000002b9 00000000*  2311 	.data.w	CddPmsm_FluxweakCompensate
+000002bd 00000018   2312 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+000002c1 000001b8   2313 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+000002c5 0001       2314 	.data.b	1,0
+000002c7 57         2315 	.data.b	87
+000002c8 00000000   2316 	.data.w	0x0
+000002cc 00000000   2317 	.data.w	0x0
+                    2318 
+                    2319 	.section	.debug_info		;off: 1163
+0000048b 07         2320 	.data.b	7
+                    2321 	.section	.debug_str		;off: 803
+00000323 65776f50   2322 	.data.b	80,111,119,101,114,70,97,99,116,111,114,95,102,51,50,112,48,0
+00000327 63614672 
+0000032b 5f726f74 
+0000032f 70323366 
+00000333 0030 
+                    2323 	.section	.debug_info		;off: 1164
+0000048c 00000000*  2324 	.data.w	.Ldw_str_begin+803
+00000490 51         2325 	.data.b	81
+00000491 0a         2326 	.data.b	10
+00000492 01         2327 	.data.b	1
+00000493 00000000*  2328 	.data.w	.Ldw_begin+392
+00000497 00         2329 	.data.b	0
+00000498 00         2330 	.data.b	0
+00000499 00000000*  2331 	.data.w	.Ldw_loc_begin+720
+                    2332 	.section	.debug_loc		;off: 720
+000002d0 ffffffff   2333 	.data.w	0xffffffff
+000002d4 00000000*  2334 	.data.w	CddPmsm_FluxweakCompensate
+000002d8 00000018   2335 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+000002dc 000001b8   2336 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+
+                                                                      Page 46
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000002e0 0003       2337 	.data.b	3,0
+000002e2 90         2338 	.data.b	144
+000002e3 0287       2339 	.data.b	135,2
+000002e5 00000000   2340 	.data.w	0x0
+000002e9 00000000   2341 	.data.w	0x0
+                    2342 
+                    2343 	.section	.debug_info		;off: 1181
+0000049d 07         2344 	.data.b	7
+                    2345 	.section	.debug_str		;off: 821
+00000335 71726f54   2346 	.data.b	84,111,114,113,117,101,70,97,99,116,111,114,95,102,51,50,112,48,0
+00000339 61466575 
+0000033d 726f7463 
+00000341 3233665f 
+00000345 003070 
+                    2347 	.section	.debug_info		;off: 1182
+0000049e 00000000*  2348 	.data.w	.Ldw_str_begin+821
+000004a2 52         2349 	.data.b	82
+000004a3 0a         2350 	.data.b	10
+000004a4 01         2351 	.data.b	1
+000004a5 00000000*  2352 	.data.w	.Ldw_begin+392
+000004a9 00         2353 	.data.b	0
+000004aa 00         2354 	.data.b	0
+000004ab 00000000*  2355 	.data.w	.Ldw_loc_begin+749
+                    2356 	.section	.debug_loc		;off: 749
+000002ed ffffffff   2357 	.data.w	0xffffffff
+000002f1 00000000*  2358 	.data.w	CddPmsm_FluxweakCompensate
+000002f5 00000018   2359 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+000002f9 000001b8   2360 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+000002fd 0003       2361 	.data.b	3,0
+000002ff 90         2362 	.data.b	144
+00000300 0286       2363 	.data.b	134,2
+00000302 00000000   2364 	.data.w	0x0
+00000306 00000000   2365 	.data.w	0x0
+                    2366 
+                    2367 	.section	.debug_info		;off: 1199
+000004af 07         2368 	.data.b	7
+                    2369 	.section	.debug_str		;off: 840
+00000348 65527349   2370 	.data.b	73,115,82,101,102,65,98,115,95,102,51,50,112,48,0
+0000034c 73624166 
+00000350 3233665f 
+00000354 003070 
+                    2371 	.section	.debug_info		;off: 1200
+000004b0 00000000*  2372 	.data.w	.Ldw_str_begin+840
+000004b4 53         2373 	.data.b	83
+000004b5 0a         2374 	.data.b	10
+000004b6 01         2375 	.data.b	1
+000004b7 00000000*  2376 	.data.w	.Ldw_begin+392
+000004bb 00         2377 	.data.b	0
+000004bc 00         2378 	.data.b	0
+000004bd 00000000*  2379 	.data.w	.Ldw_loc_begin+778
+                    2380 	.section	.debug_loc		;off: 778
+0000030a ffffffff   2381 	.data.w	0xffffffff
+0000030e 00000000*  2382 	.data.w	CddPmsm_FluxweakCompensate
+00000312 00000018   2383 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+00000316 000001b8   2384 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+0000031a 0003       2385 	.data.b	3,0
+0000031c 90         2386 	.data.b	144
+0000031d 0285       2387 	.data.b	133,2
+0000031f 00000000   2388 	.data.w	0x0
+00000323 00000000   2389 	.data.w	0x0
+                    2390 
+
+                                                                      Page 47
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+                    2391 	.section	.debug_info		;off: 1217
+000004c1 07         2392 	.data.b	7
+                    2393 	.section	.debug_str		;off: 855
+00000357 65526449   2394 	.data.b	73,100,82,101,102,65,98,115,95,102,51,50,112,48,0
+0000035b 73624166 
+0000035f 3233665f 
+00000363 003070 
+                    2395 	.section	.debug_info		;off: 1218
+000004c2 00000000*  2396 	.data.w	.Ldw_str_begin+855
+000004c6 54         2397 	.data.b	84
+000004c7 0a         2398 	.data.b	10
+000004c8 01         2399 	.data.b	1
+000004c9 00000000*  2400 	.data.w	.Ldw_begin+392
+000004cd 00         2401 	.data.b	0
+000004ce 00         2402 	.data.b	0
+000004cf 00000000*  2403 	.data.w	.Ldw_loc_begin+807
+                    2404 	.section	.debug_loc		;off: 807
+00000327 ffffffff   2405 	.data.w	0xffffffff
+0000032b 00000000*  2406 	.data.w	CddPmsm_FluxweakCompensate
+0000032f 00000018   2407 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+00000333 000001b8   2408 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+00000337 0003       2409 	.data.b	3,0
+00000339 90         2410 	.data.b	144
+0000033a 0286       2411 	.data.b	134,2
+0000033c 00000000   2412 	.data.w	0x0
+00000340 00000000   2413 	.data.w	0x0
+                    2414 
+                    2415 	.section	.debug_info		;off: 1235
+000004d3 07         2416 	.data.b	7
+                    2417 	.section	.debug_str		;off: 870
+00000366 65527149   2418 	.data.b	73,113,82,101,102,65,98,115,95,102,51,50,112,48,0
+0000036a 73624166 
+0000036e 3233665f 
+00000372 003070 
+                    2419 	.section	.debug_info		;off: 1236
+000004d4 00000000*  2420 	.data.w	.Ldw_str_begin+870
+000004d8 55         2421 	.data.b	85
+000004d9 0a         2422 	.data.b	10
+000004da 01         2423 	.data.b	1
+000004db 00000000*  2424 	.data.w	.Ldw_begin+392
+000004df 00         2425 	.data.b	0
+000004e0 00         2426 	.data.b	0
+000004e1 00000000*  2427 	.data.w	.Ldw_loc_begin+836
+                    2428 	.section	.debug_loc		;off: 836
+00000344 ffffffff   2429 	.data.w	0xffffffff
+00000348 00000000*  2430 	.data.w	CddPmsm_FluxweakCompensate
+0000034c 00000018   2431 	.data.w	.LDW41-CddPmsm_FluxweakCompensate
+00000350 000001b8   2432 	.data.w	.LDW51-CddPmsm_FluxweakCompensate
+00000354 0003       2433 	.data.b	3,0
+00000356 90         2434 	.data.b	144
+00000357 01f5       2435 	.data.b	245,1
+00000359 00000000   2436 	.data.w	0x0
+0000035d 00000000   2437 	.data.w	0x0
+                    2438 
+                    2439 	.section	.debug_info		;off: 1253
+000004e5 00         2440 	.data.b	0
+                    2441 
+000004e6 00         2442 	.data.b	0
+                    2443 
+000004e7 00         2444 	.data.b	0
+                    2445 
+
+                                                                      Page 48
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+                    2446 	.section	.debug_macinfo		;off: 0
+00000000 01         2447 	.data.b	1
+00000001 00         2448 	.data.b	0
+00000002 54535f5f   2449 	.data.b	95,95,83,84,68,67,95,95,32,49,0
+00000006 5f5f4344 
+0000000a 003120 
+0000000d 01         2450 	.data.b	1
+0000000e 00         2451 	.data.b	0
+0000000f 68675f5f   2452 	.data.b	95,95,103,104,115,95,95,32,49,0
+00000013 205f5f73 
+00000017 0031 
+00000019 01         2453 	.data.b	1
+0000001a 00         2454 	.data.b	0
+0000001b 54535f5f   2455 	.data.b	95,95,83,84,68,67,95,86,69,82,83,73,79,78,95,95,32,49,57,57,57,48,49,76,0
+0000001f 565f4344 
+00000023 49535245 
+00000027 5f5f4e4f 
+0000002b 39393120 
+0000002f 4c313039 
+00000033 00 
+00000034 01         2456 	.data.b	1
+00000035 00         2457 	.data.b	0
+00000036 54415f5f   2458 	.data.b	95,95,65,84,84,82,73,66,85,84,69,83,32,49,0
+0000003a 42495254 
+0000003e 53455455 
+00000042 003120 
+00000045 01         2459 	.data.b	1
+00000046 00         2460 	.data.b	0
+00000047 44455f5f   2461 	.data.b	95,95,69,68,71,95,95,32,49,0
+0000004b 205f5f47 
+0000004f 0031 
+00000051 01         2462 	.data.b	1
+00000052 00         2463 	.data.b	0
+00000053 6f535f5f   2464 	.data.b	95,95,83,111,102,116,119,97,114,101,68,111,117,98,108,101,32,49,0
+00000057 61777466 
+0000005b 6f446572 
+0000005f 656c6275 
+00000063 003120 
+00000066 01         2465 	.data.b	1
+00000067 00         2466 	.data.b	0
+00000068 68675f5f   2467 	.data.b	95,95,103,104,115,95,109,97,120,95,112,97,99,107,95,118,97,108,117,101,32,56,0
+0000006c 616d5f73 
+00000070 61705f78 
+00000074 765f6b63 
+00000078 65756c61 
+0000007c 003820 
+0000007f 01         2468 	.data.b	1
+00000080 00         2469 	.data.b	0
+00000081 694c5f5f   2470 	.data.b	95,95,76,105,116,116,108,101,69,110,100,105,97,110,95,95,32,49,0
+00000085 656c7474 
+00000089 69646e45 
+0000008d 5f5f6e61 
+00000091 003120 
+00000094 01         2471 	.data.b	1
+00000095 00         2472 	.data.b	0
+00000096 48535f5f   2473 	.data.b	95,95,83,72,82,84,95,66,73,84,32,49,54,0
+0000009a 425f5452 
+0000009e 31205449 
+000000a2 0036 
+000000a4 01         2474 	.data.b	1
+000000a5 00         2475 	.data.b	0
+
+                                                                      Page 49
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000000a6 4e495f5f   2476 	.data.b	95,95,73,78,84,95,66,73,84,32,51,50,0
+000000aa 49425f54 
+000000ae 32332054 
+000000b2 00 
+000000b3 01         2477 	.data.b	1
+000000b4 00         2478 	.data.b	0
+000000b5 4f4c5f5f   2479 	.data.b	95,95,76,79,78,71,95,66,73,84,32,51,50,0
+000000b9 425f474e 
+000000bd 33205449 
+000000c1 0032 
+000000c3 01         2480 	.data.b	1
+000000c4 00         2481 	.data.b	0
+000000c5 43575f5f   2482 	.data.b	95,95,87,67,72,65,82,95,66,73,84,32,49,54,0
+000000c9 5f524148 
+000000cd 20544942 
+000000d1 003631 
+000000d4 01         2483 	.data.b	1
+000000d5 00         2484 	.data.b	0
+000000d6 54505f5f   2485 	.data.b	95,95,80,84,82,95,66,73,84,32,51,50,0
+000000da 49425f52 
+000000de 32332054 
+000000e2 00 
+000000e3 01         2486 	.data.b	1
+000000e4 00         2487 	.data.b	0
+000000e5 4c4c5f5f   2488 	.data.b	95,95,76,76,79,78,71,95,66,73,84,32,54,52,0
+000000e9 5f474e4f 
+000000ed 20544942 
+000000f1 003436 
+000000f4 01         2489 	.data.b	1
+000000f5 00         2490 	.data.b	0
+000000f6 444c5f5f   2491 	.data.b	95,95,76,68,66,76,95,83,73,90,69,32,56,0
+000000fa 535f4c42 
+000000fe 20455a49 
+00000102 0038 
+00000104 01         2492 	.data.b	1
+00000105 00         2493 	.data.b	0
+00000106 45525f5f   2494 	.data.b	95,95,82,69,71,95,66,73,84,32,51,50,0
+0000010a 49425f47 
+0000010e 32332054 
+00000112 00 
+00000113 01         2495 	.data.b	1
+00000114 00         2496 	.data.b	0
+00000115 43575f5f   2497 	.data.b	95,95,87,67,104,97,114,95,73,115,95,85,110,115,105,103,110,101,100,95,95,32,49,0
+00000119 5f726168 
+0000011d 555f7349 
+00000121 6769736e 
+00000125 5f64656e 
+00000129 0031205f 
+0000012d 03         2498 	.data.b	3
+0000012e 00         2499 	.data.b	0
+0000012f 01         2500 	.data.b	1
+00000130 03         2501 	.data.b	3
+00000131 01         2502 	.data.b	1
+00000132 02         2503 	.data.b	2
+00000133 03         2504 	.data.b	3
+00000134 04         2505 	.data.b	4
+00000135 03         2506 	.data.b	3
+00000136 03         2507 	.data.b	3
+00000137 1d         2508 	.data.b	29
+00000138 04         2509 	.data.b	4
+00000139 01         2510 	.data.b	1
+
+                                                                      Page 50
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+0000013a 1e         2511 	.data.b	30
+0000013b 54414c50   2512 	.data.b	80,76,65,84,70,79,82,77,95,84,89,80,69,83,95,72,32,0
+0000013f 4d524f46 
+00000143 5059545f 
+00000147 485f5345 
+0000014b 0020 
+0000014d 03         2513 	.data.b	3
+0000014e 2a         2514 	.data.b	42
+0000014f 05         2515 	.data.b	5
+00000150 03         2516 	.data.b	3
+00000151 1b         2517 	.data.b	27
+00000152 06         2518 	.data.b	6
+00000153 01         2519 	.data.b	1
+00000154 70         2520 	.data.b	112
+00000155 49474542   2521 	.data.b	66,69,71,73,78,95,67,95,68,69,67,76,83,32,0
+00000159 5f435f4e 
+0000015d 4c434544 
+00000161 002053 
+00000164 01         2522 	.data.b	1
+00000165 71         2523 	.data.b	113
+00000166 5f444e45   2524 	.data.b	69,78,68,95,67,95,68,69,67,76,83,32,0
+0000016a 45445f43 
+0000016e 20534c43 
+00000172 00 
+00000173 04         2525 	.data.b	4
+00000174 03         2526 	.data.b	3
+00000175 1c         2527 	.data.b	28
+00000176 07         2528 	.data.b	7
+00000177 04         2529 	.data.b	4
+00000178 01         2530 	.data.b	1
+00000179 44         2531 	.data.b	68
+0000017a 4f495f5f   2532 	.data.b	95,95,73,79,32,118,111,108,97,116,105,108,101,0
+0000017e 6c6f7620 
+00000182 6c697461 
+00000186 0065 
+00000188 01         2533 	.data.b	1
+00000189 0180       2534 	.data.b	128,1
+0000018b 41563250   2535 	.data.b	80,50,86,65,82,40,112,116,114,116,121,112,101,44,109,101,109,99,108,97,115,115,44,112,116,114,99,108,97,115,115,41,32,112,116,114,116,121,112,101,32,42,0
+0000018f 74702852 
+00000193 70797472 
+00000197 656d2c65 
+0000019b 616c636d 
+0000019f 702c7373 
+000001a3 6c637274 
+000001a7 29737361 
+000001ab 72747020 
+000001af 65707974 
+000001b3 002a20 
+000001b6 04         2536 	.data.b	4
+000001b7 01         2537 	.data.b	1
+000001b8 53         2538 	.data.b	83
+000001b9 5f555043   2539 	.data.b	67,80,85,95,84,89,80,69,95,51,50,32,51,50,0
+000001bd 45505954 
+000001c1 2032335f 
+000001c5 003233 
+000001c8 01         2540 	.data.b	1
+000001c9 59         2541 	.data.b	89
+000001ca 5f555043   2542 	.data.b	67,80,85,95,84,89,80,69,95,54,52,32,54,52,0
+000001ce 45505954 
+000001d2 2034365f 
+000001d6 003436 
+
+                                                                      Page 51
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000001d9 01         2543 	.data.b	1
+000001da 77         2544 	.data.b	119
+000001db 5f555043   2545 	.data.b	67,80,85,95,84,89,80,69,32,40,67,80,85,95,84,89,80,69,95,51,50,41,0
+000001df 45505954 
+000001e3 50432820 
+000001e7 59545f55 
+000001eb 335f4550 
+000001ef 002932 
+000001f2 04         2546 	.data.b	4
+000001f3 01         2547 	.data.b	1
+000001f4 38         2548 	.data.b	56
+000001f5 5f445453   2549 	.data.b	83,84,68,95,79,78,32,40,49,41,0
+000001f9 28204e4f 
+000001fd 002931 
+00000200 01         2550 	.data.b	1
+00000201 39         2551 	.data.b	57
+00000202 5f445453   2552 	.data.b	83,84,68,95,79,70,70,32,40,48,41,0
+00000206 2046464f 
+0000020a 00293028 
+0000020e 04         2553 	.data.b	4
+0000020f 03         2554 	.data.b	3
+00000210 05         2555 	.data.b	5
+00000211 08         2556 	.data.b	8
+00000212 03         2557 	.data.b	3
+00000213 05         2558 	.data.b	5
+00000214 09         2559 	.data.b	9
+00000215 03         2560 	.data.b	3
+00000216 05         2561 	.data.b	5
+00000217 0a         2562 	.data.b	10
+00000218 04         2563 	.data.b	4
+00000219 03         2564 	.data.b	3
+0000021a 06         2565 	.data.b	6
+0000021b 0b         2566 	.data.b	11
+0000021c 03         2567 	.data.b	3
+0000021d 04         2568 	.data.b	4
+0000021e 0c         2569 	.data.b	12
+0000021f 01         2570 	.data.b	1
+00000220 09         2571 	.data.b	9
+00000221 45534142   2572 	.data.b	66,65,83,69,95,67,85,82,82,69,78,84,32,40,49,48,48,46,48,102,41,0
+00000225 5255435f 
+00000229 544e4552 
+0000022d 30312820 
+00000231 66302e30 
+00000235 0029 
+00000237 01         2573 	.data.b	1
+00000238 0b         2574 	.data.b	11
+00000239 49535341   2575 	.data.b	65,83,83,73,83,84,95,77,79,84,79,82,95,84,79,82,81,85,69,95,67,79,78,83,84,32,40,102,108,111,97,116,51,50,41,40,48,46,48,56,49,56,102,41,0
+0000023d 4d5f5453 
+00000241 524f544f 
+00000245 524f545f 
+00000249 5f455551 
+0000024d 534e4f43 
+00000251 66282054 
+00000255 74616f6c 
+00000259 28293233 
+0000025d 38302e30 
+00000261 29663831 
+00000265 00 
+00000266 01         2576 	.data.b	1
+00000267 12         2577 	.data.b	18
+00000268 51524f54   2578 	.data.b	84,79,82,81,85,69,95,77,65,88,32,40,57,46,48,102,41,0
+
+                                                                      Page 52
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+0000026c 4d5f4555 
+00000270 28205841 
+00000274 66302e39 
+00000278 0029 
+0000027a 01         2579 	.data.b	1
+0000027b 3f         2580 	.data.b	63
+0000027c 4f544f4d   2581 	.data.b	77,79,84,79,82,95,73,83,77,65,88,95,67,85,82,82,69,78,84,95,65,66,83,32,40,102,108,111,97,116,51,50,41,40,84,79,82,81,85,69,95,77,65,88,32,47,32,65,83,83,73,83,84,95,77,79,84,79,82,95
+00000280 53495f52 
+00000284 5f58414d 
+00000288 52525543 
+0000028c 5f544e45 
+00000290 20534241 
+00000294 6f6c6628 
+00000298 32337461 
+0000029c 4f542829 
+000002a0 45555152 
+000002a4 58414d5f 
+000002a8 41202f20 
+000002ac 53495353 
+000002b0 4f4d5f54 
+000002b4 5f524f54 
+000002b8 51524f54   2582 	.data.b	84,79,82,81,85,69,95,67,79,78,83,84,32,47,32,66,65,83,69,95,67,85,82,82,69,78,84,41,0
+000002bc 435f4555 
+000002c0 54534e4f 
+000002c4 42202f20 
+000002c8 5f455341 
+000002cc 52525543 
+000002d0 29544e45 
+000002d4 00 
+000002d5 01         2583 	.data.b	1
+000002d6 40         2584 	.data.b	64
+000002d7 4f544f4d   2585 	.data.b	77,79,84,79,82,95,73,68,77,65,88,95,67,85,82,82,69,78,84,95,65,66,83,32,40,102,108,111,97,116,51,50,41,40,77,79,84,79,82,95,73,83,77,65,88,95,67,85,82,82,69,78,84,95,65,66,83,41,0
+000002db 44495f52 
+000002df 5f58414d 
+000002e3 52525543 
+000002e7 5f544e45 
+000002eb 20534241 
+000002ef 6f6c6628 
+000002f3 32337461 
+000002f7 4f4d2829 
+000002fb 5f524f54 
+000002ff 414d5349 
+00000303 55435f58 
+00000307 4e455252 
+0000030b 42415f54 
+0000030f 002953 
+00000312 01         2586 	.data.b	1
+00000313 41         2587 	.data.b	65
+00000314 4f544f4d   2588 	.data.b	77,79,84,79,82,95,73,81,77,65,88,95,67,85,82,82,69,78,84,95,65,66,83,32,40,102,108,111,97,116,51,50,41,40,77,79,84,79,82,95,73,83,77,65,88,95,67,85,82,82,69,78,84,95,65,66,83,41,0
+00000318 51495f52 
+0000031c 5f58414d 
+00000320 52525543 
+00000324 5f544e45 
+00000328 20534241 
+0000032c 6f6c6628 
+00000330 32337461 
+00000334 4f4d2829 
+00000338 5f524f54 
+0000033c 414d5349 
+00000340 55435f58 
+00000344 4e455252 
+
+                                                                      Page 53
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000348 42415f54 
+0000034c 002953 
+0000034f 04         2589 	.data.b	4
+00000350 03         2590 	.data.b	3
+00000351 05         2591 	.data.b	5
+00000352 0d         2592 	.data.b	13
+00000353 04         2593 	.data.b	4
+00000354 04         2594 	.data.b	4
+00000355 04         2595 	.data.b	4
+00000356 03         2596 	.data.b	3
+00000357 06         2597 	.data.b	6
+00000358 0e         2598 	.data.b	14
+00000359 04         2599 	.data.b	4
+0000035a 04         2600 	.data.b	4
+0000035b 03         2601 	.data.b	3
+0000035c 06         2602 	.data.b	6
+0000035d 0f         2603 	.data.b	15
+0000035e 03         2604 	.data.b	3
+0000035f 24         2605 	.data.b	36
+00000360 10         2606 	.data.b	16
+00000361 03         2607 	.data.b	3
+00000362 028e       2608 	.data.b	142,2
+00000364 11         2609 	.data.b	17
+00000365 03         2610 	.data.b	3
+00000366 09         2611 	.data.b	9
+00000367 12         2612 	.data.b	18
+00000368 04         2613 	.data.b	4
+00000369 04         2614 	.data.b	4
+0000036a 03         2615 	.data.b	3
+0000036b 028f       2616 	.data.b	143,2
+0000036d 13         2617 	.data.b	19
+0000036e 01         2618 	.data.b	1
+0000036f 5b         2619 	.data.b	91
+00000370 5f575342   2620 	.data.b	66,83,87,95,78,79,84,95,85,83,69,68,95,83,84,68,76,73,66,32,83,84,68,95,79,78,0
+00000374 5f544f4e 
+00000378 44455355 
+0000037c 4454535f 
+00000380 2042494c 
+00000384 5f445453 
+00000388 004e4f 
+0000038b 01         2621 	.data.b	1
+0000038c 61         2622 	.data.b	97
+0000038d 5f575342   2623 	.data.b	66,83,87,95,73,76,73,66,95,80,65,82,65,95,85,83,69,68,95,82,69,83,84,82,73,67,84,32,83,84,68,95,79,70,70,0
+00000391 42494c49 
+00000395 5241505f 
+00000399 53555f41 
+0000039d 525f4445 
+000003a1 52545345 
+000003a5 20544349 
+000003a9 5f445453 
+000003ad 0046464f 
+000003b1 01         2624 	.data.b	1
+000003b2 67         2625 	.data.b	103
+000003b3 42494c49   2626 	.data.b	73,76,73,66,95,82,69,83,84,82,73,67,84,32,0
+000003b7 5345525f 
+000003bb 43495254 
+000003bf 002054 
+000003c2 01         2627 	.data.b	1
+000003c3 6b         2628 	.data.b	107
+000003c4 484d454d   2629 	.data.b	77,69,77,72,69,65,80,95,83,84,65,84,73,83,84,73,67,32,83,84,68,95,79,78,0
+000003c8 5f504145 
+
+                                                                      Page 54
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000003cc 54415453 
+000003d0 49545349 
+000003d4 54532043 
+000003d8 4e4f5f44 
+000003dc 00 
+000003dd 04         2630 	.data.b	4
+000003de 03         2631 	.data.b	3
+000003df 0290       2632 	.data.b	144,2
+000003e1 14         2633 	.data.b	20
+000003e2 04         2634 	.data.b	4
+000003e3 04         2635 	.data.b	4
+000003e4 03         2636 	.data.b	3
+000003e5 25         2637 	.data.b	37
+000003e6 15         2638 	.data.b	21
+000003e7 01         2639 	.data.b	1
+000003e8 32         2640 	.data.b	50
+000003e9 4d484353   2641 	.data.b	83,67,72,77,95,67,83,95,80,65,82,65,77,69,84,69,82,95,78,85,77,95,77,65,88,32,49,54,85,0
+000003ed 5f53435f 
+000003f1 41524150 
+000003f5 4554454d 
+000003f9 554e5f52 
+000003fd 414d5f4d 
+00000401 36312058 
+00000405 0055 
+00000407 04         2642 	.data.b	4
+00000408 04         2643 	.data.b	4
+00000409 01         2644 	.data.b	1
+0000040a 08         2645 	.data.b	8
+0000040b 41545053   2646 	.data.b	83,80,84,65,66,76,69,95,83,73,90,69,95,77,65,88,32,50,48,0
+0000040f 5f454c42 
+00000413 455a4953 
+00000417 58414d5f 
+0000041b 00303220 
+0000041f 01         2647 	.data.b	1
+00000420 09         2648 	.data.b	9
+00000421 5f454e4f   2649 	.data.b	79,78,69,95,79,86,69,82,95,84,87,79,95,80,79,87,69,82,95,84,69,78,32,40,102,108,111,97,116,51,50,41,40,48,46,48,48,48,57,55,54,53,54,50,53,41,0
+00000425 5245564f 
+00000429 4f57545f 
+0000042d 574f505f 
+00000431 545f5245 
+00000435 28204e45 
+00000439 616f6c66 
+0000043d 29323374 
+00000441 302e3028 
+00000445 37393030 
+00000449 32363536 
+0000044d 002935 
+00000450 04         2650 	.data.b	4
+00000451 03         2651 	.data.b	3
+00000452 02         2652 	.data.b	2
+00000453 16         2653 	.data.b	22
+00000454 03         2654 	.data.b	3
+00000455 17         2655 	.data.b	23
+00000456 17         2656 	.data.b	23
+00000457 01         2657 	.data.b	1
+00000458 38         2658 	.data.b	56
+00000459 32335f5f   2659 	.data.b	95,95,51,50,116,121,112,101,32,105,110,116,0
+0000045d 65707974 
+00000461 746e6920 
+00000465 00 
+00000466 01         2660 	.data.b	1
+
+                                                                      Page 55
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000467 3f         2661 	.data.b	63
+00000468 36315f5f   2662 	.data.b	95,95,49,54,116,121,112,101,32,115,104,111,114,116,0
+0000046c 65707974 
+00000470 6f687320 
+00000474 007472 
+00000477 01         2663 	.data.b	1
+00000478 5c         2664 	.data.b	92
+00000479 33755f5f   2665 	.data.b	95,95,117,51,50,116,121,112,101,32,117,110,115,105,103,110,101,100,32,95,95,51,50,116,121,112,101,0
+0000047d 70797432 
+00000481 6e752065 
+00000485 6e676973 
+00000489 5f206465 
+0000048d 7432335f 
+00000491 00657079 
+00000495 01         2666 	.data.b	1
+00000496 62         2667 	.data.b	98
+00000497 6e495f5f   2668 	.data.b	95,95,73,110,108,105,110,101,95,107,101,121,119,111,114,100,95,32,105,110,108,105,110,101,0
+0000049b 656e696c 
+0000049f 79656b5f 
+000004a3 64726f77 
+000004a7 6e69205f 
+000004ab 656e696c 
+000004af 00 
+000004b0 01         2669 	.data.b	1
+000004b1 75         2670 	.data.b	117
+000004b2 205f4d5f   2671 	.data.b	95,77,95,32,0
+000004b6 00 
+000004b7 01         2672 	.data.b	1
+000004b8 77         2673 	.data.b	119
+000004b9 6968535f   2674 	.data.b	95,83,104,105,102,116,32,49,0
+000004bd 31207466 
+000004c1 00 
+000004c2 01         2675 	.data.b	1
+000004c3 78         2676 	.data.b	120
+000004c4 444c5f5f   2677 	.data.b	95,95,76,68,98,108,95,77,97,120,95,69,120,112,32,48,120,55,102,102,117,0
+000004c8 4d5f6c62 
+000004cc 455f7861 
+000004d0 30207078 
+000004d4 66663778 
+000004d8 0075 
+000004da 01         2678 	.data.b	1
+000004db 79         2679 	.data.b	121
+000004dc 444c5f5f   2680 	.data.b	95,95,76,68,98,108,95,77,97,110,116,95,90,101,114,111,32,40,40,95,86,95,46,95,73,95,46,95,76,95,61,61,48,41,32,38,38,32,40,40,95,86,95,46,95,73,95,46,95,72,95,32,60,60,32,49,50,41,61,61
+000004e0 4d5f6c62 
+000004e4 5f746e61 
+000004e8 6f72655a 
+000004ec 5f282820 
+000004f0 5f2e5f56 
+000004f4 5f2e5f49 
+000004f8 3d3d5f4c 
+000004fc 26202930 
+00000500 28282026 
+00000504 2e5f565f 
+00000508 2e5f495f 
+0000050c 205f485f 
+00000510 31203c3c 
+00000514 3d3d2932 
+00000518 00292930   2681 	.data.b	48,41,41,0
+0000051c 01         2682 	.data.b	1
+0000051d 0193       2683 	.data.b	147,1
+0000051f 34365f5f   2684 	.data.b	95,95,54,52,116,121,112,101,32,108,111,110,103,32,108,111,110,103,0
+
+                                                                      Page 56
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+00000523 65707974 
+00000527 6e6f6c20 
+0000052b 6f6c2067 
+0000052f 00676e 
+00000532 01         2685 	.data.b	1
+00000533 0196       2686 	.data.b	150,1
+00000535 36755f5f   2687 	.data.b	95,95,117,54,52,116,121,112,101,32,117,110,115,105,103,110,101,100,32,95,95,54,52,116,121,112,101,0
+00000539 70797434 
+0000053d 6e752065 
+00000541 6e676973 
+00000545 5f206465 
+00000549 7434365f 
+0000054d 00657079 
+00000551 04         2688 	.data.b	4
+00000552 01         2689 	.data.b	1
+00000553 2f         2690 	.data.b	47
+00000554 4c465f5f   2691 	.data.b	95,95,70,76,84,95,69,86,65,76,95,77,69,84,72,79,68,32,48,0
+00000558 56455f54 
+0000055c 4d5f4c41 
+00000560 4f485445 
+00000564 00302044 
+00000568 04         2692 	.data.b	4
+00000569 03         2693 	.data.b	3
+0000056a 03         2694 	.data.b	3
+0000056b 18         2695 	.data.b	24
+0000056c 01         2696 	.data.b	1
+0000056d 14         2697 	.data.b	20
+0000056e 4454535f   2698 	.data.b	95,83,84,68,76,73,66,95,72,32,0
+00000572 5f42494c 
+00000576 002048 
+00000579 03         2699 	.data.b	3
+0000057a 16         2700 	.data.b	22
+0000057b 19         2701 	.data.b	25
+0000057c 01         2702 	.data.b	1
+0000057d 28         2703 	.data.b	40
+0000057e 48475f5f   2704 	.data.b	95,95,71,72,83,95,87,65,78,84,95,78,85,76,76,32,0
+00000582 41575f53 
+00000586 4e5f544e 
+0000058a 204c4c55 
+0000058e 00 
+0000058f 01         2705 	.data.b	1
+00000590 29         2706 	.data.b	41
+00000591 48475f5f   2707 	.data.b	95,95,71,72,83,95,87,65,78,84,95,83,73,90,69,95,84,32,0
+00000595 41575f53 
+00000599 535f544e 
+0000059d 5f455a49 
+000005a1 002054 
+000005a4 01         2708 	.data.b	1
+000005a5 2a         2709 	.data.b	42
+000005a6 48475f5f   2710 	.data.b	95,95,71,72,83,95,87,65,78,84,95,83,73,90,69,95,67,32,0
+000005aa 41575f53 
+000005ae 535f544e 
+000005b2 5f455a49 
+000005b6 002043 
+000005b9 04         2711 	.data.b	4
+000005ba 03         2712 	.data.b	3
+000005bb 17         2713 	.data.b	23
+000005bc 1a         2714 	.data.b	26
+000005bd 01         2715 	.data.b	1
+000005be 2f         2716 	.data.b	47
+000005bf 43575f5f   2717 	.data.b	95,95,87,67,72,65,82,95,84,89,80,69,95,95,32,117,110,115,105,103,110,101,100,32,115,104,111,114,116,0
+
+                                                                      Page 57
+                                                              z_Build_YJC501X-BASIC\output\CddPmsmFluxWeak.s
+000005c3 5f524148 
+000005c7 45505954 
+000005cb 75205f5f 
+000005cf 6769736e 
+000005d3 2064656e 
+000005d7 726f6873 
+000005db 0074 
+000005dd 04         2718 	.data.b	4
+000005de 01         2719 	.data.b	1
+000005df 49         2720 	.data.b	73
+000005e0 65525f5f   2721 	.data.b	95,95,82,101,115,116,114,105,99,116,32,114,101,115,116,114,105,99,116,0
+000005e4 69727473 
+000005e8 72207463 
+000005ec 72747365 
+000005f0 00746369 
+000005f4 01         2722 	.data.b	1
+000005f5 5c         2723 	.data.b	92
+000005f6 58435f5f   2724 	.data.b	95,95,67,88,88,49,49,95,78,79,69,88,67,69,80,84,32,0
+000005fa 5f313158 
+000005fe 58454f4e 
+00000602 54504543 
+00000606 0020 
+00000608 01         2725 	.data.b	1
+00000609 01da       2726 	.data.b	218,1
+0000060b 48475f5f   2727 	.data.b	95,95,71,72,83,95,87,65,78,84,95,82,83,73,90,69,95,84,32,49,0
+0000060f 41575f53 
+00000613 525f544e 
+00000617 455a4953 
+0000061b 3120545f 
+0000061f 00 
+00000620 01         2728 	.data.b	1
+00000621 01db       2729 	.data.b	219,1
+00000623 48475f5f   2730 	.data.b	95,95,71,72,83,95,87,65,78,84,95,69,82,82,78,79,95,84,32,49,0
+00000627 41575f53 
+0000062b 455f544e 
+0000062f 4f4e5252 
+00000633 3120545f 
+00000637 00 
+00000638 03         2731 	.data.b	3
+00000639 01dc       2732 	.data.b	220,1
+0000063b 1b         2733 	.data.b	27
+0000063c 04         2734 	.data.b	4
+0000063d 04         2735 	.data.b	4
+0000063e 04         2736 	.data.b	4
+0000063f 00         2737 	.data.b	0
+                    2738 	.section	.debug_abbrev		;off: 337
+00000151 00         2739 	.data.b	0

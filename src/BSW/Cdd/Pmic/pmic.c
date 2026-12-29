@@ -1307,12 +1307,14 @@ uint8 Pmic_Work(void)
                    SYSPCFG1 保持 ERREN=0(ERR监控关闭)，避免无 ERR 信号触发故障 */
                 Unlock_Protect_Register();
                 Pmic_WriteRegister(0x05U,0x00U);
-                Pmic_WriteRegister(0x06U,0x99U);
+                /* 调试期：WDCFG0=0x90 关闭窗口看门狗(WWDEN=0)，避免调试器 Halt 时被 PMIC 复位；
+                   量产必须恢复为 0x99(WWDEN=1) 且 EN_Refresh_Window_Watchdog_u8p0 = 1 */
+                Pmic_WriteRegister(0x06U,0x90U);
                 Pmic_WriteRegister(0x07U,0x09U);
                 Pmic_WriteRegister(0x09U,0x00U);
                 Pmic_WriteRegister(0x0AU,0x03U);
                 Lock_Protect_Register();
-                EN_Refresh_Window_Watchdog_u8p0 = 1U;
+                EN_Refresh_Window_Watchdog_u8p0 = 0U;
                 Pmic_Work_Return_u8p0 = PMIC_OK;
             }
             else if (Pmic_WorkSeqStep >= 100U)

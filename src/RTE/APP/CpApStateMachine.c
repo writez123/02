@@ -860,7 +860,7 @@ static void StateMachine_InitPmicCheck(void)
     // InitPmicCheck_SetNormalModeState_u8p0 = (); 
     // if(RTE_E_PiPmicService_PMIC_OK == InitPmicCheck_SetNormalModeState_u8p0) //check pmic set normal mode
     // {
-        StateMachine_State = STATEMACHINE_SHUTDOWN;
+        StateMachine_State = STATEMACHINE_INIT_PREDRIVE;
         #if 0
         if (RTE_E_PiIoHwAbServer_IoHwAb_HIGH == Rte_Call_PpIoHwAbServer_IoHwAb_GetPoeSt()) //check poe status
         {
@@ -913,111 +913,78 @@ static void StateMachine_InitPmicCheck(void)
 **********************************************************************/
 static void StateMachine_InitPredrive(void)
 {
-    static boolean InitPredrive_SelfCheckSt_Flag = FALSE; // pre-drive self check flag
-    static uint8 InitPredrive_ClearStateSt_u8p0 = InitVal; // pre-drive clear state flag
-    uint8 InitPredrive_CfgInitState_u8p0 = InitVal; // pre-drive config init state
-    static uint16 InitPredrive_CheckSelfDelayCnt = InitVal;
-    static uint16 InitPredrive_ClearFaultDelayCnt = InitVal;
-    static uint16 InitPredrive_SpiFixFlag = FALSE;
-    static uint16 InitPredrive_CheckSelfDoneFlag = FALSE;
-    uint8 InitPredrive_ClearFaultRetVal = InitVal;
-    uint8 InitPredrive_CheckSelfRetVal = InitVal;
+    /* 预驱上电顺序：配置初始化 -> 安全自检 -> 清除故障锁存 -> 待命 */
+    static uint8  InitPredrive_Step_u8p0 = InitVal;        // 0:配置初始化 1:安全自检 2:清故障 3:完成
+    static uint16 InitPredrive_ErrDelayCnt = InitVal;      // 当前步骤等待/重试计数
+    uint8 InitPredrive_RetVal = InitVal;                   // 当前步骤返回值
 
-    if(InitPredrive_SelfCheckSt_Flag == FALSE)
+    /* 首次进入本状态时复位流程计数，避免沿用上一次的上电流程进度 */
+    if (STATEMACHINE_INIT_PREDRIVE != StateMachine_State_Prev)
     {
-        if (InitPredrive_SpiFixFlag == FALSE)
-        {
-            InitPredrive_ClearFaultRetVal = Rte_Call_PpPreDriveService_PreDrive_ClearFault();
-            if (RTE_E_PiPreDriveService_PREDRIVE_OK == InitPredrive_ClearFaultRetVal)
+        InitPredrive_Step_u8p0 = InitVal;
+        InitPredrive_ErrDelayCnt = InitVal;
+    }
+
+    switch (InitPredrive_Step_u8p0)
+    {
+        case 0U: /* 步骤1：配置初始化(RESETn 释放 + 逐寄存器写入并回读校验) */
+            InitPredrive_RetVal = Rte_Call_PpPreDriveService_PreDrive_CfgInit();
+            if (RTE_E_PiPreDriveService_PREDRIVE_OK == InitPredrive_RetVal)
             {
-                InitPredrive_ClearFaultDelayCnt = InitVal;
-                InitPredrive_SpiFixFlag = TRUE;
-            }
-            else if (RTE_E_PiPreDriveService_PREDRIVE_PENDING == InitPredrive_ClearFaultRetVal)
-            {
-                InitPredrive_ClearFaultDelayCnt++;
-                if (PREDRIVE_FAULTCLEAR_TIMEOUT < InitPredrive_ClearFaultDelayCnt)
-                {
-                    InitPredrive_ClearFaultDelayCnt = InitVal;
-                    Rte_Call_Event_ID_STATEMAINCH_PREDRIVE_INIT_FAILURE_SetEventStatus(DEM_EVENT_STATUS_FAILED);
-                    StateMachine_State = STATEMACHINE_FAULTED_HARD_STOP;
-                }
+                InitPredrive_ErrDelayCnt = InitVal;
+                InitPredrive_Step_u8p0 = 1U;
             }
             else
             {
-                InitPredrive_ClearFaultDelayCnt = InitVal;
                 Rte_Call_Event_ID_STATEMAINCH_PREDRIVE_INIT_FAILURE_SetEventStatus(DEM_EVENT_STATUS_FAILED);
                 StateMachine_State = STATEMACHINE_FAULTED_HARD_STOP;
             }
-        }
-        else
-        {
-            if (InitPredrive_CheckSelfDoneFlag == FALSE)
+            break;
+
+        case 1U: /* 步骤2：安全自检(不开关功率管) */
+            InitPredrive_RetVal = Rte_Call_PpPreDriveService_PreDrive_CheckSelfTest();
+            if (RTE_E_PiPreDriveService_PREDRIVE_OK == InitPredrive_RetVal)
             {
-                InitPredrive_CheckSelfRetVal = Rte_Call_PpPreDriveService_PreDrive_CheckSelfTest();
-                if (RTE_E_PiPreDriveService_PREDRIVE_OK == InitPredrive_CheckSelfRetVal)
-                {
-                    InitPredrive_CheckSelfDoneFlag = TRUE;
-                    InitPredrive_CheckSelfDelayCnt = InitVal;
-                }
-                else
-                {
-                    if (PREDRIVE_CHECKSELF_TIMEOUT < InitPredrive_CheckSelfDelayCnt)
-                    {
-                        StateMachine_State = STATEMACHINE_FAULTED_HARD_STOP;
-                    }
-                    InitPredrive_CheckSelfDelayCnt++;
-                }
+                InitPredrive_ErrDelayCnt = InitVal;
+                InitPredrive_Step_u8p0 = 2U;
             }
             else
             {
-                InitPredrive_ClearFaultRetVal = Rte_Call_PpPreDriveService_PreDrive_ClearFault();
-                if (RTE_E_PiPreDriveService_PREDRIVE_OK == InitPredrive_ClearFaultRetVal)
+                InitPredrive_ErrDelayCnt++;
+                if (PREDRIVE_CHECKSELF_TIMEOUT < InitPredrive_ErrDelayCnt)
                 {
-                    InitPredrive_ClearFaultDelayCnt = InitVal;
-                    InitPredrive_SelfCheckSt_Flag = TRUE;
-                    InitPredrive_ClearStateSt_u8p0 = RTE_E_PiPreDriveService_PREDRIVE_OK;
-                }
-                else if (RTE_E_PiPreDriveService_PREDRIVE_PENDING == InitPredrive_ClearFaultRetVal)
-                {
-                    InitPredrive_ClearFaultDelayCnt++;
-                    if (PREDRIVE_FAULTCLEAR_TIMEOUT < InitPredrive_ClearFaultDelayCnt)
-                    {
-                        InitPredrive_ClearFaultDelayCnt = InitVal;
-                        StateMachine_State = STATEMACHINE_FAULTED_HARD_STOP;
-                    }
-                }
-                else
-                {
-                    InitPredrive_ClearFaultDelayCnt = InitVal;
+                    InitPredrive_ErrDelayCnt = InitVal;
                     StateMachine_State = STATEMACHINE_FAULTED_HARD_STOP;
                 }
             }
-        }
-    }
-    else
-    {
-        if(RTE_E_PiPreDriveService_PREDRIVE_OK == InitPredrive_ClearStateSt_u8p0)
-        {
-            InitPredrive_CfgInitState_u8p0 = Rte_Call_PpPreDriveService_PreDrive_CfgInit();
-            if(RTE_E_PiPreDriveService_PREDRIVE_OK == InitPredrive_CfgInitState_u8p0)
+            break;
+
+        case 2U: /* 步骤3：清除故障锁存(为后续输出使能做准备) */
+            InitPredrive_RetVal = Rte_Call_PpPreDriveService_PreDrive_ClearFault();
+            if (RTE_E_PiPreDriveService_PREDRIVE_OK == InitPredrive_RetVal)
             {
-                StateMachine_State = STATEMACHINE_SHUTDOWN;
+                InitPredrive_ErrDelayCnt = InitVal;
+                InitPredrive_Step_u8p0 = 3U;
             }
-            else if(RTE_E_PiPreDriveService_PREDRIVE_FAIL == InitPredrive_CfgInitState_u8p0)
+            else if (RTE_E_PiPreDriveService_PREDRIVE_PENDING == InitPredrive_RetVal)
             {
-                StateMachine_State = STATEMACHINE_FAULTED_HARD_STOP;
+                InitPredrive_ErrDelayCnt++;
+                if (PREDRIVE_FAULTCLEAR_TIMEOUT < InitPredrive_ErrDelayCnt)
+                {
+                    InitPredrive_ErrDelayCnt = InitVal;
+                    StateMachine_State = STATEMACHINE_FAULTED_HARD_STOP;
+                }
             }
             else
             {
-                ;
+                InitPredrive_ErrDelayCnt = InitVal;
+                StateMachine_State = STATEMACHINE_FAULTED_HARD_STOP;
             }
-        }
-        else
-        {
-            StateMachine_State = STATEMACHINE_FAULTED_HARD_STOP;
-        }
+            break;
 
+        default: /* 步骤4：预驱就绪，进入停机待命 */
+            StateMachine_State = STATEMACHINE_SHUTDOWN;
+            break;
     }
 
     StateMachine_State_Prev = STATEMACHINE_INIT_PREDRIVE;

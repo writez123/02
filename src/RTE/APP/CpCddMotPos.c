@@ -31,6 +31,7 @@
 *******************************************************************************/
 #include "Rte_CpCddMotPos.h"
 /* Start of user include file section */
+#include "CpCddMotPos.h"
 /* End of user include file section */
 
 
@@ -55,7 +56,7 @@ void PpMotPosService_MotPos_CalibrationDataReadFromE2Prom(IdtMotorPosCalData* Mo
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotPos_CalibrationDataReadFromE2Prom(MotPosCalData);
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -104,7 +105,7 @@ Std_ReturnType PpMotPosService_MotPos_CalibrationPositionOffset(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    retValue = CpCddMotPos_CalibrationPositionOffset();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -144,7 +145,7 @@ Std_ReturnType PpMotPosService_MotPos_CalibrationPositionSensor(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    retValue = CpCddMotPos_CalibrationPositionSensor();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -180,7 +181,7 @@ void PpMotPosService_MotPos_GetFilteredSpeedRpm(sint16* SpeedRpm)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotPos_GetFilteredSpeedRpm(SpeedRpm);
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -214,7 +215,7 @@ void PpMotPosService_MotPos_GetPosition(float32* ElectricAngle)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotPos_GetPosition(ElectricAngle);
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -248,7 +249,7 @@ void PpMotPosService_MotPos_SamplePosition(float32* ElectricAngleFocPtr)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotPos_SamplePosition(ElectricAngleFocPtr);
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -352,7 +353,7 @@ void RCtCddMotPos_CheckDiag(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotPos_CheckDiag();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization
@@ -386,7 +387,7 @@ void RCtCddMotPos_Init(void)
     * Start of example code                                                                     allows user customization
     *********************************************************************************************************************/
 
-
+    CpCddMotPos_Init();
 
     /*********************************************************************************************************************
     * End of example code                                                                       allows user customization

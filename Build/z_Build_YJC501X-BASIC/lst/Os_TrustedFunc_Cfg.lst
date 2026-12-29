@@ -1,9 +1,9 @@
                                                                       Page 1
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-Command Line: C:\ghs\comp_202314\asarm.exe -annotate_call_return -elf -b0 -I..\src\ASW\Handwritten\NvMBuffer -I..\src\BSW\Cdd\Fvm -I..\src\BSW\Cdd\Icu -I..\src\BSW\Cdd\Init -I..\src\BSW\Cdd\IoHwAb\Adc -I..\src\BSW\Cdd\IoHwAb\Diag -I..\src\BSW\Cdd\IoHwAb\Dio -I..\src\BSW\Cdd\IoHwAb\Smu -I..\src\BSW\Cdd\Pmic -I..\src\BSW\Cdd\PreDriver -I..\src\BSW\Cdd\Printf -I..\src\BSW\Cdd\Sent -I..\src\BSW\Cdd\WdgInterface -I..\src\BSW\Communication\CAN\CanIf -I..\src\BSW\Communication\CAN\CanNm -I..\src\BSW\Communication\CAN\CanSM -I..\src\BSW\Communication\CAN\CanTp -I..\src\BSW\Communication\CAN\CanTSyn -I..\src\BSW\Communication\CAN\J1939Dcm -I..\src\BSW\Communication\CAN\J1939Nm -I..\src\BSW\Communication\CAN\J1939Tp -I..\src\BSW\Communication\Common\Com -I..\src\BSW\Communication\Common\Dcm -I..\src\BSW\Communication\Common\NmIf -I..\src\BSW\Communication\Common\PDUR -I..\src\BSW\Communication\Common\SecOC -I..\src\BSW\Communication\Common\Xcp -I..\src\BSW\Config\BSW_Config -I..\src\BSW\Config\BSW_Config\FC7240Fxx -I..\src\BSW\Config\MCAL_Config\include -I..\src\BSW\Crypto\CryInterface -I..\src\BSW\Crypto\CRYPTO -I..\src\BSW\Crypto\CRYPTO\AES -I..\src\BSW\Crypto\CRYPTO\dh -I..\src\BSW\Crypto\CRYPTO\Hash\sha256 -I..\src\BSW\Crypto\CRYPTO\MAC\CMAC -I..\src\BSW\Crypto\CRYPTO\RandomGen\CTR_DRBG -I..\src\BSW\Crypto\CRYPTO\RSA -I..\src\BSW\Crypto\CSM -I..\src\BSW\Libraries\Crc -I..\src\BSW\Libraries\E2E -I..\src\BSW\Libraries\IStd -I..\src\BSW\MCAL\Adc\include -I..\src\BSW\MCAL\Base\include -I..\src\BSW\MCAL\Base\include\MemMap -I..\src\BSW\MCAL\Can\include -I..\src\BSW\MCAL\Common\include -I..\src\BSW\MCAL\Dio\include -I..\src\BSW\MCAL\Fee\include -I..\src\BSW\MCAL\Fls\include -I..\src\BSW\MCAL\Gpt\include -I..\src\BSW\MCAL\Icu\include -I..\src\BSW\MCAL\Mcu\include -I..\src\BSW\MCAL\Port\include -I..\src\BSW\MCAL\Pwm\include -I..\src\BSW\MCAL\Rte\include -I..\src\BSW\MCAL\Spi\include -I..\src\BSW\MCAL\TrgSel\include -I..\src\BSW\Memory\EEIf -I..\src\BSW\Memory\MemIf -I..\src\BSW\Memory\NvM -I..\src\BSW\SystemServices\BswM -I..\src\BSW\SystemServices\ComM -I..\src\BSW\SystemServices\Dem -I..\src\BSW\SystemServices\Det -I..\src\BSW\SystemServices\EcuM -I..\src\BSW\SystemServices\RTOS\Extend\inc -I..\src\BSW\SystemServices\RTOS\Kernel\inc -I..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\inc -I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc -I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc\ghs -I..\src\BSW\SystemServices\StbM -I..\src\BSW\SystemServices\WdgIf -I..\src\BSW\SystemServices\WdgM -I..\src\CommmonInclude -I..\src\CPU -I..\src\RTE\APP -I..\src\RTE\Rte -I..\src\RTE\StaticCode -IC:\ghs\comp_202314\lib\thumba2 -cpu=cortexm7 -fpu=vfpv5_d16 -fpu=single -thumb_divide -patch_dbo=E:\02_WuHanFD\02_GitLibrary\02_app_basic_git\06_DTF006(DFG)\yjc501-basic -Template\Build\z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.dbo -source=Os_TrustedFunc_Cfg.c -comp -o z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.o -list=z_Build_YJC501X-BASIC\lst\Os_TrustedFunc_Cfg.lst z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s 
+Command Line: C:\ghs\comp_202314\asarm.exe -annotate_call_return -elf -b0 -I..\src\ASW\Handwritten\NvMBuffer -I..\src\BSW\Cdd\Fvm -I..\src\BSW\Cdd\Icu -I..\src\BSW\Cdd\Init -I..\src\BSW\Cdd\IoHwAb\Adc -I..\src\BSW\Cdd\IoHwAb\Diag -I..\src\BSW\Cdd\IoHwAb\Dio -I..\src\BSW\Cdd\IoHwAb\Smu -I..\src\BSW\Cdd\MotCtrl -I..\src\BSW\Cdd\MotPos -I..\src\BSW\Cdd\Pmic -I..\src\BSW\Cdd\Pmsm -I..\src\BSW\Cdd\PreDriver -I..\src\BSW\Cdd\Printf -I..\src\BSW\Cdd\Sent -I..\src\BSW\Cdd\WdgInterface -I..\src\BSW\Communication\CAN\CanIf -I..\src\BSW\Communication\CAN\CanNm -I..\src\BSW\Communication\CAN\CanSM -I..\src\BSW\Communication\CAN\CanTp -I..\src\BSW\Communication\CAN\CanTSyn -I..\src\BSW\Communication\CAN\J1939Dcm -I..\src\BSW\Communication\CAN\J1939Nm -I..\src\BSW\Communication\CAN\J1939Tp -I..\src\BSW\Communication\Common\Com -I..\src\BSW\Communication\Common\Dcm -I..\src\BSW\Communication\Common\NmIf -I..\src\BSW\Communication\Common\PDUR -I..\src\BSW\Communication\Common\SecOC -I..\src\BSW\Communication\Common\Xcp -I..\src\BSW\Config\BSW_Config -I..\src\BSW\Config\BSW_Config\FC7240Fxx -I..\src\BSW\Config\MCAL_Config\include -I..\src\BSW\Crypto\CryInterface -I..\src\BSW\Crypto\CRYPTO -I..\src\BSW\Crypto\CRYPTO\AES -I..\src\BSW\Crypto\CRYPTO\dh -I..\src\BSW\Crypto\CRYPTO\Hash\sha256 -I..\src\BSW\Crypto\CRYPTO\MAC\CMAC -I..\src\BSW\Crypto\CRYPTO\RandomGen\CTR_DRBG -I..\src\BSW\Crypto\CRYPTO\RSA -I..\src\BSW\Crypto\CSM -I..\src\BSW\Libraries\Crc -I..\src\BSW\Libraries\E2E -I..\src\BSW\Libraries\IStd -I..\src\BSW\MCAL\Adc\include -I..\src\BSW\MCAL\Base\include -I..\src\BSW\MCAL\Base\include\MemMap -I..\src\BSW\MCAL\Can\include -I..\src\BSW\MCAL\Common\include -I..\src\BSW\MCAL\Dio\include -I..\src\BSW\MCAL\Fee\include -I..\src\BSW\MCAL\Fls\include -I..\src\BSW\MCAL\Gpt\include -I..\src\BSW\MCAL\Icu\include -I..\src\BSW\MCAL\Mcu\include -I..\src\BSW\MCAL\Port\include -I..\src\BSW\MCAL\Pwm\include -I..\src\BSW\MCAL\Rte\include -I..\src\BSW\MCAL\Spi\include -I..\src\BSW\MCAL\TrgSel\include -I..\src\BSW\Memory\EEIf -I..\src\BSW\Memory\MemIf -I..\src\BSW\Memory\NvM -I..\src\BSW\SystemServices\BswM -I..\src\BSW\SystemServices\ComM -I..\src\BSW\SystemServices\Dem -I..\src\BSW\SystemServices\Det -I..\src\BSW\SystemServices\EcuM -I..\src\BSW\SystemServices\RTOS\Extend\inc -I..\src\BSW\SystemServices\RTOS\Kernel\inc -I..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\inc -I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc -I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc\ghs -I..\src\BSW\SystemServices\StbM -I..\src\BSW\SystemServices\WdgIf -I..\src\BSW\SystemServices\WdgM -I..\src\CommmonInclude -I..\src\CPU -I..\src\RTE\APP -I..\src\RTE\Rte -I..\src\RTE\StaticCode -IC:\ghs\comp_202314\lib\thumba2 -cpu=cortexm7 -fpu=vfpv5_d16 -fpu=single -thumb_divide -patch_dbo=D:\2026\project\Yisheng\02\Build\z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.dbo -source=Os_TrustedFunc_Cfg.c -comp -o z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.o -list=z_Build_YJC501X-BASIC\lst\Os_TrustedFunc_Cfg.lst z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s 
 Original File: z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 Source File: Os_TrustedFunc_Cfg.c
-Directory: E:\02_WuHanFD\02_GitLibrary\02_app_basic_git\06_DTF006(DFG)\yjc501-basic -Template\Build
+Directory: D:\2026\project\Yisheng\02\Build
 Host OS: Windows
 EASE: Copyright (C) 1983-2023 Green Hills Software.  All Rights Reserved.
 Release: Compiler v2023.1.4
@@ -17,101 +17,100 @@ Release Date: Wed Feb 01 11:00:00 2023
                        2 ;		-I..\src\BSW\Cdd\Fvm -I..\src\BSW\Cdd\Icu -I..\src\BSW\Cdd\Init
                        3 ;		-I..\src\BSW\Cdd\IoHwAb\Adc -I..\src\BSW\Cdd\IoHwAb\Diag
                        4 ;		-I..\src\BSW\Cdd\IoHwAb\Dio -I..\src\BSW\Cdd\IoHwAb\Smu
-                       5 ;		-I..\src\BSW\Cdd\Pmic -I..\src\BSW\Cdd\PreDriver
-                       6 ;		-I..\src\BSW\Cdd\Printf -I..\src\BSW\Cdd\Sent
-                       7 ;		-I..\src\BSW\Cdd\WdgInterface
-                       8 ;		-I..\src\BSW\Communication\CAN\CanIf
-                       9 ;		-I..\src\BSW\Communication\CAN\CanNm
-                      10 ;		-I..\src\BSW\Communication\CAN\CanSM
-                      11 ;		-I..\src\BSW\Communication\CAN\CanTp
-                      12 ;		-I..\src\BSW\Communication\CAN\CanTSyn
-                      13 ;		-I..\src\BSW\Communication\CAN\J1939Dcm
-                      14 ;		-I..\src\BSW\Communication\CAN\J1939Nm
-                      15 ;		-I..\src\BSW\Communication\CAN\J1939Tp
-                      16 ;		-I..\src\BSW\Communication\Common\Com
-                      17 ;		-I..\src\BSW\Communication\Common\Dcm
-                      18 ;		-I..\src\BSW\Communication\Common\NmIf
-                      19 ;		-I..\src\BSW\Communication\Common\PDUR
-                      20 ;		-I..\src\BSW\Communication\Common\SecOC
-                      21 ;		-I..\src\BSW\Communication\Common\Xcp
-                      22 ;		-I..\src\BSW\Config\BSW_Config
-                      23 ;		-I..\src\BSW\Config\BSW_Config\FC7240Fxx
-                      24 ;		-I..\src\BSW\Config\MCAL_Config\include
-                      25 ;		-I..\src\BSW\Crypto\CryInterface -I..\src\BSW\Crypto\CRYPTO
-                      26 ;		-I..\src\BSW\Crypto\CRYPTO\AES -I..\src\BSW\Crypto\CRYPTO\dh
-                      27 ;		-I..\src\BSW\Crypto\CRYPTO\Hash\sha256
-                      28 ;		-I..\src\BSW\Crypto\CRYPTO\MAC\CMAC
-                      29 ;		-I..\src\BSW\Crypto\CRYPTO\RandomGen\CTR_DRBG
-                      30 ;		-I..\src\BSW\Crypto\CRYPTO\RSA -I..\src\BSW\Crypto\CSM
-                      31 ;		-I..\src\BSW\Libraries\Crc -I..\src\BSW\Libraries\E2E
-                      32 ;		-I..\src\BSW\Libraries\IStd -I..\src\BSW\MCAL\Adc\include
-                      33 ;		-I..\src\BSW\MCAL\Base\include
-                      34 ;		-I..\src\BSW\MCAL\Base\include\MemMap
-                      35 ;		-I..\src\BSW\MCAL\Can\include -I..\src\BSW\MCAL\Common\include
-                      36 ;		-I..\src\BSW\MCAL\Dio\include -I..\src\BSW\MCAL\Fee\include
-                      37 ;		-I..\src\BSW\MCAL\Fls\include -I..\src\BSW\MCAL\Gpt\include
-                      38 ;		-I..\src\BSW\MCAL\Icu\include -I..\src\BSW\MCAL\Mcu\include
-                      39 ;		-I..\src\BSW\MCAL\Port\include -I..\src\BSW\MCAL\Pwm\include
-                      40 ;		-I..\src\BSW\MCAL\Rte\include -I..\src\BSW\MCAL\Spi\include
-                      41 ;		-I..\src\BSW\MCAL\TrgSel\include -I..\src\BSW\Memory\EEIf
-                      42 ;		-I..\src\BSW\Memory\MemIf -I..\src\BSW\Memory\NvM
-                      43 ;		-I..\src\BSW\SystemServices\BswM -I..\src\BSW\SystemServices\ComM
-                      44 ;		-I..\src\BSW\SystemServices\Dem -I..\src\BSW\SystemServices\Det
-                      45 ;		-I..\src\BSW\SystemServices\EcuM
-                      46 ;		-I..\src\BSW\SystemServices\RTOS\Extend\inc
-                      47 ;		-I..\src\BSW\SystemServices\RTOS\Kernel\inc
-                      48 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\inc
-                      49 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc
-                      50 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc\ghs
+                       5 ;		-I..\src\BSW\Cdd\MotCtrl -I..\src\BSW\Cdd\MotPos
+                       6 ;		-I..\src\BSW\Cdd\Pmic -I..\src\BSW\Cdd\Pmsm
+                       7 ;		-I..\src\BSW\Cdd\PreDriver -I..\src\BSW\Cdd\Printf
+                       8 ;		-I..\src\BSW\Cdd\Sent -I..\src\BSW\Cdd\WdgInterface
+                       9 ;		-I..\src\BSW\Communication\CAN\CanIf
+                      10 ;		-I..\src\BSW\Communication\CAN\CanNm
+                      11 ;		-I..\src\BSW\Communication\CAN\CanSM
+                      12 ;		-I..\src\BSW\Communication\CAN\CanTp
+                      13 ;		-I..\src\BSW\Communication\CAN\CanTSyn
+                      14 ;		-I..\src\BSW\Communication\CAN\J1939Dcm
+                      15 ;		-I..\src\BSW\Communication\CAN\J1939Nm
+                      16 ;		-I..\src\BSW\Communication\CAN\J1939Tp
+                      17 ;		-I..\src\BSW\Communication\Common\Com
+                      18 ;		-I..\src\BSW\Communication\Common\Dcm
+                      19 ;		-I..\src\BSW\Communication\Common\NmIf
+                      20 ;		-I..\src\BSW\Communication\Common\PDUR
+                      21 ;		-I..\src\BSW\Communication\Common\SecOC
+                      22 ;		-I..\src\BSW\Communication\Common\Xcp
+                      23 ;		-I..\src\BSW\Config\BSW_Config
+                      24 ;		-I..\src\BSW\Config\BSW_Config\FC7240Fxx
+                      25 ;		-I..\src\BSW\Config\MCAL_Config\include
+                      26 ;		-I..\src\BSW\Crypto\CryInterface -I..\src\BSW\Crypto\CRYPTO
+                      27 ;		-I..\src\BSW\Crypto\CRYPTO\AES -I..\src\BSW\Crypto\CRYPTO\dh
+                      28 ;		-I..\src\BSW\Crypto\CRYPTO\Hash\sha256
+                      29 ;		-I..\src\BSW\Crypto\CRYPTO\MAC\CMAC
+                      30 ;		-I..\src\BSW\Crypto\CRYPTO\RandomGen\CTR_DRBG
+                      31 ;		-I..\src\BSW\Crypto\CRYPTO\RSA -I..\src\BSW\Crypto\CSM
+                      32 ;		-I..\src\BSW\Libraries\Crc -I..\src\BSW\Libraries\E2E
+                      33 ;		-I..\src\BSW\Libraries\IStd -I..\src\BSW\MCAL\Adc\include
+                      34 ;		-I..\src\BSW\MCAL\Base\include
+                      35 ;		-I..\src\BSW\MCAL\Base\include\MemMap
+                      36 ;		-I..\src\BSW\MCAL\Can\include -I..\src\BSW\MCAL\Common\include
+                      37 ;		-I..\src\BSW\MCAL\Dio\include -I..\src\BSW\MCAL\Fee\include
+                      38 ;		-I..\src\BSW\MCAL\Fls\include -I..\src\BSW\MCAL\Gpt\include
+                      39 ;		-I..\src\BSW\MCAL\Icu\include -I..\src\BSW\MCAL\Mcu\include
+                      40 ;		-I..\src\BSW\MCAL\Port\include -I..\src\BSW\MCAL\Pwm\include
+                      41 ;		-I..\src\BSW\MCAL\Rte\include -I..\src\BSW\MCAL\Spi\include
+                      42 ;		-I..\src\BSW\MCAL\TrgSel\include -I..\src\BSW\Memory\EEIf
+                      43 ;		-I..\src\BSW\Memory\MemIf -I..\src\BSW\Memory\NvM
+                      44 ;		-I..\src\BSW\SystemServices\BswM -I..\src\BSW\SystemServices\ComM
+                      45 ;		-I..\src\BSW\SystemServices\Dem -I..\src\BSW\SystemServices\Det
+                      46 ;		-I..\src\BSW\SystemServices\EcuM
+                      47 ;		-I..\src\BSW\SystemServices\RTOS\Extend\inc
+                      48 ;		-I..\src\BSW\SystemServices\RTOS\Kernel\inc
+                      49 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Mcu\FC7240Fxx\inc
+                      50 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc
 
                                                                       Page 2
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-                      51 ;		-I..\src\BSW\SystemServices\StbM
-                      52 ;		-I..\src\BSW\SystemServices\WdgIf
-                      53 ;		-I..\src\BSW\SystemServices\WdgM -I..\src\CommmonInclude
-                      54 ;		-I..\src\CPU -I..\src\RTE\APP -I..\src\RTE\Rte
-                      55 ;		-I..\src\RTE\StaticCode -bsp generic -cpu=cortexm7 -fsingle
-                      56 ;		-fpu=vfpv5_d16 -align8 -littleendian -G -Onone
-                      57 ;		--incorrect_pragma_warnings -Wimplicit-int -Wshadow -Wtrigraphs
-                      58 ;		--unsigned_chars --unsigned_fields --no_commons --ghstd=last
-                      59 ;		--no_exceptions --prototype_errors -keeptempfiles -list
-                      60 ;		-object_dir=z_Build_YJC501X-BASIC\objs
-                      61 ;		-list_dir=z_Build_YJC501X-BASIC/lst -DDEBUG -D__TARGET_USE_FPU
-                      62 ;		-DOS_ENABLE_FPU -DENABLE_I_D_CACHE -preprocess_assembly_files
-                      63 ;		--gnu_asm -dwarf2 -DUART_PRINTF -filetype.c
-                      64 ;		..\src\BSW\Config\BSW_Config\Os_TrustedFunc_Cfg.c -o
-                      65 ;		z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.o
-                      66 ;Source File:   ..\src\BSW\Config\BSW_Config\Os_TrustedFunc_Cfg.c
-                      67 ;Directory:     
-                      68 ;		E:\02_WuHanFD\02_GitLibrary\02_app_basic_git\06_DTF006(DFG)\yjc501-basic
-                      69 ;		-Template\Build
-                      70 ;Compile Date:  Sat Dec 19 23:31:59 2026
-                      71 ;Host OS:       Win64
-                      72 ;Version:       C-ARM 2023.1.4 RELEASE VERSION
-                      73 ;Release:       Compiler v2023.1.4
-                      74 ;Revision Date: Wed Feb 01 11:14:05 2023
-                      75 ;Release Date:  Wed Feb 01 11:00:00 2023
-                      76 ; ecom  -g -w
-                      77 
-                      78 	.ghsnote info, 29, 3, 640
-                      79 	.text
-                      80 ..bof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5COs_TrustedFunc_Cfg...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B26A36F..0::
-                      81 ..eof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5COs_TrustedFunc_Cfg...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B26A36F..0::
-                      82 	.section	.debug_abbrev		;off: 0
-                      83 .Ldw_abbr_begin:
-                      84 	.section	.debug_str		;off: 0
-                      85 .Ldw_str_begin:
-                      86 	.section	.debug_info		;off: 0
-                      87 .Ldw_begin:
-00000000 000002bf     88 	.data.b	191,2,0,0
-00000004 0002         89 	.data.b	2,0
-00000006 00000000*    90 	.data.w	.Ldw_abbr_begin
-0000000a 04           91 	.data.b	4
-0000000b 01           92 	.data.b	1
-0000000c 00000000*    93 	.data.w	..bof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5COs_TrustedFunc_Cfg...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B26A36F..0
-00000010 00000000*    94 	.data.w	..eof.E.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5COs_TrustedFunc_Cfg...45.3A.5C02_WuHanFD.5C02_GitLibrary.5C02_app_basic_git.5C06_DTF006.28DFG.29.5Cyjc501.2Dbasic.20.2DTemplate.5CBuild..6B26A36F..0
-                      95 	.section	.debug_str		;off: 0
-00000000 735c2e2e     96 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,84,114,117,115,116,101,100,70,117,110,99,95,67,102,103,46,99,0
+                      51 ;		-I..\src\BSW\SystemServices\RTOS\Portable\Processor\ARMV7\CortexM\inc\ghs
+                      52 ;		-I..\src\BSW\SystemServices\StbM
+                      53 ;		-I..\src\BSW\SystemServices\WdgIf
+                      54 ;		-I..\src\BSW\SystemServices\WdgM -I..\src\CommmonInclude
+                      55 ;		-I..\src\CPU -I..\src\RTE\APP -I..\src\RTE\Rte
+                      56 ;		-I..\src\RTE\StaticCode -bsp generic -cpu=cortexm7 -fsingle
+                      57 ;		-fpu=vfpv5_d16 -align8 -littleendian -G -Onone
+                      58 ;		--incorrect_pragma_warnings -Wimplicit-int -Wshadow -Wtrigraphs
+                      59 ;		--unsigned_chars --unsigned_fields --no_commons --ghstd=last
+                      60 ;		--no_exceptions --prototype_errors -keeptempfiles -list
+                      61 ;		-object_dir=z_Build_YJC501X-BASIC\objs
+                      62 ;		-list_dir=z_Build_YJC501X-BASIC/lst -DDEBUG -D__TARGET_USE_FPU
+                      63 ;		-DOS_ENABLE_FPU -DENABLE_I_D_CACHE -preprocess_assembly_files
+                      64 ;		--gnu_asm -dwarf2 -DUART_PRINTF -filetype.c
+                      65 ;		..\src\BSW\Config\BSW_Config\Os_TrustedFunc_Cfg.c -o
+                      66 ;		z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.o
+                      67 ;Source File:   ..\src\BSW\Config\BSW_Config\Os_TrustedFunc_Cfg.c
+                      68 ;Directory:     D:\2026\project\Yisheng\02\Build
+                      69 ;Compile Date:  Wed Dec 23 10:52:24 2026
+                      70 ;Host OS:       Win64
+                      71 ;Version:       C-ARM 2023.1.4 RELEASE VERSION
+                      72 ;Release:       Compiler v2023.1.4
+                      73 ;Revision Date: Wed Feb 01 11:14:05 2023
+                      74 ;Release Date:  Wed Feb 01 11:00:00 2023
+                      75 ; ecom  -g -w
+                      76 
+                      77 	.ghsnote info, 29, 3, 640
+                      78 	.text
+                      79 ..bof.D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5COs_TrustedFunc_Cfg...44.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild..6B2B376E..0::
+                      80 ..eof.D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5COs_TrustedFunc_Cfg...44.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild..6B2B376E..0::
+                      81 	.section	.debug_abbrev		;off: 0
+                      82 .Ldw_abbr_begin:
+                      83 	.section	.debug_str		;off: 0
+                      84 .Ldw_str_begin:
+                      85 	.section	.debug_info		;off: 0
+                      86 .Ldw_begin:
+00000000 000002bf     87 	.data.b	191,2,0,0
+00000004 0002         88 	.data.b	2,0
+00000006 00000000*    89 	.data.w	.Ldw_abbr_begin
+0000000a 04           90 	.data.b	4
+0000000b 01           91 	.data.b	1
+0000000c 00000000*    92 	.data.w	..bof.D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5COs_TrustedFunc_Cfg...44.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild..6B2B376E..0
+00000010 00000000*    93 	.data.w	..eof.D.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild.5Cz_Build_YJC501X.2DBASIC.5Coutput.5COs_TrustedFunc_Cfg...44.3A.5C2026.5Cproject.5CYisheng.5C02.5CBuild..6B2B376E..0
+                      94 	.section	.debug_str		;off: 0
+00000000 735c2e2e     95 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,84,114,117,115,116,101,100,70,117,110,99,95,67,102,103,46,99,0
 00000004 425c6372 
 00000008 435c5753 
 0000000c 69666e6f 
@@ -124,84 +123,67 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000028 5f636e75 
 0000002c 2e676643 
 00000030 0063 
-                      97 	.section	.debug_info		;off: 20
-00000014 00000000*    98 	.data.w	.Ldw_str_begin
-                      99 	.section	.debug_str		;off: 50
+                      96 	.section	.debug_info		;off: 20
+00000014 00000000*    97 	.data.w	.Ldw_str_begin
+                      98 	.section	.debug_str		;off: 50
+00000032 325c3a44     99 	.data.b	68,58,92,50,48,50,54,92,112,114,111,106,101,99,116,92,89,105,115,104,101,110,103,92,48,50,92,66,117,105,108,100,0
 
                                                                       Page 3
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-00000032 305c3a45    100 	.data.b	69,58,92,48,50,95,87,117,72,97,110,70,68,92,48,50,95,71,105,116,76,105,98,114,97,114,121,92,48,50,95,97,112,112,95,98,97,115,105,99,95,103,105,116,92,48,54,95,68,84,70,48,48,54,40,68,70,71,41,92
-00000036 75575f32 
-0000003a 466e6148 
-0000003e 32305c44 
-00000042 7469475f 
-00000046 7262694c 
-0000004a 5c797261 
-0000004e 615f3230 
-00000052 625f7070 
-00000056 63697361 
-0000005a 7469675f 
-0000005e 5f36305c 
-00000062 30465444 
-00000066 44283630 
-0000006a 5c294746 
-0000006e 35636a79    101 	.data.b	121,106,99,53,48,49,45,98,97,115,105,99,32,45,84,101,109,112,108,97,116,101,92,66,117,105,108,100,0
-00000072 622d3130 
-00000076 63697361 
-0000007a 65542d20 
-0000007e 616c706d 
-00000082 425c6574 
-00000086 646c6975 
-0000008a 00 
-                     102 	.section	.debug_info		;off: 24
-00000018 00000000*   103 	.data.w	.Ldw_str_begin+50
-                     104 	.section	.debug_str		;off: 139
-0000008b 20534847    105 	.data.b	71,72,83,32,67,32,50,48,50,51,46,49,46,52,32,91,100,117,97,108,93,0
-0000008f 30322043 
-00000093 312e3332 
-00000097 5b20342e 
-0000009b 6c617564 
-0000009f 005d 
-                     106 	.section	.debug_info		;off: 28
-0000001c 00000000*   107 	.data.w	.Ldw_str_begin+139
-00000020 0001        108 	.data.b	1,0
-00000022 00000000*   109 	.data.w	.Ldw_line_begin
-00000026 00000000*   110 	.data.w	.Ldw_macinfo_begin
-0000002a 00          111 	.data.b	0
-                     112 
-                     113 	.section	.debug_abbrev		;off: 0
-00000000 01          114 	.data.b	1
-00000001 11          115 	.data.b	17
-00000002 01          116 	.data.b	1
-00000003 0111        117 	.data.b	17,1
-00000005 0112        118 	.data.b	18,1
-00000007 0e03        119 	.data.b	3,14
-00000009 0e1b        120 	.data.b	27,14
-0000000b 0e25        121 	.data.b	37,14
-0000000d 0513        122 	.data.b	19,5
-0000000f 0610        123 	.data.b	16,6
-00000011 0643        124 	.data.b	67,6
-00000013 0b42        125 	.data.b	66,11
-00000015 0000        126 	.data.b	0,0
-                     127 
-                     128 	.section	.debug_line		;off: 0
-                     129 .Ldw_line_begin:
-00000000 000006ec    130 	.data.b	236,6,0,0
-00000004 0002        131 	.data.b	2,0
-00000006 000006e6    132 	.data.b	230,6,0,0
-0000000a 01          133 	.data.b	1
-0000000b 00          134 	.data.b	0
-
-                                                                      Page 4
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-0000000c 00          135 	.data.b	0
-0000000d 04          136 	.data.b	4
-0000000e 0a          137 	.data.b	10
-0000000f 010100      138 	.data.b	0,1,1
-00000012 000101      139 	.data.b	1,1,0
-00000015 010000      140 	.data.b	0,0,1
-00000018 00          141 	.data.b	0
-00000019 735c2e2e    142 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,84,114,117,115,116,101,100,70,117,110,99,95,67,102,103,46,99,0
+00000036 5c363230 
+0000003a 6a6f7270 
+0000003e 5c746365 
+00000042 68736959 
+00000046 5c676e65 
+0000004a 425c3230 
+0000004e 646c6975 
+00000052 00 
+                     100 	.section	.debug_info		;off: 24
+00000018 00000000*   101 	.data.w	.Ldw_str_begin+50
+                     102 	.section	.debug_str		;off: 83
+00000053 20534847    103 	.data.b	71,72,83,32,67,32,50,48,50,51,46,49,46,52,32,91,100,117,97,108,93,0
+00000057 30322043 
+0000005b 312e3332 
+0000005f 5b20342e 
+00000063 6c617564 
+00000067 005d 
+                     104 	.section	.debug_info		;off: 28
+0000001c 00000000*   105 	.data.w	.Ldw_str_begin+83
+00000020 0001        106 	.data.b	1,0
+00000022 00000000*   107 	.data.w	.Ldw_line_begin
+00000026 00000000*   108 	.data.w	.Ldw_macinfo_begin
+0000002a 00          109 	.data.b	0
+                     110 
+                     111 	.section	.debug_abbrev		;off: 0
+00000000 01          112 	.data.b	1
+00000001 11          113 	.data.b	17
+00000002 01          114 	.data.b	1
+00000003 0111        115 	.data.b	17,1
+00000005 0112        116 	.data.b	18,1
+00000007 0e03        117 	.data.b	3,14
+00000009 0e1b        118 	.data.b	27,14
+0000000b 0e25        119 	.data.b	37,14
+0000000d 0513        120 	.data.b	19,5
+0000000f 0610        121 	.data.b	16,6
+00000011 0643        122 	.data.b	67,6
+00000013 0b42        123 	.data.b	66,11
+00000015 0000        124 	.data.b	0,0
+                     125 
+                     126 	.section	.debug_line		;off: 0
+                     127 .Ldw_line_begin:
+00000000 000006ec    128 	.data.b	236,6,0,0
+00000004 0002        129 	.data.b	2,0
+00000006 000006e6    130 	.data.b	230,6,0,0
+0000000a 01          131 	.data.b	1
+0000000b 00          132 	.data.b	0
+0000000c 00          133 	.data.b	0
+0000000d 04          134 	.data.b	4
+0000000e 0a          135 	.data.b	10
+0000000f 010100      136 	.data.b	0,1,1
+00000012 000101      137 	.data.b	1,1,0
+00000015 010000      138 	.data.b	0,0,1
+00000018 00          139 	.data.b	0
+00000019 735c2e2e    140 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,84,114,117,115,116,101,100,70,117,110,99,95,67,102,103,46,99,0
 0000001d 425c6372 
 00000021 435c5753 
 00000025 69666e6f 
@@ -209,13 +191,16 @@ Release Date: Wed Feb 01 11:00:00 2023
 0000002d 6f435f57 
 00000031 6769666e 
 00000035 5f734f5c 
+
+                                                                      Page 4
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 00000039 73757254 
 0000003d 46646574 
 00000041 5f636e75 
 00000045 2e676643 
 00000049 0063 
-0000004b 000000      143 	.data.b	0,0,0
-0000004e 735c2e2e    144 	.data.b	46,46,92,115,114,99,92,66,83,87,92,83,121,115,116,101,109,83,101,114,118,105,99,101,115,92,82,84,79,83,92,75,101,114,110,101,108,92,105,110,99,92,79,115,95,84,114,117,115,116,101,100,70,117,110,99,46,104,0
+0000004b 000000      141 	.data.b	0,0,0
+0000004e 735c2e2e    142 	.data.b	46,46,92,115,114,99,92,66,83,87,92,83,121,115,116,101,109,83,101,114,118,105,99,101,115,92,82,84,79,83,92,75,101,114,110,101,108,92,105,110,99,92,79,115,95,84,114,117,115,116,101,100,70,117,110,99,46,104,0
 00000052 425c6372 
 00000056 535c5753 
 0000005a 65747379 
@@ -230,8 +215,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 0000007e 64657473 
 00000082 636e7546 
 00000086 00682e 
-00000089 000000      145 	.data.b	0,0,0
-0000008c 735c2e2e    146 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,84,114,117,115,116,101,100,70,117,110,99,95,67,102,103,68,97,116,97,46,104,0
+00000089 000000      143 	.data.b	0,0,0
+0000008c 735c2e2e    144 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,84,114,117,115,116,101,100,70,117,110,99,95,67,102,103,68,97,116,97,46,104,0
 00000090 425c6372 
 00000094 435c5753 
 00000098 69666e6f 
@@ -245,8 +230,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 000000b8 44676643 
 000000bc 2e617461 
 000000c0 0068 
-000000c2 000000      147 	.data.b	0,0,0
-000000c5 735c2e2e    148 	.data.b	46,46,92,115,114,99,92,66,83,87,92,83,121,115,116,101,109,83,101,114,118,105,99,101,115,92,82,84,79,83,92,75,101,114,110,101,108,92,105,110,99,92,79,115,95,84,121,112,101,115,46,104,0
+000000c2 000000      145 	.data.b	0,0,0
+000000c5 735c2e2e    146 	.data.b	46,46,92,115,114,99,92,66,83,87,92,83,121,115,116,101,109,83,101,114,118,105,99,101,115,92,82,84,79,83,92,75,101,114,110,101,108,92,105,110,99,92,79,115,95,84,121,112,101,115,46,104,0
 000000c9 425c6372 
 000000cd 535c5753 
 000000d1 65747379 
@@ -255,16 +240,13 @@ Release Date: Wed Feb 01 11:00:00 2023
 000000dd 54525c73 
 000000e1 4b5c534f 
 000000e5 656e7265 
-
-                                                                      Page 5
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 000000e9 6e695c6c 
 000000ed 734f5c63 
 000000f1 7079545f 
 000000f5 682e7365 
 000000f9 00 
-000000fa 000000      149 	.data.b	0,0,0
-000000fd 735c2e2e    150 	.data.b	46,46,92,115,114,99,92,66,83,87,92,83,121,115,116,101,109,83,101,114,118,105,99,101,115,92,82,84,79,83,92,75,101,114,110,101,108,92,105,110,99,92,79,115,95,77,97,99,114,111,115,46,104,0
+000000fa 000000      147 	.data.b	0,0,0
+000000fd 735c2e2e    148 	.data.b	46,46,92,115,114,99,92,66,83,87,92,83,121,115,116,101,109,83,101,114,118,105,99,101,115,92,82,84,79,83,92,75,101,114,110,101,108,92,105,110,99,92,79,115,95,77,97,99,114,111,115,46,104,0
 00000101 425c6372 
 00000105 535c5753 
 00000109 65747379 
@@ -273,13 +255,16 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000115 54525c73 
 00000119 4b5c534f 
 0000011d 656e7265 
+
+                                                                      Page 5
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 00000121 6e695c6c 
 00000125 734f5c63 
 00000129 63614d5f 
 0000012d 2e736f72 
 00000131 0068 
-00000133 000000      151 	.data.b	0,0,0
-00000136 735c2e2e    152 	.data.b	46,46,92,115,114,99,92,66,83,87,92,83,121,115,116,101,109,83,101,114,118,105,99,101,115,92,82,84,79,83,92,75,101,114,110,101,108,92,105,110,99,92,79,115,95,69,67,111,100,101,46,104,0
+00000133 000000      149 	.data.b	0,0,0
+00000136 735c2e2e    150 	.data.b	46,46,92,115,114,99,92,66,83,87,92,83,121,115,116,101,109,83,101,114,118,105,99,101,115,92,82,84,79,83,92,75,101,114,110,101,108,92,105,110,99,92,79,115,95,69,67,111,100,101,46,104,0
 0000013a 425c6372 
 0000013e 535c5753 
 00000142 65747379 
@@ -293,8 +278,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000162 6f43455f 
 00000166 682e6564 
 0000016a 00 
-0000016b 000000      153 	.data.b	0,0,0
-0000016e 735c2e2e    154 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,67,102,103,46,104,0
+0000016b 000000      151 	.data.b	0,0,0
+0000016e 735c2e2e    152 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,67,102,103,46,104,0
 00000172 425c6372 
 00000176 435c5753 
 0000017a 69666e6f 
@@ -304,8 +289,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 0000018a 5f734f5c 
 0000018e 2e676643 
 00000192 0068 
-00000194 000000      155 	.data.b	0,0,0
-00000197 735c2e2e    156 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,83,116,100,95,84,121,112,101,115,46,104,0
+00000194 000000      153 	.data.b	0,0,0
+00000197 735c2e2e    154 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,83,116,100,95,84,121,112,101,115,46,104,0
 0000019b 435c6372 
 0000019f 6d6d6d6f 
 000001a3 6e496e6f 
@@ -314,22 +299,19 @@ Release Date: Wed Feb 01 11:00:00 2023
 000001af 79545f64 
 000001b3 2e736570 
 000001b7 0068 
-000001b9 000000      157 	.data.b	0,0,0
-000001bc 735c2e2e    158 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,80,108,97,116,102,111,114,109,95,84,121,112,101,115,46,104,0
+000001b9 000000      155 	.data.b	0,0,0
+000001bc 735c2e2e    156 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,80,108,97,116,102,111,114,109,95,84,121,112,101,115,46,104,0
 000001c0 435c6372 
 000001c4 6d6d6d6f 
 000001c8 6e496e6f 
-
-                                                                      Page 6
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 000001cc 64756c63 
 000001d0 6c505c65 
 000001d4 6f667461 
 000001d8 545f6d72 
 000001dc 73657079 
 000001e0 00682e 
-000001e3 000000      159 	.data.b	0,0,0
-000001e6 735c2e2e    160 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,46,104,0
+000001e3 000000      157 	.data.b	0,0,0
+000001e6 735c2e2e    158 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,46,104,0
 000001ea 435c6372 
 000001ee 6d6d6d6f 
 000001f2 6e496e6f 
@@ -337,9 +319,12 @@ Release Date: Wed Feb 01 11:00:00 2023
 000001fa 6f435c65 
 000001fe 6c69706d 
 00000202 682e7265 
+
+                                                                      Page 6
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 00000206 00 
-00000207 000000      161 	.data.b	0,0,0
-0000020a 735c2e2e    162 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,95,67,102,103,46,104,0
+00000207 000000      159 	.data.b	0,0,0
+0000020a 735c2e2e    160 	.data.b	46,46,92,115,114,99,92,67,111,109,109,109,111,110,73,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,95,67,102,103,46,104,0
 0000020e 435c6372 
 00000212 6d6d6d6f 
 00000216 6e496e6f 
@@ -349,8 +334,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000226 435f7265 
 0000022a 682e6766 
 0000022e 00 
-0000022f 000000      163 	.data.b	0,0,0
-00000232 735c2e2e    164 	.data.b	46,46,92,115,114,99,92,66,83,87,92,77,67,65,76,92,66,97,115,101,92,105,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,68,101,102,105,110,105,116,105,111,110,46,104,0
+0000022f 000000      161 	.data.b	0,0,0
+00000232 735c2e2e    162 	.data.b	46,46,92,115,114,99,92,66,83,87,92,77,67,65,76,92,66,97,115,101,92,105,110,99,108,117,100,101,92,67,111,109,112,105,108,101,114,68,101,102,105,110,105,116,105,111,110,46,104,0
 00000236 425c6372 
 0000023a 4d5c5753 
 0000023e 5c4c4143 
@@ -363,8 +348,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 0000025a 74696e69 
 0000025e 2e6e6f69 
 00000262 0068 
-00000264 000000      165 	.data.b	0,0,0
-00000267 735c2e2e    166 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,65,108,97,114,109,95,67,102,103,46,104,0
+00000264 000000      163 	.data.b	0,0,0
+00000267 735c2e2e    164 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,65,108,97,114,109,95,67,102,103,46,104,0
 0000026b 425c6372 
 0000026f 435c5753 
 00000273 69666e6f 
@@ -375,23 +360,20 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000287 72616c41 
 0000028b 66435f6d 
 0000028f 00682e67 
-00000293 000000      167 	.data.b	0,0,0
-00000296 735c2e2e    168 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,65,112,112,108,95,67,102,103,46,104,0
+00000293 000000      165 	.data.b	0,0,0
+00000296 735c2e2e    166 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,65,112,112,108,95,67,102,103,46,104,0
 0000029a 425c6372 
 0000029e 435c5753 
 000002a2 69666e6f 
 000002a6 53425c67 
 000002aa 6f435f57 
 000002ae 6769666e 
-
-                                                                      Page 7
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 000002b2 5f734f5c 
 000002b6 6c707041 
 000002ba 6766435f 
 000002be 00682e 
-000002c1 000000      169 	.data.b	0,0,0
-000002c4 735c2e2e    170 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,66,97,114,114,105,101,114,95,67,102,103,46,104,0
+000002c1 000000      167 	.data.b	0,0,0
+000002c4 735c2e2e    168 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,66,97,114,114,105,101,114,95,67,102,103,46,104,0
 000002c8 425c6372 
 000002cc 435c5753 
 000002d0 69666e6f 
@@ -401,10 +383,13 @@ Release Date: Wed Feb 01 11:00:00 2023
 000002e0 5f734f5c 
 000002e4 72726142 
 000002e8 5f726569 
+
+                                                                      Page 7
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 000002ec 2e676643 
 000002f0 0068 
-000002f2 000000      171 	.data.b	0,0,0
-000002f5 735c2e2e    172 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,67,111,117,110,116,101,114,95,67,102,103,46,104,0
+000002f2 000000      169 	.data.b	0,0,0
+000002f5 735c2e2e    170 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,67,111,117,110,116,101,114,95,67,102,103,46,104,0
 000002f9 425c6372 
 000002fd 435c5753 
 00000301 69666e6f 
@@ -416,8 +401,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000319 5f726574 
 0000031d 2e676643 
 00000321 0068 
-00000323 000000      173 	.data.b	0,0,0
-00000326 735c2e2e    174 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,69,118,101,110,116,95,67,102,103,46,104,0
+00000323 000000      171 	.data.b	0,0,0
+00000326 735c2e2e    172 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,69,118,101,110,116,95,67,102,103,46,104,0
 0000032a 425c6372 
 0000032e 435c5753 
 00000332 69666e6f 
@@ -428,8 +413,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000346 6e657645 
 0000034a 66435f74 
 0000034e 00682e67 
-00000352 000000      175 	.data.b	0,0,0
-00000355 735c2e2e    176 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,72,111,111,107,95,67,102,103,46,104,0
+00000352 000000      173 	.data.b	0,0,0
+00000355 735c2e2e    174 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,72,111,111,107,95,67,102,103,46,104,0
 00000359 425c6372 
 0000035d 435c5753 
 00000361 69666e6f 
@@ -440,24 +425,21 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000375 6b6f6f48 
 00000379 6766435f 
 0000037d 00682e 
-00000380 000000      177 	.data.b	0,0,0
-00000383 735c2e2e    178 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,73,110,116,101,114,114,117,112,116,95,67,102,103,46,104,0
+00000380 000000      175 	.data.b	0,0,0
+00000383 735c2e2e    176 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,73,110,116,101,114,114,117,112,116,95,67,102,103,46,104,0
 00000387 425c6372 
 0000038b 435c5753 
 0000038f 69666e6f 
 00000393 53425c67 
 00000397 6f435f57 
-
-                                                                      Page 8
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 0000039b 6769666e 
 0000039f 5f734f5c 
 000003a3 65746e49 
 000003a7 70757272 
 000003ab 66435f74 
 000003af 00682e67 
-000003b3 000000      179 	.data.b	0,0,0
-000003b6 735c2e2e    180 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,80,101,114,105,112,104,101,114,97,108,95,67,102,103,46,104,0
+000003b3 000000      177 	.data.b	0,0,0
+000003b6 735c2e2e    178 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,80,101,114,105,112,104,101,114,97,108,95,67,102,103,46,104,0
 000003ba 425c6372 
 000003be 435c5753 
 000003c2 69666e6f 
@@ -465,13 +447,16 @@ Release Date: Wed Feb 01 11:00:00 2023
 000003ca 6f435f57 
 000003ce 6769666e 
 000003d2 5f734f5c 
+
+                                                                      Page 8
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 000003d6 69726550 
 000003da 72656870 
 000003de 435f6c61 
 000003e2 682e6766 
 000003e6 00 
-000003e7 000000      181 	.data.b	0,0,0
-000003ea 735c2e2e    182 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,80,114,111,116,101,99,116,72,111,111,107,95,67,102,103,46,104,0
+000003e7 000000      179 	.data.b	0,0,0
+000003ea 735c2e2e    180 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,80,114,111,116,101,99,116,72,111,111,107,95,67,102,103,46,104,0
 000003ee 425c6372 
 000003f2 435c5753 
 000003f6 69666e6f 
@@ -484,8 +469,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000412 5f6b6f6f 
 00000416 2e676643 
 0000041a 0068 
-0000041c 000000      183 	.data.b	0,0,0
-0000041f 735c2e2e    184 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,82,101,97,100,121,81,117,101,95,67,102,103,46,104,0
+0000041c 000000      181 	.data.b	0,0,0
+0000041f 735c2e2e    182 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,82,101,97,100,121,81,117,101,95,67,102,103,46,104,0
 00000423 425c6372 
 00000427 435c5753 
 0000042b 69666e6f 
@@ -497,8 +482,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000443 65755179 
 00000447 6766435f 
 0000044b 00682e 
-0000044e 000000      185 	.data.b	0,0,0
-00000451 735c2e2e    186 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,82,101,115,111,117,114,99,101,95,67,102,103,46,104,0
+0000044e 000000      183 	.data.b	0,0,0
+00000451 735c2e2e    184 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,82,101,115,111,117,114,99,101,95,67,102,103,46,104,0
 00000455 425c6372 
 00000459 435c5753 
 0000045d 69666e6f 
@@ -510,11 +495,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000475 65637275 
 00000479 6766435f 
 0000047d 00682e 
-00000480 000000      187 	.data.b	0,0,0
-
-                                                                      Page 9
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-00000483 735c2e2e    188 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,83,99,104,101,100,117,108,101,84,97,98,108,101,95,67,102,103,46,104,0
+00000480 000000      185 	.data.b	0,0,0
+00000483 735c2e2e    186 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,83,99,104,101,100,117,108,101,84,97,98,108,101,95,67,102,103,46,104,0
 00000487 425c6372 
 0000048b 435c5753 
 0000048f 69666e6f 
@@ -527,8 +509,11 @@ Release Date: Wed Feb 01 11:00:00 2023
 000004ab 6c626154 
 000004af 66435f65 
 000004b3 00682e67 
-000004b7 000000      189 	.data.b	0,0,0
-000004ba 735c2e2e    190 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,83,112,105,110,108,111,99,107,95,67,102,103,46,104,0
+000004b7 000000      187 	.data.b	0,0,0
+000004ba 735c2e2e    188 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,83,112,105,110,108,111,99,107,95,67,102,103,46,104,0
+
+                                                                      Page 9
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 000004be 425c6372 
 000004c2 435c5753 
 000004c6 69666e6f 
@@ -540,8 +525,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 000004de 6b636f6c 
 000004e2 6766435f 
 000004e6 00682e 
-000004e9 000000      191 	.data.b	0,0,0
-000004ec 735c2e2e    192 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,84,97,115,107,95,67,102,103,46,104,0
+000004e9 000000      189 	.data.b	0,0,0
+000004ec 735c2e2e    190 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,84,97,115,107,95,67,102,103,46,104,0
 000004f0 425c6372 
 000004f4 435c5753 
 000004f8 69666e6f 
@@ -552,8 +537,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 0000050c 6b736154 
 00000510 6766435f 
 00000514 00682e 
-00000517 000000      193 	.data.b	0,0,0
-0000051a 735c2e2e    194 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,84,112,114,111,116,95,67,102,103,46,104,0
+00000517 000000      191 	.data.b	0,0,0
+0000051a 735c2e2e    192 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,84,112,114,111,116,95,67,102,103,46,104,0
 0000051e 425c6372 
 00000522 435c5753 
 00000526 69666e6f 
@@ -564,8 +549,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 0000053a 6f727054 
 0000053e 66435f74 
 00000542 00682e67 
-00000546 000000      195 	.data.b	0,0,0
-00000549 735c2e2e    196 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,84,114,117,115,116,101,100,70,117,110,99,95,67,102,103,46,104,0
+00000546 000000      193 	.data.b	0,0,0
+00000549 735c2e2e    194 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,84,114,117,115,116,101,100,70,117,110,99,95,67,102,103,46,104,0
 0000054d 425c6372 
 00000551 435c5753 
 00000555 69666e6f 
@@ -575,14 +560,11 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000565 5f734f5c 
 00000569 73757254 
 0000056d 46646574 
-
-                                                                      Page 10
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 00000571 5f636e75 
 00000575 2e676643 
 00000579 0068 
-0000057b 000000      197 	.data.b	0,0,0
-0000057e 735c2e2e    198 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,70,67,55,50,52,48,70,120,120,92,79,115,95,67,111,114,101,95,67,102,103,46,104,0
+0000057b 000000      195 	.data.b	0,0,0
+0000057e 735c2e2e    196 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,70,67,55,50,52,48,70,120,120,92,79,115,95,67,111,114,101,95,67,102,103,46,104,0
 00000582 425c6372 
 00000586 435c5753 
 0000058a 69666e6f 
@@ -593,11 +575,14 @@ Release Date: Wed Feb 01 11:00:00 2023
 0000059e 46303432 
 000005a2 4f5c7878 
 000005a6 6f435f73 
+
+                                                                      Page 10
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 000005aa 435f6572 
 000005ae 682e6766 
 000005b2 00 
-000005b3 000000      199 	.data.b	0,0,0
-000005b6 735c2e2e    200 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,70,67,55,50,52,48,70,120,120,92,79,115,95,77,112,114,111,116,95,67,102,103,46,104,0
+000005b3 000000      197 	.data.b	0,0,0
+000005b6 735c2e2e    198 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,70,67,55,50,52,48,70,120,120,92,79,115,95,77,112,114,111,116,95,67,102,103,46,104,0
 000005ba 425c6372 
 000005be 435c5753 
 000005c2 69666e6f 
@@ -611,8 +596,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 000005e2 5f746f72 
 000005e6 2e676643 
 000005ea 0068 
-000005ec 000000      201 	.data.b	0,0,0
-000005ef 735c2e2e    202 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,68,101,98,117,103,95,67,102,103,46,104,0
+000005ec 000000      199 	.data.b	0,0,0
+000005ef 735c2e2e    200 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,68,101,98,117,103,95,67,102,103,46,104,0
 000005f3 425c6372 
 000005f7 435c5753 
 000005fb 69666e6f 
@@ -623,8 +608,8 @@ Release Date: Wed Feb 01 11:00:00 2023
 0000060f 75626544 
 00000613 66435f67 
 00000617 00682e67 
-0000061b 000000      203 	.data.b	0,0,0
-0000061e 735c2e2e    204 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,79,115,109,95,67,102,103,46,104,0
+0000061b 000000      201 	.data.b	0,0,0
+0000061e 735c2e2e    202 	.data.b	46,46,92,115,114,99,92,66,83,87,92,67,111,110,102,105,103,92,66,83,87,95,67,111,110,102,105,103,92,79,115,95,79,115,109,95,67,102,103,46,104,0
 00000622 425c6372 
 00000626 435c5753 
 0000062a 69666e6f 
@@ -635,13 +620,10 @@ Release Date: Wed Feb 01 11:00:00 2023
 0000063e 5f6d734f 
 00000642 2e676643 
 00000646 0068 
-00000648 000000      205 	.data.b	0,0,0
-0000064b 735c2e2e    206 	.data.b	46,46,92,115,114,99,92,66,83,87,92,83,121,115,116,101,109,83,101,114,118,105,99,101,115,92,82,84,79,83,92,80,111,114,116,97,98,108,101,92,80,114,111,99,101,115,115,111,114,92,65,82,77,86,55,92,67,111,114,116
+00000648 000000      203 	.data.b	0,0,0
+0000064b 735c2e2e    204 	.data.b	46,46,92,115,114,99,92,66,83,87,92,83,121,115,116,101,109,83,101,114,118,105,99,101,115,92,82,84,79,83,92,80,111,114,116,97,98,108,101,92,80,114,111,99,101,115,115,111,114,92,65,82,77,86,55,92,67,111,114,116
 0000064f 425c6372 
 00000653 535c5753 
-
-                                                                      Page 11
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 00000657 65747379 
 0000065b 7265536d 
 0000065f 65636976 
@@ -654,15 +636,18 @@ Release Date: Wed Feb 01 11:00:00 2023
 0000067b 52415c72 
 0000067f 5c37564d 
 00000683 74726f43 
-00000687 5c4d7865    207 	.data.b	101,120,77,92,105,110,99,92,79,115,95,65,114,99,104,95,68,101,102,105,110,101,46,104,0
+00000687 5c4d7865    205 	.data.b	101,120,77,92,105,110,99,92,79,115,95,65,114,99,104,95,68,101,102,105,110,101,46,104,0
 0000068b 5c636e69 
 0000068f 415f734f 
+
+                                                                      Page 11
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 00000693 5f686372 
 00000697 69666544 
 0000069b 682e656e 
 0000069f 00 
-000006a0 000000      208 	.data.b	0,0,0
-000006a3 735c2e2e    209 	.data.b	46,46,92,115,114,99,92,66,83,87,92,83,121,115,116,101,109,83,101,114,118,105,99,101,115,92,82,84,79,83,92,80,111,114,116,97,98,108,101,92,77,99,117,92,70,67,55,50,52,48,70,120,120,92,105,110,99,92,79,115
+000006a0 000000      206 	.data.b	0,0,0
+000006a3 735c2e2e    207 	.data.b	46,46,92,115,114,99,92,66,83,87,92,83,121,115,116,101,109,83,101,114,118,105,99,101,115,92,82,84,79,83,92,80,111,114,116,97,98,108,101,92,77,99,117,92,70,67,55,50,52,48,70,120,120,92,105,110,99,92,79,115
 000006a7 425c6372 
 000006ab 535c5753 
 000006af 65747379 
@@ -677,1346 +662,1346 @@ Release Date: Wed Feb 01 11:00:00 2023
 000006d3 78463034 
 000006d7 6e695c78 
 000006db 734f5c63 
-000006df 75634d5f    210 	.data.b	95,77,99,117,95,68,101,98,117,103,46,104,0
+000006df 75634d5f    208 	.data.b	95,77,99,117,95,68,101,98,117,103,46,104,0
 000006e3 6265445f 
 000006e7 682e6775 
 000006eb 00 
-000006ec 000000      211 	.data.b	0,0,0
-000006ef 00          212 	.data.b	0
-                     213 	.section	.debug_macinfo		;off: 0
-                     214 .Ldw_macinfo_begin:
-                     215 	.section	.debug_info		;off: 43
-0000002b 2f          216 	.data.b	47
-0000002c 00000000*   217 	.data.w	.Ldw_begin+629
-                     218 
-                     219 	.section	.debug_abbrev		;off: 23
-00000017 2f          220 	.data.b	47
-00000018 26          221 	.data.b	38
-00000019 00          222 	.data.b	0
-0000001a 1049        223 	.data.b	73,16
-0000001c 0000        224 	.data.b	0,0
-                     225 
-                     226 	.section	.debug_info		;off: 48
-00000030 34          227 	.data.b	52
-                     228 	.section	.debug_str		;off: 161
-000000a1 00          229 	.data.b	0
-                     230 	.section	.debug_info		;off: 49
-00000031 00000000*   231 	.data.w	.Ldw_str_begin+161
-00000035 2b          232 	.data.b	43
+000006ec 000000      209 	.data.b	0,0,0
+000006ef 00          210 	.data.b	0
+                     211 	.section	.debug_macinfo		;off: 0
+                     212 .Ldw_macinfo_begin:
+                     213 	.section	.debug_info		;off: 43
+0000002b 2f          214 	.data.b	47
+0000002c 00000000*   215 	.data.w	.Ldw_begin+629
+                     216 
+                     217 	.section	.debug_abbrev		;off: 23
+00000017 2f          218 	.data.b	47
+00000018 26          219 	.data.b	38
+00000019 00          220 	.data.b	0
+0000001a 1049        221 	.data.b	73,16
+0000001c 0000        222 	.data.b	0,0
+                     223 
+                     224 	.section	.debug_info		;off: 48
+00000030 34          225 	.data.b	52
+                     226 	.section	.debug_str		;off: 105
+00000069 00          227 	.data.b	0
+                     228 	.section	.debug_info		;off: 49
+00000031 00000000*   229 	.data.w	.Ldw_str_begin+105
+00000035 2b          230 	.data.b	43
+00000036 01          231 	.data.b	1
+00000037 0d          232 	.data.b	13
+00000038 04          233 	.data.b	4
+00000039 01          234 	.data.b	1
+                     235 
+                     236 	.section	.debug_abbrev		;off: 30
+0000001e 34          237 	.data.b	52
+0000001f 04          238 	.data.b	4
+00000020 01          239 	.data.b	1
+00000021 0e03        240 	.data.b	3,14
+00000023 0f3b        241 	.data.b	59,15
+00000025 0f39        242 	.data.b	57,15
+00000027 0f3a        243 	.data.b	58,15
+00000029 0f0b        244 	.data.b	11,15
+0000002b 0b32        245 	.data.b	50,11
 
                                                                       Page 12
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-00000036 01          233 	.data.b	1
-00000037 0d          234 	.data.b	13
-00000038 04          235 	.data.b	4
-00000039 01          236 	.data.b	1
-                     237 
-                     238 	.section	.debug_abbrev		;off: 30
-0000001e 34          239 	.data.b	52
-0000001f 04          240 	.data.b	4
-00000020 01          241 	.data.b	1
-00000021 0e03        242 	.data.b	3,14
-00000023 0f3b        243 	.data.b	59,15
-00000025 0f39        244 	.data.b	57,15
-00000027 0f3a        245 	.data.b	58,15
-00000029 0f0b        246 	.data.b	11,15
-0000002b 0b32        247 	.data.b	50,11
-0000002d 0000        248 	.data.b	0,0
-                     249 
-                     250 	.section	.debug_info		;off: 58
-0000003a 33          251 	.data.b	51
-                     252 	.section	.debug_str		;off: 162
-000000a2 5f474643    253 	.data.b	67,70,71,95,65,76,65,82,77,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
-000000a6 52414c41 
-000000aa 44495f4d 
-000000ae 524f435f 
-000000b2 425f3045 
-000000b6 4e494745 
-000000ba 00 
-                     254 	.section	.debug_info		;off: 59
-0000003b 00000000*   255 	.data.w	.Ldw_str_begin+162
-0000003f 2d          256 	.data.b	45
-00000040 05          257 	.data.b	5
-00000041 0d          258 	.data.b	13
-00000042 00          259 	.data.b	0
-                     260 
-                     261 	.section	.debug_abbrev		;off: 47
-0000002f 33          262 	.data.b	51
-00000030 28          263 	.data.b	40
-00000031 00          264 	.data.b	0
-00000032 0e03        265 	.data.b	3,14
-00000034 0f3b        266 	.data.b	59,15
-00000036 0f39        267 	.data.b	57,15
-00000038 0f3a        268 	.data.b	58,15
-0000003a 0d1c        269 	.data.b	28,13
-0000003c 0000        270 	.data.b	0,0
-                     271 
-                     272 	.section	.debug_info		;off: 67
-00000043 33          273 	.data.b	51
-                     274 	.section	.debug_str		;off: 187
-000000bb 6c41734f    275 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,66,83,87,95,49,55,57,95,49,109,115,95,67,111,114,101,48,0
-000000bf 5f6d7261 
-000000c3 73757254 
-000000c7 5f646574 
-000000cb 5f575342 
-000000cf 5f393731 
-000000d3 5f736d31 
-000000d7 65726f43 
-000000db 0030 
-                     276 	.section	.debug_info		;off: 68
-00000044 00000000*   277 	.data.w	.Ldw_str_begin+187
-00000048 2e          278 	.data.b	46
-00000049 05          279 	.data.b	5
+0000002d 0000        246 	.data.b	0,0
+                     247 
+                     248 	.section	.debug_info		;off: 58
+0000003a 33          249 	.data.b	51
+                     250 	.section	.debug_str		;off: 106
+0000006a 5f474643    251 	.data.b	67,70,71,95,65,76,65,82,77,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
+0000006e 52414c41 
+00000072 44495f4d 
+00000076 524f435f 
+0000007a 425f3045 
+0000007e 4e494745 
+00000082 00 
+                     252 	.section	.debug_info		;off: 59
+0000003b 00000000*   253 	.data.w	.Ldw_str_begin+106
+0000003f 2d          254 	.data.b	45
+00000040 05          255 	.data.b	5
+00000041 0d          256 	.data.b	13
+00000042 00          257 	.data.b	0
+                     258 
+                     259 	.section	.debug_abbrev		;off: 47
+0000002f 33          260 	.data.b	51
+00000030 28          261 	.data.b	40
+00000031 00          262 	.data.b	0
+00000032 0e03        263 	.data.b	3,14
+00000034 0f3b        264 	.data.b	59,15
+00000036 0f39        265 	.data.b	57,15
+00000038 0f3a        266 	.data.b	58,15
+0000003a 0d1c        267 	.data.b	28,13
+0000003c 0000        268 	.data.b	0,0
+                     269 
+                     270 	.section	.debug_info		;off: 67
+00000043 33          271 	.data.b	51
+                     272 	.section	.debug_str		;off: 131
+00000083 6c41734f    273 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,66,83,87,95,49,55,57,95,49,109,115,95,67,111,114,101,48,0
+00000087 5f6d7261 
+0000008b 73757254 
+0000008f 5f646574 
+00000093 5f575342 
+00000097 5f393731 
+0000009b 5f736d31 
+0000009f 65726f43 
+000000a3 0030 
+                     274 	.section	.debug_info		;off: 68
+00000044 00000000*   275 	.data.w	.Ldw_str_begin+131
+00000048 2e          276 	.data.b	46
+00000049 05          277 	.data.b	5
+0000004a 0d          278 	.data.b	13
+0000004b 00          279 	.data.b	0
+                     280 
+0000004c 33          281 	.data.b	51
+                     282 	.section	.debug_str		;off: 165
+000000a5 6c41734f    283 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,66,83,87,95,49,53,57,95,50,109,115,95,67,111,114,101,48,0
+000000a9 5f6d7261 
+000000ad 73757254 
+000000b1 5f646574 
+000000b5 5f575342 
+000000b9 5f393531 
+000000bd 5f736d32 
+000000c1 65726f43 
+000000c5 0030 
+                     284 	.section	.debug_info		;off: 77
 
                                                                       Page 13
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-0000004a 0d          280 	.data.b	13
-0000004b 00          281 	.data.b	0
-                     282 
-0000004c 33          283 	.data.b	51
-                     284 	.section	.debug_str		;off: 221
-000000dd 6c41734f    285 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,66,83,87,95,49,53,57,95,50,109,115,95,67,111,114,101,48,0
-000000e1 5f6d7261 
-000000e5 73757254 
-000000e9 5f646574 
-000000ed 5f575342 
-000000f1 5f393531 
-000000f5 5f736d32 
-000000f9 65726f43 
-000000fd 0030 
-                     286 	.section	.debug_info		;off: 77
-0000004d 00000000*   287 	.data.w	.Ldw_str_begin+221
-00000051 2f          288 	.data.b	47
-00000052 05          289 	.data.b	5
-00000053 0d          290 	.data.b	13
-00000054 01          291 	.data.b	1
-                     292 
-00000055 33          293 	.data.b	51
-                     294 	.section	.debug_str		;off: 255
-000000ff 6c41734f    295 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,66,83,87,95,49,51,57,95,53,109,115,95,67,111,114,101,48,0
-00000103 5f6d7261 
-00000107 73757254 
-0000010b 5f646574 
-0000010f 5f575342 
-00000113 5f393331 
-00000117 5f736d35 
-0000011b 65726f43 
-0000011f 0030 
-                     296 	.section	.debug_info		;off: 86
-00000056 00000000*   297 	.data.w	.Ldw_str_begin+255
-0000005a 30          298 	.data.b	48
-0000005b 05          299 	.data.b	5
-0000005c 0d          300 	.data.b	13
-0000005d 02          301 	.data.b	2
-                     302 
-0000005e 33          303 	.data.b	51
-                     304 	.section	.debug_str		;off: 289
-00000121 6c41734f    305 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,66,83,87,95,49,49,57,95,49,48,109,115,95,67,111,114,101,48,0
-00000125 5f6d7261 
-00000129 73757254 
-0000012d 5f646574 
-00000131 5f575342 
-00000135 5f393131 
-00000139 736d3031 
-0000013d 726f435f 
-00000141 003065 
-                     306 	.section	.debug_info		;off: 95
-0000005f 00000000*   307 	.data.w	.Ldw_str_begin+289
-00000063 31          308 	.data.b	49
-00000064 05          309 	.data.b	5
-00000065 0d          310 	.data.b	13
-00000066 03          311 	.data.b	3
-                     312 
-00000067 33          313 	.data.b	51
-                     314 	.section	.debug_str		;off: 324
-00000144 6c41734f    315 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,49,55,53,95,49,109,115,95,67,111,114,101,48,0
-00000148 5f6d7261 
+0000004d 00000000*   285 	.data.w	.Ldw_str_begin+165
+00000051 2f          286 	.data.b	47
+00000052 05          287 	.data.b	5
+00000053 0d          288 	.data.b	13
+00000054 01          289 	.data.b	1
+                     290 
+00000055 33          291 	.data.b	51
+                     292 	.section	.debug_str		;off: 199
+000000c7 6c41734f    293 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,66,83,87,95,49,51,57,95,53,109,115,95,67,111,114,101,48,0
+000000cb 5f6d7261 
+000000cf 73757254 
+000000d3 5f646574 
+000000d7 5f575342 
+000000db 5f393331 
+000000df 5f736d35 
+000000e3 65726f43 
+000000e7 0030 
+                     294 	.section	.debug_info		;off: 86
+00000056 00000000*   295 	.data.w	.Ldw_str_begin+199
+0000005a 30          296 	.data.b	48
+0000005b 05          297 	.data.b	5
+0000005c 0d          298 	.data.b	13
+0000005d 02          299 	.data.b	2
+                     300 
+0000005e 33          301 	.data.b	51
+                     302 	.section	.debug_str		;off: 233
+000000e9 6c41734f    303 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,66,83,87,95,49,49,57,95,49,48,109,115,95,67,111,114,101,48,0
+000000ed 5f6d7261 
+000000f1 73757254 
+000000f5 5f646574 
+000000f9 5f575342 
+000000fd 5f393131 
+00000101 736d3031 
+00000105 726f435f 
+00000109 003065 
+                     304 	.section	.debug_info		;off: 95
+0000005f 00000000*   305 	.data.w	.Ldw_str_begin+233
+00000063 31          306 	.data.b	49
+00000064 05          307 	.data.b	5
+00000065 0d          308 	.data.b	13
+00000066 03          309 	.data.b	3
+                     310 
+00000067 33          311 	.data.b	51
+                     312 	.section	.debug_str		;off: 268
+0000010c 6c41734f    313 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,49,55,53,95,49,109,115,95,67,111,114,101,48,0
+00000110 5f6d7261 
+00000114 73757254 
+00000118 5f646574 
+0000011c 5f435753 
+00000120 5f353731 
+00000124 5f736d31 
+00000128 65726f43 
+0000012c 0030 
+                     314 	.section	.debug_info		;off: 104
+00000068 00000000*   315 	.data.w	.Ldw_str_begin+268
+0000006c 32          316 	.data.b	50
+0000006d 05          317 	.data.b	5
+0000006e 0d          318 	.data.b	13
+0000006f 04          319 	.data.b	4
+                     320 
+00000070 33          321 	.data.b	51
 
                                                                       Page 14
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-0000014c 73757254 
-00000150 5f646574 
-00000154 5f435753 
-00000158 5f353731 
-0000015c 5f736d31 
-00000160 65726f43 
-00000164 0030 
-                     316 	.section	.debug_info		;off: 104
-00000068 00000000*   317 	.data.w	.Ldw_str_begin+324
-0000006c 32          318 	.data.b	50
-0000006d 05          319 	.data.b	5
-0000006e 0d          320 	.data.b	13
-0000006f 04          321 	.data.b	4
-                     322 
-00000070 33          323 	.data.b	51
-                     324 	.section	.debug_str		;off: 358
-00000166 6c41734f    325 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,49,53,53,95,50,109,115,95,67,111,114,101,48,0
-0000016a 5f6d7261 
-0000016e 73757254 
-00000172 5f646574 
-00000176 5f435753 
-0000017a 5f353531 
-0000017e 5f736d32 
-00000182 65726f43 
-00000186 0030 
-                     326 	.section	.debug_info		;off: 113
-00000071 00000000*   327 	.data.w	.Ldw_str_begin+358
-00000075 33          328 	.data.b	51
-00000076 05          329 	.data.b	5
-00000077 0d          330 	.data.b	13
-00000078 05          331 	.data.b	5
-                     332 
-00000079 33          333 	.data.b	51
-                     334 	.section	.debug_str		;off: 392
-00000188 6c41734f    335 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,49,51,53,95,53,109,115,95,67,111,114,101,48,0
-0000018c 5f6d7261 
-00000190 73757254 
-00000194 5f646574 
-00000198 5f435753 
-0000019c 5f353331 
-000001a0 5f736d35 
-000001a4 65726f43 
-000001a8 0030 
-                     336 	.section	.debug_info		;off: 122
-0000007a 00000000*   337 	.data.w	.Ldw_str_begin+392
-0000007e 34          338 	.data.b	52
-0000007f 05          339 	.data.b	5
-00000080 0d          340 	.data.b	13
-00000081 06          341 	.data.b	6
-                     342 
-00000082 33          343 	.data.b	51
-                     344 	.section	.debug_str		;off: 426
-000001aa 6c41734f    345 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,49,49,53,95,49,48,109,115,95,67,111,114,101,48,0
-000001ae 5f6d7261 
-000001b2 73757254 
-000001b6 5f646574 
-000001ba 5f435753 
-000001be 5f353131 
-000001c2 736d3031 
-000001c6 726f435f 
-000001ca 003065 
+                     322 	.section	.debug_str		;off: 302
+0000012e 6c41734f    323 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,49,53,53,95,50,109,115,95,67,111,114,101,48,0
+00000132 5f6d7261 
+00000136 73757254 
+0000013a 5f646574 
+0000013e 5f435753 
+00000142 5f353531 
+00000146 5f736d32 
+0000014a 65726f43 
+0000014e 0030 
+                     324 	.section	.debug_info		;off: 113
+00000071 00000000*   325 	.data.w	.Ldw_str_begin+302
+00000075 33          326 	.data.b	51
+00000076 05          327 	.data.b	5
+00000077 0d          328 	.data.b	13
+00000078 05          329 	.data.b	5
+                     330 
+00000079 33          331 	.data.b	51
+                     332 	.section	.debug_str		;off: 336
+00000150 6c41734f    333 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,49,51,53,95,53,109,115,95,67,111,114,101,48,0
+00000154 5f6d7261 
+00000158 73757254 
+0000015c 5f646574 
+00000160 5f435753 
+00000164 5f353331 
+00000168 5f736d35 
+0000016c 65726f43 
+00000170 0030 
+                     334 	.section	.debug_info		;off: 122
+0000007a 00000000*   335 	.data.w	.Ldw_str_begin+336
+0000007e 34          336 	.data.b	52
+0000007f 05          337 	.data.b	5
+00000080 0d          338 	.data.b	13
+00000081 06          339 	.data.b	6
+                     340 
+00000082 33          341 	.data.b	51
+                     342 	.section	.debug_str		;off: 370
+00000172 6c41734f    343 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,49,49,53,95,49,48,109,115,95,67,111,114,101,48,0
+00000176 5f6d7261 
+0000017a 73757254 
+0000017e 5f646574 
+00000182 5f435753 
+00000186 5f353131 
+0000018a 736d3031 
+0000018e 726f435f 
+00000192 003065 
+                     344 	.section	.debug_info		;off: 131
+00000083 00000000*   345 	.data.w	.Ldw_str_begin+370
+00000087 35          346 	.data.b	53
+00000088 05          347 	.data.b	5
+00000089 0d          348 	.data.b	13
+0000008a 07          349 	.data.b	7
+                     350 
+0000008b 33          351 	.data.b	51
+                     352 	.section	.debug_str		;off: 405
+00000195 6c41734f    353 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,57,53,95,50,48,109,115,95,67,111,114,101,48,0
+00000199 5f6d7261 
+0000019d 73757254 
+000001a1 5f646574 
+000001a5 5f435753 
+000001a9 325f3539 
 
                                                                       Page 15
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-                     346 	.section	.debug_info		;off: 131
-00000083 00000000*   347 	.data.w	.Ldw_str_begin+426
-00000087 35          348 	.data.b	53
-00000088 05          349 	.data.b	5
-00000089 0d          350 	.data.b	13
-0000008a 07          351 	.data.b	7
-                     352 
-0000008b 33          353 	.data.b	51
-                     354 	.section	.debug_str		;off: 461
-000001cd 6c41734f    355 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,57,53,95,50,48,109,115,95,67,111,114,101,48,0
-000001d1 5f6d7261 
-000001d5 73757254 
-000001d9 5f646574 
-000001dd 5f435753 
-000001e1 325f3539 
-000001e5 5f736d30 
-000001e9 65726f43 
-000001ed 0030 
-                     356 	.section	.debug_info		;off: 140
-0000008c 00000000*   357 	.data.w	.Ldw_str_begin+461
-00000090 36          358 	.data.b	54
-00000091 05          359 	.data.b	5
-00000092 0d          360 	.data.b	13
-00000093 08          361 	.data.b	8
-                     362 
-00000094 33          363 	.data.b	51
-                     364 	.section	.debug_str		;off: 495
-000001ef 6c41734f    365 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,55,53,95,53,48,109,115,95,67,111,114,101,48,0
-000001f3 5f6d7261 
-000001f7 73757254 
-000001fb 5f646574 
-000001ff 5f435753 
-00000203 355f3537 
-00000207 5f736d30 
-0000020b 65726f43 
-0000020f 0030 
-                     366 	.section	.debug_info		;off: 149
-00000095 00000000*   367 	.data.w	.Ldw_str_begin+495
-00000099 37          368 	.data.b	55
-0000009a 05          369 	.data.b	5
-0000009b 0d          370 	.data.b	13
-0000009c 09          371 	.data.b	9
-                     372 
-0000009d 33          373 	.data.b	51
-                     374 	.section	.debug_str		;off: 529
-00000211 6c41734f    375 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,53,53,95,49,48,48,109,115,95,67,111,114,101,48,0
-00000215 5f6d7261 
-00000219 73757254 
-0000021d 5f646574 
-00000221 5f435753 
-00000225 315f3535 
-00000229 736d3030 
-0000022d 726f435f 
-00000231 003065 
-                     376 	.section	.debug_info		;off: 158
-0000009e 00000000*   377 	.data.w	.Ldw_str_begin+529
-000000a2 38          378 	.data.b	56
-000000a3 05          379 	.data.b	5
-000000a4 0d          380 	.data.b	13
-000000a5 0a          381 	.data.b	10
-                     382 
+000001ad 5f736d30 
+000001b1 65726f43 
+000001b5 0030 
+                     354 	.section	.debug_info		;off: 140
+0000008c 00000000*   355 	.data.w	.Ldw_str_begin+405
+00000090 36          356 	.data.b	54
+00000091 05          357 	.data.b	5
+00000092 0d          358 	.data.b	13
+00000093 08          359 	.data.b	8
+                     360 
+00000094 33          361 	.data.b	51
+                     362 	.section	.debug_str		;off: 439
+000001b7 6c41734f    363 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,55,53,95,53,48,109,115,95,67,111,114,101,48,0
+000001bb 5f6d7261 
+000001bf 73757254 
+000001c3 5f646574 
+000001c7 5f435753 
+000001cb 355f3537 
+000001cf 5f736d30 
+000001d3 65726f43 
+000001d7 0030 
+                     364 	.section	.debug_info		;off: 149
+00000095 00000000*   365 	.data.w	.Ldw_str_begin+439
+00000099 37          366 	.data.b	55
+0000009a 05          367 	.data.b	5
+0000009b 0d          368 	.data.b	13
+0000009c 09          369 	.data.b	9
+                     370 
+0000009d 33          371 	.data.b	51
+                     372 	.section	.debug_str		;off: 473
+000001d9 6c41734f    373 	.data.b	79,115,65,108,97,114,109,95,84,114,117,115,116,101,100,95,83,87,67,95,53,53,95,49,48,48,109,115,95,67,111,114,101,48,0
+000001dd 5f6d7261 
+000001e1 73757254 
+000001e5 5f646574 
+000001e9 5f435753 
+000001ed 315f3535 
+000001f1 736d3030 
+000001f5 726f435f 
+000001f9 003065 
+                     374 	.section	.debug_info		;off: 158
+0000009e 00000000*   375 	.data.w	.Ldw_str_begin+473
+000000a2 38          376 	.data.b	56
+000000a3 05          377 	.data.b	5
+000000a4 0d          378 	.data.b	13
+000000a5 0a          379 	.data.b	10
+                     380 
+000000a6 33          381 	.data.b	51
+                     382 	.section	.debug_str		;off: 508
+000001fc 5f474643    383 	.data.b	67,70,71,95,65,76,65,82,77,95,73,68,95,67,79,82,69,48,95,69,78,68,0
+00000200 52414c41 
+00000204 44495f4d 
+00000208 524f435f 
+0000020c 455f3045 
+00000210 00444e 
+                     384 	.section	.debug_info		;off: 167
+000000a7 00000000*   385 	.data.w	.Ldw_str_begin+508
+000000ab 39          386 	.data.b	57
+000000ac 05          387 	.data.b	5
+000000ad 0d          388 	.data.b	13
+000000ae 0b          389 	.data.b	11
+                     390 
 
                                                                       Page 16
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-000000a6 33          383 	.data.b	51
-                     384 	.section	.debug_str		;off: 564
-00000234 5f474643    385 	.data.b	67,70,71,95,65,76,65,82,77,95,73,68,95,67,79,82,69,48,95,69,78,68,0
-00000238 52414c41 
-0000023c 44495f4d 
-00000240 524f435f 
-00000244 455f3045 
-00000248 00444e 
-                     386 	.section	.debug_info		;off: 167
-000000a7 00000000*   387 	.data.w	.Ldw_str_begin+564
-000000ab 39          388 	.data.b	57
-000000ac 05          389 	.data.b	5
-000000ad 0d          390 	.data.b	13
-000000ae 0b          391 	.data.b	11
-                     392 
-000000af 33          393 	.data.b	51
-                     394 	.section	.debug_str		;off: 587
-0000024b 41564e49    395 	.data.b	73,78,86,65,76,73,68,95,65,76,65,82,77,0
-0000024f 5f44494c 
-00000253 52414c41 
-00000257 004d 
-                     396 	.section	.debug_info		;off: 176
-000000b0 00000000*   397 	.data.w	.Ldw_str_begin+587
-000000b4 3b          398 	.data.b	59
-000000b5 05          399 	.data.b	5
-000000b6 0d          400 	.data.b	13
-000000b7 03ffff      401 	.data.b	255,255,3
+000000af 33          391 	.data.b	51
+                     392 	.section	.debug_str		;off: 531
+00000213 41564e49    393 	.data.b	73,78,86,65,76,73,68,95,65,76,65,82,77,0
+00000217 5f44494c 
+0000021b 52414c41 
+0000021f 004d 
+                     394 	.section	.debug_info		;off: 176
+000000b0 00000000*   395 	.data.w	.Ldw_str_begin+531
+000000b4 3b          396 	.data.b	59
+000000b5 05          397 	.data.b	5
+000000b6 0d          398 	.data.b	13
+000000b7 03ffff      399 	.data.b	255,255,3
+                     400 
+000000ba 00          401 	.data.b	0
                      402 
-000000ba 00          403 	.data.b	0
-                     404 
-000000bb 2d          405 	.data.b	45
-                     406 	.section	.debug_str		;off: 601
-00000259 415f734f    407 	.data.b	79,115,95,65,108,97,114,109,84,121,112,101,0
-0000025d 6d72616c 
-00000261 65707954 
-00000265 00 
-                     408 	.section	.debug_info		;off: 188
-000000bc 00000000*   409 	.data.w	.Ldw_str_begin+601
-000000c0 3c          410 	.data.b	60
-000000c1 03          411 	.data.b	3
-000000c2 0d          412 	.data.b	13
-000000c3 00000000*   413 	.data.w	.Ldw_begin+48
-                     414 
-                     415 	.section	.debug_abbrev		;off: 62
-0000003e 2d          416 	.data.b	45
-0000003f 16          417 	.data.b	22
-00000040 00          418 	.data.b	0
-00000041 0e03        419 	.data.b	3,14
-00000043 0f3b        420 	.data.b	59,15
-00000045 0f39        421 	.data.b	57,15
-00000047 0f3a        422 	.data.b	58,15
-00000049 1049        423 	.data.b	73,16
-0000004b 0000        424 	.data.b	0,0
-                     425 
-                     426 	.section	.debug_info		;off: 199
-000000c7 34          427 	.data.b	52
-                     428 	.section	.debug_str		;off: 614
-00000266 00          429 	.data.b	0
-                     430 	.section	.debug_info		;off: 200
-000000c8 00000000*   431 	.data.w	.Ldw_str_begin+614
-000000cc 3f          432 	.data.b	63
+000000bb 2d          403 	.data.b	45
+                     404 	.section	.debug_str		;off: 545
+00000221 415f734f    405 	.data.b	79,115,95,65,108,97,114,109,84,121,112,101,0
+00000225 6d72616c 
+00000229 65707954 
+0000022d 00 
+                     406 	.section	.debug_info		;off: 188
+000000bc 00000000*   407 	.data.w	.Ldw_str_begin+545
+000000c0 3c          408 	.data.b	60
+000000c1 03          409 	.data.b	3
+000000c2 0d          410 	.data.b	13
+000000c3 00000000*   411 	.data.w	.Ldw_begin+48
+                     412 
+                     413 	.section	.debug_abbrev		;off: 62
+0000003e 2d          414 	.data.b	45
+0000003f 16          415 	.data.b	22
+00000040 00          416 	.data.b	0
+00000041 0e03        417 	.data.b	3,14
+00000043 0f3b        418 	.data.b	59,15
+00000045 0f39        419 	.data.b	57,15
+00000047 0f3a        420 	.data.b	58,15
+00000049 1049        421 	.data.b	73,16
+0000004b 0000        422 	.data.b	0,0
+                     423 
+                     424 	.section	.debug_info		;off: 199
+000000c7 34          425 	.data.b	52
+                     426 	.section	.debug_str		;off: 558
+0000022e 00          427 	.data.b	0
+                     428 	.section	.debug_info		;off: 200
+000000c8 00000000*   429 	.data.w	.Ldw_str_begin+558
+000000cc 3f          430 	.data.b	63
+000000cd 01          431 	.data.b	1
+000000ce 10          432 	.data.b	16
+000000cf 04          433 	.data.b	4
+000000d0 01          434 	.data.b	1
+                     435 
+000000d1 33          436 	.data.b	51
+                     437 	.section	.debug_str		;off: 559
+0000022f 5f474643    438 	.data.b	67,70,71,95,67,79,85,78,84,69,82,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
+00000233 4e554f43 
+00000237 5f524554 
+0000023b 435f4449 
+0000023f 3045524f 
+00000243 4745425f 
+00000247 004e49 
+                     439 	.section	.debug_info		;off: 210
 
                                                                       Page 17
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-000000cd 01          433 	.data.b	1
-000000ce 10          434 	.data.b	16
-000000cf 04          435 	.data.b	4
-000000d0 01          436 	.data.b	1
-                     437 
-000000d1 33          438 	.data.b	51
-                     439 	.section	.debug_str		;off: 615
-00000267 5f474643    440 	.data.b	67,70,71,95,67,79,85,78,84,69,82,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
-0000026b 4e554f43 
-0000026f 5f524554 
-00000273 435f4449 
-00000277 3045524f 
-0000027b 4745425f 
-0000027f 004e49 
-                     441 	.section	.debug_info		;off: 210
-000000d2 00000000*   442 	.data.w	.Ldw_str_begin+615
-000000d6 41          443 	.data.b	65
-000000d7 05          444 	.data.b	5
-000000d8 10          445 	.data.b	16
-000000d9 00          446 	.data.b	0
-                     447 
-000000da 33          448 	.data.b	51
-                     449 	.section	.debug_str		;off: 642
-00000282 74737953    450 	.data.b	83,121,115,116,101,109,84,105,109,101,114,95,67,111,114,101,95,48,0
-00000286 69546d65 
-0000028a 5f72656d 
-0000028e 65726f43 
-00000292 00305f 
-                     451 	.section	.debug_info		;off: 219
-000000db 00000000*   452 	.data.w	.Ldw_str_begin+642
-000000df 42          453 	.data.b	66
-000000e0 05          454 	.data.b	5
-000000e1 10          455 	.data.b	16
-000000e2 00          456 	.data.b	0
-                     457 
-000000e3 33          458 	.data.b	51
-                     459 	.section	.debug_str		;off: 661
-00000295 5f474643    460 	.data.b	67,70,71,95,67,79,85,78,84,69,82,95,73,68,95,67,79,82,69,48,95,69,78,68,0
-00000299 4e554f43 
-0000029d 5f524554 
-000002a1 435f4449 
-000002a5 3045524f 
-000002a9 444e455f 
-000002ad 00 
-                     461 	.section	.debug_info		;off: 228
-000000e4 00000000*   462 	.data.w	.Ldw_str_begin+661
-000000e8 43          463 	.data.b	67
-000000e9 05          464 	.data.b	5
-000000ea 10          465 	.data.b	16
-000000eb 01          466 	.data.b	1
-                     467 
-000000ec 33          468 	.data.b	51
-                     469 	.section	.debug_str		;off: 686
-000002ae 41564e49    470 	.data.b	73,78,86,65,76,73,68,95,67,79,85,78,84,69,82,0
-000002b2 5f44494c 
-000002b6 4e554f43 
-000002ba 00524554 
-                     471 	.section	.debug_info		;off: 237
-000000ed 00000000*   472 	.data.w	.Ldw_str_begin+686
-000000f1 45          473 	.data.b	69
-000000f2 05          474 	.data.b	5
+000000d2 00000000*   440 	.data.w	.Ldw_str_begin+559
+000000d6 41          441 	.data.b	65
+000000d7 05          442 	.data.b	5
+000000d8 10          443 	.data.b	16
+000000d9 00          444 	.data.b	0
+                     445 
+000000da 33          446 	.data.b	51
+                     447 	.section	.debug_str		;off: 586
+0000024a 74737953    448 	.data.b	83,121,115,116,101,109,84,105,109,101,114,95,67,111,114,101,95,48,0
+0000024e 69546d65 
+00000252 5f72656d 
+00000256 65726f43 
+0000025a 00305f 
+                     449 	.section	.debug_info		;off: 219
+000000db 00000000*   450 	.data.w	.Ldw_str_begin+586
+000000df 42          451 	.data.b	66
+000000e0 05          452 	.data.b	5
+000000e1 10          453 	.data.b	16
+000000e2 00          454 	.data.b	0
+                     455 
+000000e3 33          456 	.data.b	51
+                     457 	.section	.debug_str		;off: 605
+0000025d 5f474643    458 	.data.b	67,70,71,95,67,79,85,78,84,69,82,95,73,68,95,67,79,82,69,48,95,69,78,68,0
+00000261 4e554f43 
+00000265 5f524554 
+00000269 435f4449 
+0000026d 3045524f 
+00000271 444e455f 
+00000275 00 
+                     459 	.section	.debug_info		;off: 228
+000000e4 00000000*   460 	.data.w	.Ldw_str_begin+605
+000000e8 43          461 	.data.b	67
+000000e9 05          462 	.data.b	5
+000000ea 10          463 	.data.b	16
+000000eb 01          464 	.data.b	1
+                     465 
+000000ec 33          466 	.data.b	51
+                     467 	.section	.debug_str		;off: 630
+00000276 41564e49    468 	.data.b	73,78,86,65,76,73,68,95,67,79,85,78,84,69,82,0
+0000027a 5f44494c 
+0000027e 4e554f43 
+00000282 00524554 
+                     469 	.section	.debug_info		;off: 237
+000000ed 00000000*   470 	.data.w	.Ldw_str_begin+630
+000000f1 45          471 	.data.b	69
+000000f2 05          472 	.data.b	5
+000000f3 10          473 	.data.b	16
+000000f4 03ffff      474 	.data.b	255,255,3
+                     475 
+000000f7 00          476 	.data.b	0
+                     477 
+000000f8 2d          478 	.data.b	45
+                     479 	.section	.debug_str		;off: 646
+00000286 435f734f    480 	.data.b	79,115,95,67,111,117,110,116,101,114,84,121,112,101,0
+0000028a 746e756f 
+0000028e 79547265 
+00000292 006570 
+                     481 	.section	.debug_info		;off: 249
+000000f9 00000000*   482 	.data.w	.Ldw_str_begin+646
+000000fd 46          483 	.data.b	70
+000000fe 03          484 	.data.b	3
 
                                                                       Page 18
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-000000f3 10          475 	.data.b	16
-000000f4 03ffff      476 	.data.b	255,255,3
-                     477 
-000000f7 00          478 	.data.b	0
-                     479 
-000000f8 2d          480 	.data.b	45
-                     481 	.section	.debug_str		;off: 702
-000002be 435f734f    482 	.data.b	79,115,95,67,111,117,110,116,101,114,84,121,112,101,0
-000002c2 746e756f 
-000002c6 79547265 
-000002ca 006570 
-                     483 	.section	.debug_info		;off: 249
-000000f9 00000000*   484 	.data.w	.Ldw_str_begin+702
-000000fd 46          485 	.data.b	70
-000000fe 03          486 	.data.b	3
-000000ff 10          487 	.data.b	16
-00000100 00000000*   488 	.data.w	.Ldw_begin+199
-                     489 
-00000104 34          490 	.data.b	52
-                     491 	.section	.debug_str		;off: 717
-000002cd 00          492 	.data.b	0
-                     493 	.section	.debug_info		;off: 261
-00000105 00000000*   494 	.data.w	.Ldw_str_begin+717
-00000109 3c          495 	.data.b	60
-0000010a 01          496 	.data.b	1
-0000010b 13          497 	.data.b	19
-0000010c 04          498 	.data.b	4
-0000010d 01          499 	.data.b	1
-                     500 
-0000010e 33          501 	.data.b	51
-                     502 	.section	.debug_str		;off: 718
-000002ce 5f474643    503 	.data.b	67,70,71,95,73,83,82,50,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
-000002d2 32525349 
-000002d6 5f44495f 
-000002da 45524f43 
-000002de 45425f30 
-000002e2 004e4947 
-                     504 	.section	.debug_info		;off: 271
-0000010f 00000000*   505 	.data.w	.Ldw_str_begin+718
-00000113 3e          506 	.data.b	62
-00000114 05          507 	.data.b	5
-00000115 13          508 	.data.b	19
-00000116 00          509 	.data.b	0
-                     510 
-00000117 33          511 	.data.b	51
-                     512 	.section	.debug_str		;off: 742
-000002e6 5f474643    513 	.data.b	67,70,71,95,83,89,83,95,84,73,77,69,82,95,67,79,82,69,48,95,73,68,0
-000002ea 5f535953 
-000002ee 454d4954 
-000002f2 4f435f52 
-000002f6 5f304552 
-000002fa 004449 
-                     514 	.section	.debug_info		;off: 280
-00000118 00000000*   515 	.data.w	.Ldw_str_begin+742
-0000011c 3f          516 	.data.b	63
-0000011d 05          517 	.data.b	5
-0000011e 13          518 	.data.b	19
-0000011f 00          519 	.data.b	0
-                     520 
-00000120 33          521 	.data.b	51
-                     522 	.section	.debug_str		;off: 765
+000000ff 10          485 	.data.b	16
+00000100 00000000*   486 	.data.w	.Ldw_begin+199
+                     487 
+00000104 34          488 	.data.b	52
+                     489 	.section	.debug_str		;off: 661
+00000295 00          490 	.data.b	0
+                     491 	.section	.debug_info		;off: 261
+00000105 00000000*   492 	.data.w	.Ldw_str_begin+661
+00000109 3c          493 	.data.b	60
+0000010a 01          494 	.data.b	1
+0000010b 13          495 	.data.b	19
+0000010c 04          496 	.data.b	4
+0000010d 01          497 	.data.b	1
+                     498 
+0000010e 33          499 	.data.b	51
+                     500 	.section	.debug_str		;off: 662
+00000296 5f474643    501 	.data.b	67,70,71,95,73,83,82,50,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
+0000029a 32525349 
+0000029e 5f44495f 
+000002a2 45524f43 
+000002a6 45425f30 
+000002aa 004e4947 
+                     502 	.section	.debug_info		;off: 271
+0000010f 00000000*   503 	.data.w	.Ldw_str_begin+662
+00000113 3e          504 	.data.b	62
+00000114 05          505 	.data.b	5
+00000115 13          506 	.data.b	19
+00000116 00          507 	.data.b	0
+                     508 
+00000117 33          509 	.data.b	51
+                     510 	.section	.debug_str		;off: 686
+000002ae 5f474643    511 	.data.b	67,70,71,95,83,89,83,95,84,73,77,69,82,95,67,79,82,69,48,95,73,68,0
+000002b2 5f535953 
+000002b6 454d4954 
+000002ba 4f435f52 
+000002be 5f304552 
+000002c2 004449 
+                     512 	.section	.debug_info		;off: 280
+00000118 00000000*   513 	.data.w	.Ldw_str_begin+686
+0000011c 3f          514 	.data.b	63
+0000011d 05          515 	.data.b	5
+0000011e 13          516 	.data.b	19
+0000011f 00          517 	.data.b	0
+                     518 
+00000120 33          519 	.data.b	51
+                     520 	.section	.debug_str		;off: 709
+000002c5 5f474643    521 	.data.b	67,70,71,95,73,83,82,95,70,84,85,52,95,73,82,81,110,95,73,68,0
+000002c9 5f525349 
+000002cd 34555446 
+000002d1 5152495f 
+000002d5 44495f6e 
+000002d9 00 
+                     522 	.section	.debug_info		;off: 289
+00000121 00000000*   523 	.data.w	.Ldw_str_begin+709
+00000125 40          524 	.data.b	64
+00000126 05          525 	.data.b	5
+00000127 13          526 	.data.b	19
+00000128 01          527 	.data.b	1
+                     528 
+00000129 33          529 	.data.b	51
+                     530 	.section	.debug_str		;off: 730
 
                                                                       Page 19
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-000002fd 5f474643    523 	.data.b	67,70,71,95,73,83,82,95,70,84,85,52,95,73,82,81,110,95,73,68,0
-00000301 5f525349 
-00000305 34555446 
-00000309 5152495f 
-0000030d 44495f6e 
-00000311 00 
-                     524 	.section	.debug_info		;off: 289
-00000121 00000000*   525 	.data.w	.Ldw_str_begin+765
-00000125 40          526 	.data.b	64
-00000126 05          527 	.data.b	5
-00000127 13          528 	.data.b	19
-00000128 01          529 	.data.b	1
-                     530 
-00000129 33          531 	.data.b	51
-                     532 	.section	.debug_str		;off: 786
-00000312 5f474643    533 	.data.b	67,70,71,95,73,83,82,95,70,84,85,50,95,73,82,81,110,95,73,68,0
-00000316 5f525349 
-0000031a 32555446 
-0000031e 5152495f 
-00000322 44495f6e 
-00000326 00 
-                     534 	.section	.debug_info		;off: 298
-0000012a 00000000*   535 	.data.w	.Ldw_str_begin+786
-0000012e 41          536 	.data.b	65
-0000012f 05          537 	.data.b	5
-00000130 13          538 	.data.b	19
-00000131 02          539 	.data.b	2
-                     540 
-00000132 33          541 	.data.b	51
-                     542 	.section	.debug_str		;off: 807
-00000327 5f474643    543 	.data.b	67,70,71,95,73,83,82,50,95,73,68,95,67,79,82,69,48,95,69,78,68,0
-0000032b 32525349 
-0000032f 5f44495f 
-00000333 45524f43 
-00000337 4e455f30 
-0000033b 0044 
-                     544 	.section	.debug_info		;off: 307
-00000133 00000000*   545 	.data.w	.Ldw_str_begin+807
-00000137 42          546 	.data.b	66
-00000138 05          547 	.data.b	5
-00000139 13          548 	.data.b	19
-0000013a 03          549 	.data.b	3
-                     550 
-0000013b 33          551 	.data.b	51
-                     552 	.section	.debug_str		;off: 829
-0000033d 5f474643    553 	.data.b	67,70,71,95,73,83,82,49,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
-00000341 31525349 
-00000345 5f44495f 
-00000349 45524f43 
-0000034d 45425f30 
-00000351 004e4947 
-                     554 	.section	.debug_info		;off: 316
-0000013c 00000000*   555 	.data.w	.Ldw_str_begin+829
-00000140 44          556 	.data.b	68
-00000141 05          557 	.data.b	5
-00000142 13          558 	.data.b	19
-00000143 03          559 	.data.b	3
-                     560 
-00000144 33          561 	.data.b	51
-                     562 	.section	.debug_str		;off: 853
-00000355 5f474643    563 	.data.b	67,70,71,95,73,83,82,95,65,68,67,48,95,73,82,81,110,95,73,68,0
+000002da 5f474643    531 	.data.b	67,70,71,95,73,83,82,95,70,84,85,50,95,73,82,81,110,95,73,68,0
+000002de 5f525349 
+000002e2 32555446 
+000002e6 5152495f 
+000002ea 44495f6e 
+000002ee 00 
+                     532 	.section	.debug_info		;off: 298
+0000012a 00000000*   533 	.data.w	.Ldw_str_begin+730
+0000012e 41          534 	.data.b	65
+0000012f 05          535 	.data.b	5
+00000130 13          536 	.data.b	19
+00000131 02          537 	.data.b	2
+                     538 
+00000132 33          539 	.data.b	51
+                     540 	.section	.debug_str		;off: 751
+000002ef 5f474643    541 	.data.b	67,70,71,95,73,83,82,50,95,73,68,95,67,79,82,69,48,95,69,78,68,0
+000002f3 32525349 
+000002f7 5f44495f 
+000002fb 45524f43 
+000002ff 4e455f30 
+00000303 0044 
+                     542 	.section	.debug_info		;off: 307
+00000133 00000000*   543 	.data.w	.Ldw_str_begin+751
+00000137 42          544 	.data.b	66
+00000138 05          545 	.data.b	5
+00000139 13          546 	.data.b	19
+0000013a 03          547 	.data.b	3
+                     548 
+0000013b 33          549 	.data.b	51
+                     550 	.section	.debug_str		;off: 773
+00000305 5f474643    551 	.data.b	67,70,71,95,73,83,82,49,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
+00000309 31525349 
+0000030d 5f44495f 
+00000311 45524f43 
+00000315 45425f30 
+00000319 004e4947 
+                     552 	.section	.debug_info		;off: 316
+0000013c 00000000*   553 	.data.w	.Ldw_str_begin+773
+00000140 44          554 	.data.b	68
+00000141 05          555 	.data.b	5
+00000142 13          556 	.data.b	19
+00000143 03          557 	.data.b	3
+                     558 
+00000144 33          559 	.data.b	51
+                     560 	.section	.debug_str		;off: 797
+0000031d 5f474643    561 	.data.b	67,70,71,95,73,83,82,95,65,68,67,48,95,73,82,81,110,95,73,68,0
+00000321 5f525349 
+00000325 30434441 
+00000329 5152495f 
+0000032d 44495f6e 
+00000331 00 
+                     562 	.section	.debug_info		;off: 325
+00000145 00000000*   563 	.data.w	.Ldw_str_begin+797
+00000149 45          564 	.data.b	69
+0000014a 05          565 	.data.b	5
+0000014b 13          566 	.data.b	19
+0000014c 03          567 	.data.b	3
+                     568 
+0000014d 33          569 	.data.b	51
+                     570 	.section	.debug_str		;off: 818
+00000332 5f474643    571 	.data.b	67,70,71,95,73,83,82,49,95,73,68,95,67,79,82,69,48,95,69,78,68,0
 
                                                                       Page 20
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-00000359 5f525349 
-0000035d 30434441 
-00000361 5152495f 
-00000365 44495f6e 
-00000369 00 
-                     564 	.section	.debug_info		;off: 325
-00000145 00000000*   565 	.data.w	.Ldw_str_begin+853
-00000149 45          566 	.data.b	69
-0000014a 05          567 	.data.b	5
-0000014b 13          568 	.data.b	19
-0000014c 03          569 	.data.b	3
-                     570 
-0000014d 33          571 	.data.b	51
-                     572 	.section	.debug_str		;off: 874
-0000036a 5f474643    573 	.data.b	67,70,71,95,73,83,82,49,95,73,68,95,67,79,82,69,48,95,69,78,68,0
-0000036e 31525349 
-00000372 5f44495f 
-00000376 45524f43 
-0000037a 4e455f30 
-0000037e 0044 
-                     574 	.section	.debug_info		;off: 334
-0000014e 00000000*   575 	.data.w	.Ldw_str_begin+874
-00000152 46          576 	.data.b	70
-00000153 05          577 	.data.b	5
-00000154 13          578 	.data.b	19
-00000155 04          579 	.data.b	4
-                     580 
-00000156 33          581 	.data.b	51
-                     582 	.section	.debug_str		;off: 896
-00000380 41564e49    583 	.data.b	73,78,86,65,76,73,68,95,73,83,82,0
-00000384 5f44494c 
-00000388 00525349 
-                     584 	.section	.debug_info		;off: 343
-00000157 00000000*   585 	.data.w	.Ldw_str_begin+896
-0000015b 48          586 	.data.b	72
-0000015c 05          587 	.data.b	5
-0000015d 13          588 	.data.b	19
-0000015e 03ffff      589 	.data.b	255,255,3
+00000336 31525349 
+0000033a 5f44495f 
+0000033e 45524f43 
+00000342 4e455f30 
+00000346 0044 
+                     572 	.section	.debug_info		;off: 334
+0000014e 00000000*   573 	.data.w	.Ldw_str_begin+818
+00000152 46          574 	.data.b	70
+00000153 05          575 	.data.b	5
+00000154 13          576 	.data.b	19
+00000155 04          577 	.data.b	4
+                     578 
+00000156 33          579 	.data.b	51
+                     580 	.section	.debug_str		;off: 840
+00000348 41564e49    581 	.data.b	73,78,86,65,76,73,68,95,73,83,82,0
+0000034c 5f44494c 
+00000350 00525349 
+                     582 	.section	.debug_info		;off: 343
+00000157 00000000*   583 	.data.w	.Ldw_str_begin+840
+0000015b 48          584 	.data.b	72
+0000015c 05          585 	.data.b	5
+0000015d 13          586 	.data.b	19
+0000015e 03ffff      587 	.data.b	255,255,3
+                     588 
+00000161 00          589 	.data.b	0
                      590 
-00000161 00          591 	.data.b	0
-                     592 
-00000162 2d          593 	.data.b	45
-                     594 	.section	.debug_str		;off: 908
-0000038c 495f734f    595 	.data.b	79,115,95,73,115,114,84,121,112,101,0
-00000390 79547273 
-00000394 006570 
-                     596 	.section	.debug_info		;off: 355
-00000163 00000000*   597 	.data.w	.Ldw_str_begin+908
-00000167 49          598 	.data.b	73
-00000168 03          599 	.data.b	3
-00000169 13          600 	.data.b	19
-0000016a 00000000*   601 	.data.w	.Ldw_begin+260
-                     602 
-0000016e 34          603 	.data.b	52
-                     604 	.section	.debug_str		;off: 919
-00000397 00          605 	.data.b	0
-                     606 	.section	.debug_info		;off: 367
-0000016f 00000000*   607 	.data.w	.Ldw_str_begin+919
-00000173 39          608 	.data.b	57
-00000174 01          609 	.data.b	1
-00000175 17          610 	.data.b	23
+00000162 2d          591 	.data.b	45
+                     592 	.section	.debug_str		;off: 852
+00000354 495f734f    593 	.data.b	79,115,95,73,115,114,84,121,112,101,0
+00000358 79547273 
+0000035c 006570 
+                     594 	.section	.debug_info		;off: 355
+00000163 00000000*   595 	.data.w	.Ldw_str_begin+852
+00000167 49          596 	.data.b	73
+00000168 03          597 	.data.b	3
+00000169 13          598 	.data.b	19
+0000016a 00000000*   599 	.data.w	.Ldw_begin+260
+                     600 
+0000016e 34          601 	.data.b	52
+                     602 	.section	.debug_str		;off: 863
+0000035f 00          603 	.data.b	0
+                     604 	.section	.debug_info		;off: 367
+0000016f 00000000*   605 	.data.w	.Ldw_str_begin+863
+00000173 39          606 	.data.b	57
+00000174 01          607 	.data.b	1
+00000175 17          608 	.data.b	23
+00000176 04          609 	.data.b	4
+00000177 01          610 	.data.b	1
+                     611 
+00000178 33          612 	.data.b	51
+                     613 	.section	.debug_str		;off: 864
+00000360 5f474643    614 	.data.b	67,70,71,95,83,84,68,95,82,69,83,79,85,82,67,69,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
+00000364 5f445453 
+00000368 4f534552 
+0000036c 45435255 
+00000370 5f44495f 
+00000374 45524f43 
+00000378 45425f30 
+0000037c 004e4947 
+                     615 	.section	.debug_info		;off: 377
+00000179 00000000*   616 	.data.w	.Ldw_str_begin+864
 
                                                                       Page 21
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-00000176 04          611 	.data.b	4
-00000177 01          612 	.data.b	1
-                     613 
-00000178 33          614 	.data.b	51
-                     615 	.section	.debug_str		;off: 920
-00000398 5f474643    616 	.data.b	67,70,71,95,83,84,68,95,82,69,83,79,85,82,67,69,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
-0000039c 5f445453 
-000003a0 4f534552 
-000003a4 45435255 
-000003a8 5f44495f 
-000003ac 45524f43 
-000003b0 45425f30 
-000003b4 004e4947 
-                     617 	.section	.debug_info		;off: 377
-00000179 00000000*   618 	.data.w	.Ldw_str_begin+920
-0000017d 3a          619 	.data.b	58
-0000017e 05          620 	.data.b	5
-0000017f 17          621 	.data.b	23
-00000180 00          622 	.data.b	0
-                     623 
-00000181 33          624 	.data.b	51
-                     625 	.section	.debug_str		;off: 952
-000003b8 5f534552    626 	.data.b	82,69,83,95,83,67,72,69,68,85,76,69,82,95,67,79,82,69,48,0
-000003bc 45484353 
-000003c0 454c5544 
-000003c4 4f435f52 
-000003c8 00304552 
-                     627 	.section	.debug_info		;off: 386
-00000182 00000000*   628 	.data.w	.Ldw_str_begin+952
-00000186 3b          629 	.data.b	59
-00000187 05          630 	.data.b	5
-00000188 17          631 	.data.b	23
-00000189 00          632 	.data.b	0
-                     633 
-0000018a 33          634 	.data.b	51
-                     635 	.section	.debug_str		;off: 972
-000003cc 5f474643    636 	.data.b	67,70,71,95,83,84,68,95,82,69,83,79,85,82,67,69,95,73,68,95,67,79,82,69,48,95,69,78,68,0
-000003d0 5f445453 
-000003d4 4f534552 
-000003d8 45435255 
-000003dc 5f44495f 
-000003e0 45524f43 
-000003e4 4e455f30 
-000003e8 0044 
-                     637 	.section	.debug_info		;off: 395
-0000018b 00000000*   638 	.data.w	.Ldw_str_begin+972
-0000018f 3c          639 	.data.b	60
-00000190 05          640 	.data.b	5
-00000191 17          641 	.data.b	23
-00000192 01          642 	.data.b	1
-                     643 
-00000193 33          644 	.data.b	51
-                     645 	.section	.debug_str		;off: 1002
-000003ea 41564e49    646 	.data.b	73,78,86,65,76,73,68,95,82,69,83,79,85,82,67,69,0
-000003ee 5f44494c 
-000003f2 4f534552 
-000003f6 45435255 
-000003fa 00 
-                     647 	.section	.debug_info		;off: 404
-00000194 00000000*   648 	.data.w	.Ldw_str_begin+1002
-00000198 3d          649 	.data.b	61
+0000017d 3a          617 	.data.b	58
+0000017e 05          618 	.data.b	5
+0000017f 17          619 	.data.b	23
+00000180 00          620 	.data.b	0
+                     621 
+00000181 33          622 	.data.b	51
+                     623 	.section	.debug_str		;off: 896
+00000380 5f534552    624 	.data.b	82,69,83,95,83,67,72,69,68,85,76,69,82,95,67,79,82,69,48,0
+00000384 45484353 
+00000388 454c5544 
+0000038c 4f435f52 
+00000390 00304552 
+                     625 	.section	.debug_info		;off: 386
+00000182 00000000*   626 	.data.w	.Ldw_str_begin+896
+00000186 3b          627 	.data.b	59
+00000187 05          628 	.data.b	5
+00000188 17          629 	.data.b	23
+00000189 00          630 	.data.b	0
+                     631 
+0000018a 33          632 	.data.b	51
+                     633 	.section	.debug_str		;off: 916
+00000394 5f474643    634 	.data.b	67,70,71,95,83,84,68,95,82,69,83,79,85,82,67,69,95,73,68,95,67,79,82,69,48,95,69,78,68,0
+00000398 5f445453 
+0000039c 4f534552 
+000003a0 45435255 
+000003a4 5f44495f 
+000003a8 45524f43 
+000003ac 4e455f30 
+000003b0 0044 
+                     635 	.section	.debug_info		;off: 395
+0000018b 00000000*   636 	.data.w	.Ldw_str_begin+916
+0000018f 3c          637 	.data.b	60
+00000190 05          638 	.data.b	5
+00000191 17          639 	.data.b	23
+00000192 01          640 	.data.b	1
+                     641 
+00000193 33          642 	.data.b	51
+                     643 	.section	.debug_str		;off: 946
+000003b2 41564e49    644 	.data.b	73,78,86,65,76,73,68,95,82,69,83,79,85,82,67,69,0
+000003b6 5f44494c 
+000003ba 4f534552 
+000003be 45435255 
+000003c2 00 
+                     645 	.section	.debug_info		;off: 404
+00000194 00000000*   646 	.data.w	.Ldw_str_begin+946
+00000198 3d          647 	.data.b	61
+00000199 05          648 	.data.b	5
+0000019a 17          649 	.data.b	23
+0000019b 03ffff      650 	.data.b	255,255,3
+                     651 
+0000019e 00          652 	.data.b	0
+                     653 
+0000019f 2d          654 	.data.b	45
+                     655 	.section	.debug_str		;off: 963
+000003c3 525f734f    656 	.data.b	79,115,95,82,101,115,111,117,114,99,101,84,121,112,101,0
+000003c7 756f7365 
+000003cb 54656372 
+000003cf 00657079 
+                     657 	.section	.debug_info		;off: 416
+000001a0 00000000*   658 	.data.w	.Ldw_str_begin+963
+000001a4 3e          659 	.data.b	62
 
                                                                       Page 22
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-00000199 05          650 	.data.b	5
-0000019a 17          651 	.data.b	23
-0000019b 03ffff      652 	.data.b	255,255,3
-                     653 
-0000019e 00          654 	.data.b	0
-                     655 
-0000019f 2d          656 	.data.b	45
-                     657 	.section	.debug_str		;off: 1019
-000003fb 525f734f    658 	.data.b	79,115,95,82,101,115,111,117,114,99,101,84,121,112,101,0
-000003ff 756f7365 
-00000403 54656372 
-00000407 00657079 
-                     659 	.section	.debug_info		;off: 416
-000001a0 00000000*   660 	.data.w	.Ldw_str_begin+1019
-000001a4 3e          661 	.data.b	62
-000001a5 02          662 	.data.b	2
-000001a6 17          663 	.data.b	23
-000001a7 00000000*   664 	.data.w	.Ldw_begin+366
-                     665 
-000001ab 34          666 	.data.b	52
-                     667 	.section	.debug_str		;off: 1035
-0000040b 00          668 	.data.b	0
-                     669 	.section	.debug_info		;off: 428
-000001ac 00000000*   670 	.data.w	.Ldw_str_begin+1035
-000001b0 32          671 	.data.b	50
-000001b1 01          672 	.data.b	1
-000001b2 1a          673 	.data.b	26
-000001b3 04          674 	.data.b	4
-000001b4 01          675 	.data.b	1
-                     676 
-000001b5 33          677 	.data.b	51
-                     678 	.section	.debug_str		;off: 1036
-0000040c 5f474643    679 	.data.b	67,70,71,95,69,88,84,69,78,68,95,84,65,83,75,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
-00000410 45545845 
-00000414 545f444e 
-00000418 5f4b5341 
-0000041c 435f4449 
-00000420 3045524f 
-00000424 4745425f 
-00000428 004e49 
-                     680 	.section	.debug_info		;off: 438
-000001b6 00000000*   681 	.data.w	.Ldw_str_begin+1036
-000001ba 34          682 	.data.b	52
-000001bb 05          683 	.data.b	5
-000001bc 1a          684 	.data.b	26
-000001bd 00          685 	.data.b	0
-                     686 
-000001be 33          687 	.data.b	51
-                     688 	.section	.debug_str		;off: 1067
-0000042b 6154734f    689 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,49,53,95,78,118,77,95,67,111,114,101,48,0
-0000042f 545f6b73 
-00000433 74737572 
-00000437 535f6465 
-0000043b 315f4357 
-0000043f 764e5f35 
-00000443 6f435f4d 
-00000447 00306572 
-                     690 	.section	.debug_info		;off: 447
-000001bf 00000000*   691 	.data.w	.Ldw_str_begin+1067
-000001c3 35          692 	.data.b	53
-000001c4 05          693 	.data.b	5
+000001a5 02          660 	.data.b	2
+000001a6 17          661 	.data.b	23
+000001a7 00000000*   662 	.data.w	.Ldw_begin+366
+                     663 
+000001ab 34          664 	.data.b	52
+                     665 	.section	.debug_str		;off: 979
+000003d3 00          666 	.data.b	0
+                     667 	.section	.debug_info		;off: 428
+000001ac 00000000*   668 	.data.w	.Ldw_str_begin+979
+000001b0 32          669 	.data.b	50
+000001b1 01          670 	.data.b	1
+000001b2 1a          671 	.data.b	26
+000001b3 04          672 	.data.b	4
+000001b4 01          673 	.data.b	1
+                     674 
+000001b5 33          675 	.data.b	51
+                     676 	.section	.debug_str		;off: 980
+000003d4 5f474643    677 	.data.b	67,70,71,95,69,88,84,69,78,68,95,84,65,83,75,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
+000003d8 45545845 
+000003dc 545f444e 
+000003e0 5f4b5341 
+000003e4 435f4449 
+000003e8 3045524f 
+000003ec 4745425f 
+000003f0 004e49 
+                     678 	.section	.debug_info		;off: 438
+000001b6 00000000*   679 	.data.w	.Ldw_str_begin+980
+000001ba 34          680 	.data.b	52
+000001bb 05          681 	.data.b	5
+000001bc 1a          682 	.data.b	26
+000001bd 00          683 	.data.b	0
+                     684 
+000001be 33          685 	.data.b	51
+                     686 	.section	.debug_str		;off: 1011
+000003f3 6154734f    687 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,49,53,95,78,118,77,95,67,111,114,101,48,0
+000003f7 545f6b73 
+000003fb 74737572 
+000003ff 535f6465 
+00000403 315f4357 
+00000407 764e5f35 
+0000040b 6f435f4d 
+0000040f 00306572 
+                     688 	.section	.debug_info		;off: 447
+000001bf 00000000*   689 	.data.w	.Ldw_str_begin+1011
+000001c3 35          690 	.data.b	53
+000001c4 05          691 	.data.b	5
+000001c5 1a          692 	.data.b	26
+000001c6 00          693 	.data.b	0
+                     694 
+000001c7 33          695 	.data.b	51
+                     696 	.section	.debug_str		;off: 1043
+00000413 666f5369    697 	.data.b	105,83,111,102,116,95,65,117,116,111,95,79,115,84,97,115,107,95,77,111,100,101,77,97,110,97,103,101,114,95,68,69,70,65,85,76,84,0
+00000417 75415f74 
+0000041b 4f5f6f74 
+0000041f 73615473 
+00000423 6f4d5f6b 
+00000427 614d6564 
+0000042b 6567616e 
+0000042f 45445f72 
+00000433 4c554146 
+00000437 0054 
 
                                                                       Page 23
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-000001c5 1a          694 	.data.b	26
-000001c6 00          695 	.data.b	0
-                     696 
-000001c7 33          697 	.data.b	51
-                     698 	.section	.debug_str		;off: 1099
-0000044b 666f5369    699 	.data.b	105,83,111,102,116,95,65,117,116,111,95,79,115,84,97,115,107,95,77,111,100,101,77,97,110,97,103,101,114,95,68,69,70,65,85,76,84,0
-0000044f 75415f74 
-00000453 4f5f6f74 
-00000457 73615473 
-0000045b 6f4d5f6b 
-0000045f 614d6564 
-00000463 6567616e 
-00000467 45445f72 
-0000046b 4c554146 
-0000046f 0054 
-                     700 	.section	.debug_info		;off: 456
-000001c8 00000000*   701 	.data.w	.Ldw_str_begin+1099
-000001cc 36          702 	.data.b	54
-000001cd 05          703 	.data.b	5
-000001ce 1a          704 	.data.b	26
-000001cf 01          705 	.data.b	1
-                     706 
-000001d0 33          707 	.data.b	51
-                     708 	.section	.debug_str		;off: 1137
-00000471 5f474643    709 	.data.b	67,70,71,95,69,88,84,69,78,68,95,84,65,83,75,95,73,68,95,67,79,82,69,48,95,69,78,68,0
-00000475 45545845 
-00000479 545f444e 
-0000047d 5f4b5341 
-00000481 435f4449 
-00000485 3045524f 
-00000489 444e455f 
-0000048d 00 
-                     710 	.section	.debug_info		;off: 465
-000001d1 00000000*   711 	.data.w	.Ldw_str_begin+1137
-000001d5 37          712 	.data.b	55
-000001d6 05          713 	.data.b	5
-000001d7 1a          714 	.data.b	26
-000001d8 02          715 	.data.b	2
-                     716 
-000001d9 33          717 	.data.b	51
-                     718 	.section	.debug_str		;off: 1166
-0000048e 5f474643    719 	.data.b	67,70,71,95,66,65,83,73,67,95,84,65,83,75,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
-00000492 49534142 
-00000496 41545f43 
-0000049a 495f4b53 
-0000049e 4f435f44 
-000004a2 5f304552 
-000004a6 49474542 
-000004aa 004e 
-                     720 	.section	.debug_info		;off: 474
-000001da 00000000*   721 	.data.w	.Ldw_str_begin+1166
-000001de 39          722 	.data.b	57
-000001df 05          723 	.data.b	5
-000001e0 1a          724 	.data.b	26
-000001e1 02          725 	.data.b	2
-                     726 
-000001e2 33          727 	.data.b	51
-                     728 	.section	.debug_str		;off: 1196
-000004ac 666f5369    729 	.data.b	105,83,111,102,116,95,65,117,116,111,95,79,115,84,97,115,107,95,73,110,105,116,0
-000004b0 75415f74 
-000004b4 4f5f6f74 
+                     698 	.section	.debug_info		;off: 456
+000001c8 00000000*   699 	.data.w	.Ldw_str_begin+1043
+000001cc 36          700 	.data.b	54
+000001cd 05          701 	.data.b	5
+000001ce 1a          702 	.data.b	26
+000001cf 01          703 	.data.b	1
+                     704 
+000001d0 33          705 	.data.b	51
+                     706 	.section	.debug_str		;off: 1081
+00000439 5f474643    707 	.data.b	67,70,71,95,69,88,84,69,78,68,95,84,65,83,75,95,73,68,95,67,79,82,69,48,95,69,78,68,0
+0000043d 45545845 
+00000441 545f444e 
+00000445 5f4b5341 
+00000449 435f4449 
+0000044d 3045524f 
+00000451 444e455f 
+00000455 00 
+                     708 	.section	.debug_info		;off: 465
+000001d1 00000000*   709 	.data.w	.Ldw_str_begin+1081
+000001d5 37          710 	.data.b	55
+000001d6 05          711 	.data.b	5
+000001d7 1a          712 	.data.b	26
+000001d8 02          713 	.data.b	2
+                     714 
+000001d9 33          715 	.data.b	51
+                     716 	.section	.debug_str		;off: 1110
+00000456 5f474643    717 	.data.b	67,70,71,95,66,65,83,73,67,95,84,65,83,75,95,73,68,95,67,79,82,69,48,95,66,69,71,73,78,0
+0000045a 49534142 
+0000045e 41545f43 
+00000462 495f4b53 
+00000466 4f435f44 
+0000046a 5f304552 
+0000046e 49474542 
+00000472 004e 
+                     718 	.section	.debug_info		;off: 474
+000001da 00000000*   719 	.data.w	.Ldw_str_begin+1110
+000001de 39          720 	.data.b	57
+000001df 05          721 	.data.b	5
+000001e0 1a          722 	.data.b	26
+000001e1 02          723 	.data.b	2
+                     724 
+000001e2 33          725 	.data.b	51
+                     726 	.section	.debug_str		;off: 1140
+00000474 666f5369    727 	.data.b	105,83,111,102,116,95,65,117,116,111,95,79,115,84,97,115,107,95,73,110,105,116,0
+00000478 75415f74 
+0000047c 4f5f6f74 
+00000480 73615473 
+00000484 6e495f6b 
+00000488 007469 
+                     728 	.section	.debug_info		;off: 483
+000001e3 00000000*   729 	.data.w	.Ldw_str_begin+1140
+000001e7 3a          730 	.data.b	58
+000001e8 05          731 	.data.b	5
+000001e9 1a          732 	.data.b	26
+000001ea 02          733 	.data.b	2
+                     734 
+000001eb 33          735 	.data.b	51
+                     736 	.section	.debug_str		;off: 1163
+0000048b 6154734f    737 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,66,83,87,95,49,55,57,95,49,109,115,95,67,111,114,101,48,0
+0000048f 545f6b73 
+00000493 74737572 
 
                                                                       Page 24
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-000004b8 73615473 
-000004bc 6e495f6b 
-000004c0 007469 
-                     730 	.section	.debug_info		;off: 483
-000001e3 00000000*   731 	.data.w	.Ldw_str_begin+1196
-000001e7 3a          732 	.data.b	58
-000001e8 05          733 	.data.b	5
-000001e9 1a          734 	.data.b	26
-000001ea 02          735 	.data.b	2
-                     736 
-000001eb 33          737 	.data.b	51
-                     738 	.section	.debug_str		;off: 1219
-000004c3 6154734f    739 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,66,83,87,95,49,55,57,95,49,109,115,95,67,111,114,101,48,0
-000004c7 545f6b73 
-000004cb 74737572 
-000004cf 425f6465 
-000004d3 315f5753 
-000004d7 315f3937 
-000004db 435f736d 
-000004df 3065726f 
-000004e3 00 
-                     740 	.section	.debug_info		;off: 492
-000001ec 00000000*   741 	.data.w	.Ldw_str_begin+1219
-000001f0 3b          742 	.data.b	59
-000001f1 05          743 	.data.b	5
-000001f2 1a          744 	.data.b	26
-000001f3 03          745 	.data.b	3
-                     746 
-000001f4 33          747 	.data.b	51
-                     748 	.section	.debug_str		;off: 1252
-000004e4 6154734f    749 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,66,83,87,95,49,53,57,95,50,109,115,95,67,111,114,101,48,0
-000004e8 545f6b73 
-000004ec 74737572 
-000004f0 425f6465 
-000004f4 315f5753 
-000004f8 325f3935 
-000004fc 435f736d 
-00000500 3065726f 
-00000504 00 
-                     750 	.section	.debug_info		;off: 501
-000001f5 00000000*   751 	.data.w	.Ldw_str_begin+1252
-000001f9 3c          752 	.data.b	60
-000001fa 05          753 	.data.b	5
-000001fb 1a          754 	.data.b	26
-000001fc 04          755 	.data.b	4
-                     756 
-000001fd 33          757 	.data.b	51
-                     758 	.section	.debug_str		;off: 1285
-00000505 6154734f    759 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,66,83,87,95,49,51,57,95,53,109,115,95,67,111,114,101,48,0
-00000509 545f6b73 
-0000050d 74737572 
-00000511 425f6465 
-00000515 315f5753 
-00000519 355f3933 
-0000051d 435f736d 
-00000521 3065726f 
-00000525 00 
-                     760 	.section	.debug_info		;off: 510
-000001fe 00000000*   761 	.data.w	.Ldw_str_begin+1285
-00000202 3d          762 	.data.b	61
-00000203 05          763 	.data.b	5
+00000497 425f6465 
+0000049b 315f5753 
+0000049f 315f3937 
+000004a3 435f736d 
+000004a7 3065726f 
+000004ab 00 
+                     738 	.section	.debug_info		;off: 492
+000001ec 00000000*   739 	.data.w	.Ldw_str_begin+1163
+000001f0 3b          740 	.data.b	59
+000001f1 05          741 	.data.b	5
+000001f2 1a          742 	.data.b	26
+000001f3 03          743 	.data.b	3
+                     744 
+000001f4 33          745 	.data.b	51
+                     746 	.section	.debug_str		;off: 1196
+000004ac 6154734f    747 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,66,83,87,95,49,53,57,95,50,109,115,95,67,111,114,101,48,0
+000004b0 545f6b73 
+000004b4 74737572 
+000004b8 425f6465 
+000004bc 315f5753 
+000004c0 325f3935 
+000004c4 435f736d 
+000004c8 3065726f 
+000004cc 00 
+                     748 	.section	.debug_info		;off: 501
+000001f5 00000000*   749 	.data.w	.Ldw_str_begin+1196
+000001f9 3c          750 	.data.b	60
+000001fa 05          751 	.data.b	5
+000001fb 1a          752 	.data.b	26
+000001fc 04          753 	.data.b	4
+                     754 
+000001fd 33          755 	.data.b	51
+                     756 	.section	.debug_str		;off: 1229
+000004cd 6154734f    757 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,66,83,87,95,49,51,57,95,53,109,115,95,67,111,114,101,48,0
+000004d1 545f6b73 
+000004d5 74737572 
+000004d9 425f6465 
+000004dd 315f5753 
+000004e1 355f3933 
+000004e5 435f736d 
+000004e9 3065726f 
+000004ed 00 
+                     758 	.section	.debug_info		;off: 510
+000001fe 00000000*   759 	.data.w	.Ldw_str_begin+1229
+00000202 3d          760 	.data.b	61
+00000203 05          761 	.data.b	5
+00000204 1a          762 	.data.b	26
+00000205 05          763 	.data.b	5
+                     764 
+00000206 33          765 	.data.b	51
+                     766 	.section	.debug_str		;off: 1262
+000004ee 6154734f    767 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,66,83,87,95,49,49,57,95,49,48,109,115,95,67,111,114,101,48,0
+000004f2 545f6b73 
+000004f6 74737572 
+000004fa 425f6465 
+000004fe 315f5753 
+00000502 315f3931 
+00000506 5f736d30 
+0000050a 65726f43 
+0000050e 0030 
+                     768 	.section	.debug_info		;off: 519
 
                                                                       Page 25
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-00000204 1a          764 	.data.b	26
-00000205 05          765 	.data.b	5
-                     766 
-00000206 33          767 	.data.b	51
-                     768 	.section	.debug_str		;off: 1318
-00000526 6154734f    769 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,66,83,87,95,49,49,57,95,49,48,109,115,95,67,111,114,101,48,0
-0000052a 545f6b73 
-0000052e 74737572 
-00000532 425f6465 
-00000536 315f5753 
-0000053a 315f3931 
-0000053e 5f736d30 
-00000542 65726f43 
-00000546 0030 
-                     770 	.section	.debug_info		;off: 519
-00000207 00000000*   771 	.data.w	.Ldw_str_begin+1318
-0000020b 3e          772 	.data.b	62
-0000020c 05          773 	.data.b	5
-0000020d 1a          774 	.data.b	26
-0000020e 06          775 	.data.b	6
-                     776 
-0000020f 33          777 	.data.b	51
-                     778 	.section	.debug_str		;off: 1352
-00000548 6154734f    779 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,49,55,53,95,49,109,115,95,67,111,114,101,48,0
-0000054c 545f6b73 
-00000550 74737572 
-00000554 535f6465 
-00000558 315f4357 
-0000055c 315f3537 
-00000560 435f736d 
-00000564 3065726f 
-00000568 00 
-                     780 	.section	.debug_info		;off: 528
-00000210 00000000*   781 	.data.w	.Ldw_str_begin+1352
-00000214 3f          782 	.data.b	63
-00000215 05          783 	.data.b	5
-00000216 1a          784 	.data.b	26
-00000217 07          785 	.data.b	7
-                     786 
-00000218 33          787 	.data.b	51
-                     788 	.section	.debug_str		;off: 1385
-00000569 6154734f    789 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,49,53,53,95,50,109,115,95,67,111,114,101,48,0
-0000056d 545f6b73 
-00000571 74737572 
-00000575 535f6465 
-00000579 315f4357 
-0000057d 325f3535 
-00000581 435f736d 
-00000585 3065726f 
-00000589 00 
-                     790 	.section	.debug_info		;off: 537
-00000219 00000000*   791 	.data.w	.Ldw_str_begin+1385
-0000021d 40          792 	.data.b	64
-0000021e 05          793 	.data.b	5
-0000021f 1a          794 	.data.b	26
-00000220 08          795 	.data.b	8
-                     796 
-00000221 33          797 	.data.b	51
-                     798 	.section	.debug_str		;off: 1418
-0000058a 6154734f    799 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,49,51,53,95,53,109,115,95,67,111,114,101,48,0
-0000058e 545f6b73 
+00000207 00000000*   769 	.data.w	.Ldw_str_begin+1262
+0000020b 3e          770 	.data.b	62
+0000020c 05          771 	.data.b	5
+0000020d 1a          772 	.data.b	26
+0000020e 06          773 	.data.b	6
+                     774 
+0000020f 33          775 	.data.b	51
+                     776 	.section	.debug_str		;off: 1296
+00000510 6154734f    777 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,49,55,53,95,49,109,115,95,67,111,114,101,48,0
+00000514 545f6b73 
+00000518 74737572 
+0000051c 535f6465 
+00000520 315f4357 
+00000524 315f3537 
+00000528 435f736d 
+0000052c 3065726f 
+00000530 00 
+                     778 	.section	.debug_info		;off: 528
+00000210 00000000*   779 	.data.w	.Ldw_str_begin+1296
+00000214 3f          780 	.data.b	63
+00000215 05          781 	.data.b	5
+00000216 1a          782 	.data.b	26
+00000217 07          783 	.data.b	7
+                     784 
+00000218 33          785 	.data.b	51
+                     786 	.section	.debug_str		;off: 1329
+00000531 6154734f    787 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,49,53,53,95,50,109,115,95,67,111,114,101,48,0
+00000535 545f6b73 
+00000539 74737572 
+0000053d 535f6465 
+00000541 315f4357 
+00000545 325f3535 
+00000549 435f736d 
+0000054d 3065726f 
+00000551 00 
+                     788 	.section	.debug_info		;off: 537
+00000219 00000000*   789 	.data.w	.Ldw_str_begin+1329
+0000021d 40          790 	.data.b	64
+0000021e 05          791 	.data.b	5
+0000021f 1a          792 	.data.b	26
+00000220 08          793 	.data.b	8
+                     794 
+00000221 33          795 	.data.b	51
+                     796 	.section	.debug_str		;off: 1362
+00000552 6154734f    797 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,49,51,53,95,53,109,115,95,67,111,114,101,48,0
+00000556 545f6b73 
+0000055a 74737572 
+0000055e 535f6465 
+00000562 315f4357 
+00000566 355f3533 
+0000056a 435f736d 
+0000056e 3065726f 
+00000572 00 
+                     798 	.section	.debug_info		;off: 546
+00000222 00000000*   799 	.data.w	.Ldw_str_begin+1362
+00000226 41          800 	.data.b	65
+00000227 05          801 	.data.b	5
+00000228 1a          802 	.data.b	26
+00000229 09          803 	.data.b	9
+                     804 
+0000022a 33          805 	.data.b	51
 
                                                                       Page 26
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-00000592 74737572 
-00000596 535f6465 
-0000059a 315f4357 
-0000059e 355f3533 
-000005a2 435f736d 
-000005a6 3065726f 
-000005aa 00 
-                     800 	.section	.debug_info		;off: 546
-00000222 00000000*   801 	.data.w	.Ldw_str_begin+1418
-00000226 41          802 	.data.b	65
-00000227 05          803 	.data.b	5
-00000228 1a          804 	.data.b	26
-00000229 09          805 	.data.b	9
-                     806 
-0000022a 33          807 	.data.b	51
-                     808 	.section	.debug_str		;off: 1451
-000005ab 6154734f    809 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,49,49,53,95,49,48,109,115,95,67,111,114,101,48,0
-000005af 545f6b73 
-000005b3 74737572 
-000005b7 535f6465 
-000005bb 315f4357 
-000005bf 315f3531 
-000005c3 5f736d30 
-000005c7 65726f43 
-000005cb 0030 
-                     810 	.section	.debug_info		;off: 555
-0000022b 00000000*   811 	.data.w	.Ldw_str_begin+1451
-0000022f 42          812 	.data.b	66
-00000230 05          813 	.data.b	5
-00000231 1a          814 	.data.b	26
-00000232 0a          815 	.data.b	10
-                     816 
-00000233 33          817 	.data.b	51
-                     818 	.section	.debug_str		;off: 1485
-000005cd 6154734f    819 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,57,53,95,50,48,109,115,95,67,111,114,101,48,0
-000005d1 545f6b73 
-000005d5 74737572 
-000005d9 535f6465 
-000005dd 395f4357 
-000005e1 30325f35 
-000005e5 435f736d 
-000005e9 3065726f 
-000005ed 00 
-                     820 	.section	.debug_info		;off: 564
-00000234 00000000*   821 	.data.w	.Ldw_str_begin+1485
-00000238 43          822 	.data.b	67
-00000239 05          823 	.data.b	5
-0000023a 1a          824 	.data.b	26
-0000023b 0b          825 	.data.b	11
-                     826 
-0000023c 33          827 	.data.b	51
-                     828 	.section	.debug_str		;off: 1518
-000005ee 6154734f    829 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,55,53,95,53,48,109,115,95,67,111,114,101,48,0
-000005f2 545f6b73 
-000005f6 74737572 
-000005fa 535f6465 
-000005fe 375f4357 
-00000602 30355f35 
-00000606 435f736d 
-0000060a 3065726f 
-0000060e 00 
+                     806 	.section	.debug_str		;off: 1395
+00000573 6154734f    807 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,49,49,53,95,49,48,109,115,95,67,111,114,101,48,0
+00000577 545f6b73 
+0000057b 74737572 
+0000057f 535f6465 
+00000583 315f4357 
+00000587 315f3531 
+0000058b 5f736d30 
+0000058f 65726f43 
+00000593 0030 
+                     808 	.section	.debug_info		;off: 555
+0000022b 00000000*   809 	.data.w	.Ldw_str_begin+1395
+0000022f 42          810 	.data.b	66
+00000230 05          811 	.data.b	5
+00000231 1a          812 	.data.b	26
+00000232 0a          813 	.data.b	10
+                     814 
+00000233 33          815 	.data.b	51
+                     816 	.section	.debug_str		;off: 1429
+00000595 6154734f    817 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,57,53,95,50,48,109,115,95,67,111,114,101,48,0
+00000599 545f6b73 
+0000059d 74737572 
+000005a1 535f6465 
+000005a5 395f4357 
+000005a9 30325f35 
+000005ad 435f736d 
+000005b1 3065726f 
+000005b5 00 
+                     818 	.section	.debug_info		;off: 564
+00000234 00000000*   819 	.data.w	.Ldw_str_begin+1429
+00000238 43          820 	.data.b	67
+00000239 05          821 	.data.b	5
+0000023a 1a          822 	.data.b	26
+0000023b 0b          823 	.data.b	11
+                     824 
+0000023c 33          825 	.data.b	51
+                     826 	.section	.debug_str		;off: 1462
+000005b6 6154734f    827 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,55,53,95,53,48,109,115,95,67,111,114,101,48,0
+000005ba 545f6b73 
+000005be 74737572 
+000005c2 535f6465 
+000005c6 375f4357 
+000005ca 30355f35 
+000005ce 435f736d 
+000005d2 3065726f 
+000005d6 00 
+                     828 	.section	.debug_info		;off: 573
+0000023d 00000000*   829 	.data.w	.Ldw_str_begin+1462
+00000241 44          830 	.data.b	68
+00000242 05          831 	.data.b	5
+00000243 1a          832 	.data.b	26
+00000244 0c          833 	.data.b	12
+                     834 
+00000245 33          835 	.data.b	51
+                     836 	.section	.debug_str		;off: 1495
+000005d7 6154734f    837 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,53,53,95,49,48,48,109,115,95,67,111,114,101,48,0
+000005db 545f6b73 
+000005df 74737572 
+000005e3 535f6465 
+000005e7 355f4357 
+000005eb 30315f35 
 
                                                                       Page 27
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-                     830 	.section	.debug_info		;off: 573
-0000023d 00000000*   831 	.data.w	.Ldw_str_begin+1518
-00000241 44          832 	.data.b	68
-00000242 05          833 	.data.b	5
-00000243 1a          834 	.data.b	26
-00000244 0c          835 	.data.b	12
-                     836 
-00000245 33          837 	.data.b	51
-                     838 	.section	.debug_str		;off: 1551
-0000060f 6154734f    839 	.data.b	79,115,84,97,115,107,95,84,114,117,115,116,101,100,95,83,87,67,95,53,53,95,49,48,48,109,115,95,67,111,114,101,48,0
-00000613 545f6b73 
-00000617 74737572 
-0000061b 535f6465 
-0000061f 355f4357 
-00000623 30315f35 
-00000627 5f736d30 
-0000062b 65726f43 
-0000062f 0030 
-                     840 	.section	.debug_info		;off: 582
-00000246 00000000*   841 	.data.w	.Ldw_str_begin+1551
-0000024a 45          842 	.data.b	69
-0000024b 05          843 	.data.b	5
-0000024c 1a          844 	.data.b	26
-0000024d 0d          845 	.data.b	13
-                     846 
-0000024e 33          847 	.data.b	51
-                     848 	.section	.debug_str		;off: 1585
-00000631 666f5369    849 	.data.b	105,83,111,102,116,95,65,117,116,111,95,68,69,70,65,85,76,84,95,79,115,84,97,115,107,95,73,110,105,116,0
-00000635 75415f74 
-00000639 445f6f74 
-0000063d 55414645 
-00000641 4f5f544c 
-00000645 73615473 
-00000649 6e495f6b 
-0000064d 007469 
-                     850 	.section	.debug_info		;off: 591
-0000024f 00000000*   851 	.data.w	.Ldw_str_begin+1585
-00000253 46          852 	.data.b	70
-00000254 05          853 	.data.b	5
-00000255 1a          854 	.data.b	26
-00000256 0e          855 	.data.b	14
-                     856 
-00000257 33          857 	.data.b	51
-                     858 	.section	.debug_str		;off: 1616
-00000650 5f474643    859 	.data.b	67,70,71,95,66,65,83,73,67,95,84,65,83,75,95,73,68,95,67,79,82,69,48,95,69,78,68,0
-00000654 49534142 
-00000658 41545f43 
-0000065c 495f4b53 
-00000660 4f435f44 
-00000664 5f304552 
-00000668 00444e45 
-                     860 	.section	.debug_info		;off: 600
-00000258 00000000*   861 	.data.w	.Ldw_str_begin+1616
-0000025c 47          862 	.data.b	71
-0000025d 05          863 	.data.b	5
-0000025e 1a          864 	.data.b	26
-0000025f 0f          865 	.data.b	15
-                     866 
-00000260 33          867 	.data.b	51
-                     868 	.section	.debug_str		;off: 1644
-0000066c 545f534f    869 	.data.b	79,83,95,84,65,83,75,95,73,68,76,69,95,67,79,82,69,48,0
+000005ef 5f736d30 
+000005f3 65726f43 
+000005f7 0030 
+                     838 	.section	.debug_info		;off: 582
+00000246 00000000*   839 	.data.w	.Ldw_str_begin+1495
+0000024a 45          840 	.data.b	69
+0000024b 05          841 	.data.b	5
+0000024c 1a          842 	.data.b	26
+0000024d 0d          843 	.data.b	13
+                     844 
+0000024e 33          845 	.data.b	51
+                     846 	.section	.debug_str		;off: 1529
+000005f9 666f5369    847 	.data.b	105,83,111,102,116,95,65,117,116,111,95,68,69,70,65,85,76,84,95,79,115,84,97,115,107,95,73,110,105,116,0
+000005fd 75415f74 
+00000601 445f6f74 
+00000605 55414645 
+00000609 4f5f544c 
+0000060d 73615473 
+00000611 6e495f6b 
+00000615 007469 
+                     848 	.section	.debug_info		;off: 591
+0000024f 00000000*   849 	.data.w	.Ldw_str_begin+1529
+00000253 46          850 	.data.b	70
+00000254 05          851 	.data.b	5
+00000255 1a          852 	.data.b	26
+00000256 0e          853 	.data.b	14
+                     854 
+00000257 33          855 	.data.b	51
+                     856 	.section	.debug_str		;off: 1560
+00000618 5f474643    857 	.data.b	67,70,71,95,66,65,83,73,67,95,84,65,83,75,95,73,68,95,67,79,82,69,48,95,69,78,68,0
+0000061c 49534142 
+00000620 41545f43 
+00000624 495f4b53 
+00000628 4f435f44 
+0000062c 5f304552 
+00000630 00444e45 
+                     858 	.section	.debug_info		;off: 600
+00000258 00000000*   859 	.data.w	.Ldw_str_begin+1560
+0000025c 47          860 	.data.b	71
+0000025d 05          861 	.data.b	5
+0000025e 1a          862 	.data.b	26
+0000025f 0f          863 	.data.b	15
+                     864 
+00000260 33          865 	.data.b	51
+                     866 	.section	.debug_str		;off: 1588
+00000634 545f534f    867 	.data.b	79,83,95,84,65,83,75,95,73,68,76,69,95,67,79,82,69,48,0
+00000638 5f4b5341 
+0000063c 454c4449 
+00000640 524f435f 
+00000644 003045 
+                     868 	.section	.debug_info		;off: 609
+00000261 00000000*   869 	.data.w	.Ldw_str_begin+1588
+00000265 49          870 	.data.b	73
+00000266 05          871 	.data.b	5
+00000267 1a          872 	.data.b	26
+00000268 0f          873 	.data.b	15
+                     874 
+00000269 33          875 	.data.b	51
+                     876 	.section	.debug_str		;off: 1607
+00000647 41564e49    877 	.data.b	73,78,86,65,76,73,68,95,84,65,83,75,0
+0000064b 5f44494c 
 
                                                                       Page 28
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-00000670 5f4b5341 
-00000674 454c4449 
-00000678 524f435f 
-0000067c 003045 
-                     870 	.section	.debug_info		;off: 609
-00000261 00000000*   871 	.data.w	.Ldw_str_begin+1644
-00000265 49          872 	.data.b	73
-00000266 05          873 	.data.b	5
-00000267 1a          874 	.data.b	26
-00000268 0f          875 	.data.b	15
-                     876 
-00000269 33          877 	.data.b	51
-                     878 	.section	.debug_str		;off: 1663
-0000067f 41564e49    879 	.data.b	73,78,86,65,76,73,68,95,84,65,83,75,0
-00000683 5f44494c 
-00000687 4b534154 
-0000068b 00 
-                     880 	.section	.debug_info		;off: 618
-0000026a 00000000*   881 	.data.w	.Ldw_str_begin+1663
-0000026e 4b          882 	.data.b	75
-0000026f 05          883 	.data.b	5
-00000270 1a          884 	.data.b	26
-00000271 03ffff      885 	.data.b	255,255,3
+0000064f 4b534154 
+00000653 00 
+                     878 	.section	.debug_info		;off: 618
+0000026a 00000000*   879 	.data.w	.Ldw_str_begin+1607
+0000026e 4b          880 	.data.b	75
+0000026f 05          881 	.data.b	5
+00000270 1a          882 	.data.b	26
+00000271 03ffff      883 	.data.b	255,255,3
+                     884 
+00000274 00          885 	.data.b	0
                      886 
-00000274 00          887 	.data.b	0
-                     888 
-00000275 2d          889 	.data.b	45
-                     890 	.section	.debug_str		;off: 1676
-0000068c 545f734f    891 	.data.b	79,115,95,84,97,115,107,84,121,112,101,0
-00000690 546b7361 
-00000694 00657079 
-                     892 	.section	.debug_info		;off: 630
-00000276 00000000*   893 	.data.w	.Ldw_str_begin+1676
-0000027a 4c          894 	.data.b	76
-0000027b 03          895 	.data.b	3
-0000027c 1a          896 	.data.b	26
-0000027d 00000000*   897 	.data.w	.Ldw_begin+427
-                     898 
-00000281 2d          899 	.data.b	45
-                     900 	.section	.debug_str		;off: 1688
-00000698 6b736154    901 	.data.b	84,97,115,107,84,121,112,101,0
-0000069c 65707954 
-000006a0 00 
-                     902 	.section	.debug_info		;off: 642
-00000282 00000000*   903 	.data.w	.Ldw_str_begin+1688
-00000286 02f0        904 	.data.b	240,2
-00000288 16          905 	.data.b	22
-00000289 04          906 	.data.b	4
-0000028a 00000000*   907 	.data.w	.Ldw_begin+629
-                     908 
-0000028e 2d          909 	.data.b	45
-                     910 	.section	.debug_str		;off: 1697
-000006a1 72616c41    911 	.data.b	65,108,97,114,109,84,121,112,101,0
-000006a5 7079546d 
-000006a9 0065 
-                     912 	.section	.debug_info		;off: 655
-0000028f 00000000*   913 	.data.w	.Ldw_str_begin+1697
-00000293 03a3        914 	.data.b	163,3
-00000295 17          915 	.data.b	23
-00000296 04          916 	.data.b	4
-00000297 00000000*   917 	.data.w	.Ldw_begin+187
+00000275 2d          887 	.data.b	45
+                     888 	.section	.debug_str		;off: 1620
+00000654 545f734f    889 	.data.b	79,115,95,84,97,115,107,84,121,112,101,0
+00000658 546b7361 
+0000065c 00657079 
+                     890 	.section	.debug_info		;off: 630
+00000276 00000000*   891 	.data.w	.Ldw_str_begin+1620
+0000027a 4c          892 	.data.b	76
+0000027b 03          893 	.data.b	3
+0000027c 1a          894 	.data.b	26
+0000027d 00000000*   895 	.data.w	.Ldw_begin+427
+                     896 
+00000281 2d          897 	.data.b	45
+                     898 	.section	.debug_str		;off: 1632
+00000660 6b736154    899 	.data.b	84,97,115,107,84,121,112,101,0
+00000664 65707954 
+00000668 00 
+                     900 	.section	.debug_info		;off: 642
+00000282 00000000*   901 	.data.w	.Ldw_str_begin+1632
+00000286 02f0        902 	.data.b	240,2
+00000288 16          903 	.data.b	22
+00000289 04          904 	.data.b	4
+0000028a 00000000*   905 	.data.w	.Ldw_begin+629
+                     906 
+0000028e 2d          907 	.data.b	45
+                     908 	.section	.debug_str		;off: 1641
+00000669 72616c41    909 	.data.b	65,108,97,114,109,84,121,112,101,0
+0000066d 7079546d 
+00000671 0065 
+                     910 	.section	.debug_info		;off: 655
+0000028f 00000000*   911 	.data.w	.Ldw_str_begin+1641
+00000293 03a3        912 	.data.b	163,3
+00000295 17          913 	.data.b	23
+00000296 04          914 	.data.b	4
+00000297 00000000*   915 	.data.w	.Ldw_begin+187
+                     916 
+0000029b 2d          917 	.data.b	45
+                     918 	.section	.debug_str		;off: 1651
+00000673 6e756f43    919 	.data.b	67,111,117,110,116,101,114,84,121,112,101,0
+00000677 54726574 
+0000067b 00657079 
+                     920 	.section	.debug_info		;off: 668
+0000029c 00000000*   921 	.data.w	.Ldw_str_begin+1651
+000002a0 058c        922 	.data.b	140,5
+000002a2 18          923 	.data.b	24
+000002a3 04          924 	.data.b	4
+000002a4 00000000*   925 	.data.w	.Ldw_begin+248
+                     926 
+000002a8 2d          927 	.data.b	45
+                     928 	.section	.debug_str		;off: 1663
 
                                                                       Page 29
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-                     918 
-0000029b 2d          919 	.data.b	45
-                     920 	.section	.debug_str		;off: 1707
-000006ab 6e756f43    921 	.data.b	67,111,117,110,116,101,114,84,121,112,101,0
-000006af 54726574 
-000006b3 00657079 
-                     922 	.section	.debug_info		;off: 668
-0000029c 00000000*   923 	.data.w	.Ldw_str_begin+1707
-000002a0 058c        924 	.data.b	140,5
-000002a2 18          925 	.data.b	24
-000002a3 04          926 	.data.b	4
-000002a4 00000000*   927 	.data.w	.Ldw_begin+248
-                     928 
-000002a8 2d          929 	.data.b	45
-                     930 	.section	.debug_str		;off: 1719
-000006b7 54525349    931 	.data.b	73,83,82,84,121,112,101,0
-000006bb 00657079 
-                     932 	.section	.debug_info		;off: 681
-000002a9 00000000*   933 	.data.w	.Ldw_str_begin+1719
-000002ad 06b6        934 	.data.b	182,6
-000002af 14          935 	.data.b	20
-000002b0 04          936 	.data.b	4
-000002b1 00000000*   937 	.data.w	.Ldw_begin+354
-                     938 
-000002b5 2d          939 	.data.b	45
-                     940 	.section	.debug_str		;off: 1727
-000006bf 6f736552    941 	.data.b	82,101,115,111,117,114,99,101,84,121,112,101,0
-000006c3 65637275 
-000006c7 65707954 
-000006cb 00 
-                     942 	.section	.debug_info		;off: 694
-000002b6 00000000*   943 	.data.w	.Ldw_str_begin+1727
-000002ba 07fb        944 	.data.b	251,7
-000002bc 19          945 	.data.b	25
-000002bd 04          946 	.data.b	4
-000002be 00000000*   947 	.data.w	.Ldw_begin+415
+0000067f 54525349    929 	.data.b	73,83,82,84,121,112,101,0
+00000683 00657079 
+                     930 	.section	.debug_info		;off: 681
+000002a9 00000000*   931 	.data.w	.Ldw_str_begin+1663
+000002ad 06b6        932 	.data.b	182,6
+000002af 14          933 	.data.b	20
+000002b0 04          934 	.data.b	4
+000002b1 00000000*   935 	.data.w	.Ldw_begin+354
+                     936 
+000002b5 2d          937 	.data.b	45
+                     938 	.section	.debug_str		;off: 1671
+00000687 6f736552    939 	.data.b	82,101,115,111,117,114,99,101,84,121,112,101,0
+0000068b 65637275 
+0000068f 65707954 
+00000693 00 
+                     940 	.section	.debug_info		;off: 694
+000002b6 00000000*   941 	.data.w	.Ldw_str_begin+1671
+000002ba 07fb        942 	.data.b	251,7
+000002bc 19          943 	.data.b	25
+000002bd 04          944 	.data.b	4
+000002be 00000000*   945 	.data.w	.Ldw_begin+415
+                     946 
+000002c2 00          947 	.data.b	0
                      948 
-000002c2 00          949 	.data.b	0
-                     950 
-                     951 	.section	.debug_macinfo		;off: 0
-00000000 01          952 	.data.b	1
-00000001 00          953 	.data.b	0
-00000002 68675f5f    954 	.data.b	95,95,103,104,115,95,95,32,49,0
+                     949 	.section	.debug_macinfo		;off: 0
+00000000 01          950 	.data.b	1
+00000001 00          951 	.data.b	0
+00000002 68675f5f    952 	.data.b	95,95,103,104,115,95,95,32,49,0
 00000006 205f5f73 
 0000000a 0031 
-0000000c 03          955 	.data.b	3
-0000000d 00          956 	.data.b	0
-0000000e 01          957 	.data.b	1
-0000000f 03          958 	.data.b	3
-00000010 1d          959 	.data.b	29
-00000011 02          960 	.data.b	2
-00000012 03          961 	.data.b	3
-00000013 24          962 	.data.b	36
-00000014 03          963 	.data.b	3
-00000015 03          964 	.data.b	3
-00000016 20          965 	.data.b	32
-00000017 04          966 	.data.b	4
-00000018 03          967 	.data.b	3
-00000019 23          968 	.data.b	35
-0000001a 05          969 	.data.b	5
-0000001b 01          970 	.data.b	1
+0000000c 03          953 	.data.b	3
+0000000d 00          954 	.data.b	0
+0000000e 01          955 	.data.b	1
+0000000f 03          956 	.data.b	3
+00000010 1d          957 	.data.b	29
+00000011 02          958 	.data.b	2
+00000012 03          959 	.data.b	3
+00000013 24          960 	.data.b	36
+00000014 03          961 	.data.b	3
+00000015 03          962 	.data.b	3
+00000016 20          963 	.data.b	32
+00000017 04          964 	.data.b	4
+00000018 03          965 	.data.b	3
+00000019 23          966 	.data.b	35
+0000001a 05          967 	.data.b	5
+0000001b 01          968 	.data.b	1
+0000001c 29          969 	.data.b	41
+0000001d 535f534f    970 	.data.b	79,83,95,83,67,49,32,48,120,49,85,0
+00000021 30203143 
+00000025 00553178 
+00000029 01          971 	.data.b	1
+0000002a 2a          972 	.data.b	42
+0000002b 535f534f    973 	.data.b	79,83,95,83,67,50,32,48,120,50,85,0
+0000002f 30203243 
+00000033 00553278 
+00000037 01          974 	.data.b	1
+00000038 2b          975 	.data.b	43
+00000039 535f534f    976 	.data.b	79,83,95,83,67,51,32,48,120,51,85,0
+0000003d 30203343 
+00000041 00553378 
+00000045 01          977 	.data.b	1
 
                                                                       Page 30
                                                               z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-0000001c 29          971 	.data.b	41
-0000001d 535f534f    972 	.data.b	79,83,95,83,67,49,32,48,120,49,85,0
-00000021 30203143 
-00000025 00553178 
-00000029 01          973 	.data.b	1
-0000002a 2a          974 	.data.b	42
-0000002b 535f534f    975 	.data.b	79,83,95,83,67,50,32,48,120,50,85,0
-0000002f 30203243 
-00000033 00553278 
-00000037 01          976 	.data.b	1
-00000038 2b          977 	.data.b	43
-00000039 535f534f    978 	.data.b	79,83,95,83,67,51,32,48,120,51,85,0
-0000003d 30203343 
-00000041 00553378 
-00000045 01          979 	.data.b	1
-00000046 2c          980 	.data.b	44
-00000047 535f534f    981 	.data.b	79,83,95,83,67,52,32,48,120,52,85,0
+00000046 2c          978 	.data.b	44
+00000047 535f534f    979 	.data.b	79,83,95,83,67,52,32,48,120,52,85,0
 0000004b 30203443 
 0000004f 00553478 
-00000053 01          982 	.data.b	1
-00000054 32          983 	.data.b	50
-00000055 425f534f    984 	.data.b	79,83,95,66,67,67,50,32,48,120,50,85,0
+00000053 01          980 	.data.b	1
+00000054 32          981 	.data.b	50
+00000055 425f534f    982 	.data.b	79,83,95,66,67,67,50,32,48,120,50,85,0
 00000059 20324343 
 0000005d 55327830 
 00000061 00 
-00000062 01          985 	.data.b	1
-00000063 34          986 	.data.b	52
-00000064 455f534f    987 	.data.b	79,83,95,69,67,67,50,32,48,120,52,85,0
+00000062 01          983 	.data.b	1
+00000063 34          984 	.data.b	52
+00000064 455f534f    985 	.data.b	79,83,95,69,67,67,50,32,48,120,52,85,0
 00000068 20324343 
 0000006c 55347830 
 00000070 00 
-00000071 04          988 	.data.b	4
-00000072 03          989 	.data.b	3
-00000073 24          990 	.data.b	36
-00000074 06          991 	.data.b	6
-00000075 04          992 	.data.b	4
-00000076 03          993 	.data.b	3
-00000077 25          994 	.data.b	37
-00000078 07          995 	.data.b	7
-00000079 03          996 	.data.b	3
-0000007a 20          997 	.data.b	32
-0000007b 08          998 	.data.b	8
-0000007c 03          999 	.data.b	3
-0000007d 1d         1000 	.data.b	29
-0000007e 09         1001 	.data.b	9
-0000007f 03         1002 	.data.b	3
-00000080 2a         1003 	.data.b	42
-00000081 0a         1004 	.data.b	10
-00000082 03         1005 	.data.b	3
-00000083 1b         1006 	.data.b	27
-00000084 0b         1007 	.data.b	11
-00000085 04         1008 	.data.b	4
-00000086 03         1009 	.data.b	3
-00000087 1c         1010 	.data.b	28
-00000088 0c         1011 	.data.b	12
-00000089 04         1012 	.data.b	4
-0000008a 01         1013 	.data.b	1
-0000008b 44         1014 	.data.b	68
-0000008c 4f495f5f   1015 	.data.b	95,95,73,79,32,118,111,108,97,116,105,108,101,0
+00000071 04          986 	.data.b	4
+00000072 03          987 	.data.b	3
+00000073 24          988 	.data.b	36
+00000074 06          989 	.data.b	6
+00000075 04          990 	.data.b	4
+00000076 03          991 	.data.b	3
+00000077 25          992 	.data.b	37
+00000078 07          993 	.data.b	7
+00000079 03          994 	.data.b	3
+0000007a 20          995 	.data.b	32
+0000007b 08          996 	.data.b	8
+0000007c 03          997 	.data.b	3
+0000007d 1d          998 	.data.b	29
+0000007e 09          999 	.data.b	9
+0000007f 03         1000 	.data.b	3
+00000080 2a         1001 	.data.b	42
+00000081 0a         1002 	.data.b	10
+00000082 03         1003 	.data.b	3
+00000083 1b         1004 	.data.b	27
+00000084 0b         1005 	.data.b	11
+00000085 04         1006 	.data.b	4
+00000086 03         1007 	.data.b	3
+00000087 1c         1008 	.data.b	28
+00000088 0c         1009 	.data.b	12
+00000089 04         1010 	.data.b	4
+0000008a 01         1011 	.data.b	1
+0000008b 44         1012 	.data.b	68
+0000008c 4f495f5f   1013 	.data.b	95,95,73,79,32,118,111,108,97,116,105,108,101,0
 00000090 6c6f7620 
 00000094 6c697461 
-
-                                                                      Page 31
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 00000098 0065 
-0000009a 04         1016 	.data.b	4
-0000009b 01         1017 	.data.b	1
-0000009c 53         1018 	.data.b	83
-0000009d 5f555043   1019 	.data.b	67,80,85,95,84,89,80,69,95,51,50,32,51,50,0
+0000009a 04         1014 	.data.b	4
+0000009b 01         1015 	.data.b	1
+0000009c 53         1016 	.data.b	83
+0000009d 5f555043   1017 	.data.b	67,80,85,95,84,89,80,69,95,51,50,32,51,50,0
 000000a1 45505954 
 000000a5 2032335f 
 000000a9 003233 
-000000ac 01         1020 	.data.b	1
-000000ad 59         1021 	.data.b	89
-000000ae 5f555043   1022 	.data.b	67,80,85,95,84,89,80,69,95,54,52,32,54,52,0
+000000ac 01         1018 	.data.b	1
+000000ad 59         1019 	.data.b	89
+000000ae 5f555043   1020 	.data.b	67,80,85,95,84,89,80,69,95,54,52,32,54,52,0
 000000b2 45505954 
 000000b6 2034365f 
 000000ba 003436 
-000000bd 01         1023 	.data.b	1
-000000be 77         1024 	.data.b	119
-000000bf 5f555043   1025 	.data.b	67,80,85,95,84,89,80,69,32,40,67,80,85,95,84,89,80,69,95,51,50,41,0
+000000bd 01         1021 	.data.b	1
+
+                                                                      Page 31
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
+000000be 77         1022 	.data.b	119
+000000bf 5f555043   1023 	.data.b	67,80,85,95,84,89,80,69,32,40,67,80,85,95,84,89,80,69,95,51,50,41,0
 000000c3 45505954 
 000000c7 50432820 
 000000cb 59545f55 
 000000cf 335f4550 
 000000d3 002932 
-000000d6 01         1026 	.data.b	1
-000000d7 018a       1027 	.data.b	138,1
-000000d9 45555254   1028 	.data.b	84,82,85,69,32,49,85,0
+000000d6 01         1024 	.data.b	1
+000000d7 018a       1025 	.data.b	138,1
+000000d9 45555254   1026 	.data.b	84,82,85,69,32,49,85,0
 000000dd 00553120 
-000000e1 01         1029 	.data.b	1
-000000e2 0191       1030 	.data.b	145,1
-000000e4 534c4146   1031 	.data.b	70,65,76,83,69,32,48,85,0
+000000e1 01         1027 	.data.b	1
+000000e2 0191       1028 	.data.b	145,1
+000000e4 534c4146   1029 	.data.b	70,65,76,83,69,32,48,85,0
 000000e8 55302045 
 000000ec 00 
-000000ed 04         1032 	.data.b	4
-000000ee 04         1033 	.data.b	4
-000000ef 03         1034 	.data.b	3
-000000f0 22         1035 	.data.b	34
-000000f1 0d         1036 	.data.b	13
-000000f2 01         1037 	.data.b	1
-000000f3 22         1038 	.data.b	34
-000000f4 5f474643   1039 	.data.b	67,70,71,95,65,76,65,82,77,95,77,65,88,32,40,49,49,85,41,0
+000000ed 04         1030 	.data.b	4
+000000ee 04         1031 	.data.b	4
+000000ef 03         1032 	.data.b	3
+000000f0 22         1033 	.data.b	34
+000000f1 0d         1034 	.data.b	13
+000000f2 01         1035 	.data.b	1
+000000f3 22         1036 	.data.b	34
+000000f4 5f474643   1037 	.data.b	67,70,71,95,65,76,65,82,77,95,77,65,88,32,40,49,49,85,41,0
 000000f8 52414c41 
 000000fc 414d5f4d 
 00000100 31282058 
 00000104 00295531 
-00000108 04         1040 	.data.b	4
-00000109 03         1041 	.data.b	3
-0000010a 23         1042 	.data.b	35
-0000010b 0e         1043 	.data.b	14
-0000010c 01         1044 	.data.b	1
-0000010d 2e         1045 	.data.b	46
-0000010e 5f474643   1046 	.data.b	67,70,71,95,79,83,65,80,80,76,73,67,65,84,73,79,78,95,77,65,88,32,48,85,0
+00000108 04         1038 	.data.b	4
+00000109 03         1039 	.data.b	3
+0000010a 23         1040 	.data.b	35
+0000010b 0e         1041 	.data.b	14
+0000010c 01         1042 	.data.b	1
+0000010d 2e         1043 	.data.b	46
+0000010e 5f474643   1044 	.data.b	67,70,71,95,79,83,65,80,80,76,73,67,65,84,73,79,78,95,77,65,88,32,48,85,0
 00000112 5041534f 
 00000116 43494c50 
 0000011a 4f495441 
 0000011e 414d5f4e 
 00000122 55302058 
 00000126 00 
-00000127 04         1047 	.data.b	4
-00000128 03         1048 	.data.b	3
-00000129 24         1049 	.data.b	36
-0000012a 0f         1050 	.data.b	15
-0000012b 04         1051 	.data.b	4
-
-                                                                      Page 32
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-0000012c 03         1052 	.data.b	3
-0000012d 25         1053 	.data.b	37
-0000012e 10         1054 	.data.b	16
-0000012f 01         1055 	.data.b	1
-00000130 2e         1056 	.data.b	46
-00000131 5f474643   1057 	.data.b	67,70,71,95,67,79,85,78,84,69,82,95,77,65,88,32,40,49,85,41,0
+00000127 04         1045 	.data.b	4
+00000128 03         1046 	.data.b	3
+00000129 24         1047 	.data.b	36
+0000012a 0f         1048 	.data.b	15
+0000012b 04         1049 	.data.b	4
+0000012c 03         1050 	.data.b	3
+0000012d 25         1051 	.data.b	37
+0000012e 10         1052 	.data.b	16
+0000012f 01         1053 	.data.b	1
+00000130 2e         1054 	.data.b	46
+00000131 5f474643   1055 	.data.b	67,70,71,95,67,79,85,78,84,69,82,95,77,65,88,32,40,49,85,41,0
 00000135 4e554f43 
 00000139 5f524554 
 0000013d 2058414d 
 00000141 29553128 
 00000145 00 
-00000146 04         1058 	.data.b	4
-00000147 03         1059 	.data.b	3
-00000148 26         1060 	.data.b	38
-00000149 11         1061 	.data.b	17
-0000014a 04         1062 	.data.b	4
-0000014b 03         1063 	.data.b	3
-0000014c 27         1064 	.data.b	39
-0000014d 12         1065 	.data.b	18
-0000014e 01         1066 	.data.b	1
-0000014f 28         1067 	.data.b	40
-00000150 5f474643   1068 	.data.b	67,70,71,95,85,83,69,71,69,84,83,69,82,86,73,67,69,73,68,32,70,65,76,83,69,0
+00000146 04         1056 	.data.b	4
+00000147 03         1057 	.data.b	3
+00000148 26         1058 	.data.b	38
+00000149 11         1059 	.data.b	17
+
+                                                                      Page 32
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
+0000014a 04         1060 	.data.b	4
+0000014b 03         1061 	.data.b	3
+0000014c 27         1062 	.data.b	39
+0000014d 12         1063 	.data.b	18
+0000014e 01         1064 	.data.b	1
+0000014f 28         1065 	.data.b	40
+00000150 5f474643   1066 	.data.b	67,70,71,95,85,83,69,71,69,84,83,69,82,86,73,67,69,73,68,32,70,65,76,83,69,0
 00000154 47455355 
 00000158 45535445 
 0000015c 43495652 
 00000160 20444945 
 00000164 534c4146 
 00000168 0045 
-0000016a 01         1069 	.data.b	1
-0000016b 29         1070 	.data.b	41
-0000016c 5f474643   1071 	.data.b	67,70,71,95,85,83,69,80,65,82,65,77,69,84,69,82,65,67,67,69,83,83,32,70,65,76,83,69,0
+0000016a 01         1067 	.data.b	1
+0000016b 29         1068 	.data.b	41
+0000016c 5f474643   1069 	.data.b	67,70,71,95,85,83,69,80,65,82,65,77,69,84,69,82,65,67,67,69,83,83,32,70,65,76,83,69,0
 00000170 50455355 
 00000174 4d415241 
 00000178 52455445 
@@ -2024,48 +2009,48 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000180 46205353 
 00000184 45534c41 
 00000188 00 
-00000189 04         1072 	.data.b	4
-0000018a 03         1073 	.data.b	3
-0000018b 28         1074 	.data.b	40
-0000018c 13         1075 	.data.b	19
-0000018d 01         1076 	.data.b	1
-0000018e 2f         1077 	.data.b	47
-0000018f 5f474643   1078 	.data.b	67,70,71,95,73,83,82,50,95,77,65,88,32,40,51,85,41,0
+00000189 04         1070 	.data.b	4
+0000018a 03         1071 	.data.b	3
+0000018b 28         1072 	.data.b	40
+0000018c 13         1073 	.data.b	19
+0000018d 01         1074 	.data.b	1
+0000018e 2f         1075 	.data.b	47
+0000018f 5f474643   1076 	.data.b	67,70,71,95,73,83,82,50,95,77,65,88,32,40,51,85,41,0
 00000193 32525349 
 00000197 58414d5f 
 0000019b 55332820 
 0000019f 0029 
-000001a1 04         1079 	.data.b	4
-000001a2 03         1080 	.data.b	3
-000001a3 29         1081 	.data.b	41
-000001a4 14         1082 	.data.b	20
-000001a5 04         1083 	.data.b	4
-000001a6 03         1084 	.data.b	3
-000001a7 2a         1085 	.data.b	42
-000001a8 15         1086 	.data.b	21
-000001a9 04         1087 	.data.b	4
-000001aa 03         1088 	.data.b	3
-000001ab 2b         1089 	.data.b	43
-000001ac 16         1090 	.data.b	22
-
-                                                                      Page 33
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-000001ad 04         1091 	.data.b	4
-000001ae 03         1092 	.data.b	3
-000001af 2c         1093 	.data.b	44
-000001b0 17         1094 	.data.b	23
-000001b1 01         1095 	.data.b	1
-000001b2 30         1096 	.data.b	48
-000001b3 5f474643   1097 	.data.b	67,70,71,95,83,84,68,95,82,69,83,79,85,82,67,69,95,77,65,88,32,40,49,85,41,0
+000001a1 04         1077 	.data.b	4
+000001a2 03         1078 	.data.b	3
+000001a3 29         1079 	.data.b	41
+000001a4 14         1080 	.data.b	20
+000001a5 04         1081 	.data.b	4
+000001a6 03         1082 	.data.b	3
+000001a7 2a         1083 	.data.b	42
+000001a8 15         1084 	.data.b	21
+000001a9 04         1085 	.data.b	4
+000001aa 03         1086 	.data.b	3
+000001ab 2b         1087 	.data.b	43
+000001ac 16         1088 	.data.b	22
+000001ad 04         1089 	.data.b	4
+000001ae 03         1090 	.data.b	3
+000001af 2c         1091 	.data.b	44
+000001b0 17         1092 	.data.b	23
+000001b1 01         1093 	.data.b	1
+000001b2 30         1094 	.data.b	48
+000001b3 5f474643   1095 	.data.b	67,70,71,95,83,84,68,95,82,69,83,79,85,82,67,69,95,77,65,88,32,40,49,85,41,0
 000001b7 5f445453 
 000001bb 4f534552 
 000001bf 45435255 
 000001c3 58414d5f 
 000001c7 55312820 
 000001cb 0029 
-000001cd 01         1098 	.data.b	1
-000001ce 31         1099 	.data.b	49
-000001cf 5f474643   1100 	.data.b	67,70,71,95,73,78,84,69,82,78,65,76,95,82,69,83,79,85,82,67,69,95,77,65,88,32,40,48,85,41,0
+000001cd 01         1096 	.data.b	1
+000001ce 31         1097 	.data.b	49
+
+                                                                      Page 33
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
+000001cf 5f474643   1098 	.data.b	67,70,71,95,73,78,84,69,82,78,65,76,95,82,69,83,79,85,82,67,69,95,77,65,88,32,40,48,85,41,0
 000001d3 45544e49 
 000001d7 4c414e52 
 000001db 5345525f 
@@ -2073,85 +2058,85 @@ Release Date: Wed Feb 01 11:00:00 2023
 000001e3 414d5f45 
 000001e7 30282058 
 000001eb 002955 
-000001ee 04         1101 	.data.b	4
-000001ef 03         1102 	.data.b	3
-000001f0 2d         1103 	.data.b	45
-000001f1 18         1104 	.data.b	24
-000001f2 01         1105 	.data.b	1
-000001f3 2e         1106 	.data.b	46
-000001f4 5f474643   1107 	.data.b	67,70,71,95,83,67,72,69,68,84,66,76,95,77,65,88,32,40,48,85,41,0
+000001ee 04         1099 	.data.b	4
+000001ef 03         1100 	.data.b	3
+000001f0 2d         1101 	.data.b	45
+000001f1 18         1102 	.data.b	24
+000001f2 01         1103 	.data.b	1
+000001f3 2e         1104 	.data.b	46
+000001f4 5f474643   1105 	.data.b	67,70,71,95,83,67,72,69,68,84,66,76,95,77,65,88,32,40,48,85,41,0
 000001f8 45484353 
 000001fc 4c425444 
 00000200 58414d5f 
 00000204 55302820 
 00000208 0029 
-0000020a 04         1108 	.data.b	4
-0000020b 03         1109 	.data.b	3
-0000020c 2e         1110 	.data.b	46
-0000020d 19         1111 	.data.b	25
-0000020e 01         1112 	.data.b	1
-0000020f 2e         1113 	.data.b	46
-00000210 5f474643   1114 	.data.b	67,70,71,95,83,80,73,78,76,79,67,75,95,77,65,88,32,40,48,85,41,0
+0000020a 04         1106 	.data.b	4
+0000020b 03         1107 	.data.b	3
+0000020c 2e         1108 	.data.b	46
+0000020d 19         1109 	.data.b	25
+0000020e 01         1110 	.data.b	1
+0000020f 2e         1111 	.data.b	46
+00000210 5f474643   1112 	.data.b	67,70,71,95,83,80,73,78,76,79,67,75,95,77,65,88,32,40,48,85,41,0
 00000214 4e495053 
 00000218 4b434f4c 
 0000021c 58414d5f 
 00000220 55302820 
 00000224 0029 
-00000226 04         1115 	.data.b	4
-00000227 03         1116 	.data.b	3
-00000228 2f         1117 	.data.b	47
-00000229 1a         1118 	.data.b	26
-0000022a 04         1119 	.data.b	4
-0000022b 03         1120 	.data.b	3
-0000022c 30         1121 	.data.b	48
-0000022d 1b         1122 	.data.b	27
-0000022e 01         1123 	.data.b	1
-0000022f 2e         1124 	.data.b	46
-00000230 5f474643   1125 	.data.b	67,70,71,95,84,73,77,73,78,71,95,80,82,79,84,69,67,84,73,79,78,95,69,78,65,66,76,69,32,70,65,76,83,69,0
+00000226 04         1113 	.data.b	4
+00000227 03         1114 	.data.b	3
+00000228 2f         1115 	.data.b	47
+00000229 1a         1116 	.data.b	26
+0000022a 04         1117 	.data.b	4
+0000022b 03         1118 	.data.b	3
+0000022c 30         1119 	.data.b	48
+0000022d 1b         1120 	.data.b	27
+0000022e 01         1121 	.data.b	1
+0000022f 2e         1122 	.data.b	46
+00000230 5f474643   1123 	.data.b	67,70,71,95,84,73,77,73,78,71,95,80,82,79,84,69,67,84,73,79,78,95,69,78,65,66,76,69,32,70,65,76,83,69,0
 00000234 494d4954 
 00000238 505f474e 
 0000023c 45544f52 
-
-                                                                      Page 34
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 00000240 4f495443 
 00000244 4e455f4e 
 00000248 454c4241 
 0000024c 4c414620 
 00000250 004553 
-00000253 04         1126 	.data.b	4
-00000254 03         1127 	.data.b	3
-00000255 31         1128 	.data.b	49
-00000256 1c         1129 	.data.b	28
-00000257 01         1130 	.data.b	1
-00000258 2e         1131 	.data.b	46
-00000259 5f474643   1132 	.data.b	67,70,71,95,84,82,85,83,84,69,68,95,83,89,83,84,69,77,95,83,69,82,86,73,67,69,95,77,65,88,32,48,85,0
+00000253 04         1124 	.data.b	4
+00000254 03         1125 	.data.b	3
+00000255 31         1126 	.data.b	49
+00000256 1c         1127 	.data.b	28
+00000257 01         1128 	.data.b	1
+00000258 2e         1129 	.data.b	46
+00000259 5f474643   1130 	.data.b	67,70,71,95,84,82,85,83,84,69,68,95,83,89,83,84,69,77,95,83,69,82,86,73,67,69,95,77,65,88,32,48,85,0
 0000025d 53555254 
 00000261 5f444554 
 00000265 54535953 
+
+                                                                      Page 34
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 00000269 535f4d45 
 0000026d 49565245 
 00000271 4d5f4543 
 00000275 30205841 
 00000279 0055 
-0000027b 04         1133 	.data.b	4
-0000027c 03         1134 	.data.b	3
-0000027d 32         1135 	.data.b	50
-0000027e 1d         1136 	.data.b	29
-0000027f 01         1137 	.data.b	1
-00000280 25         1138 	.data.b	37
-00000281 434e5953   1139 	.data.b	83,89,78,67,95,80,79,73,78,84,83,95,77,65,88,32,52,85,0
+0000027b 04         1131 	.data.b	4
+0000027c 03         1132 	.data.b	3
+0000027d 32         1133 	.data.b	50
+0000027e 1d         1134 	.data.b	29
+0000027f 01         1135 	.data.b	1
+00000280 25         1136 	.data.b	37
+00000281 434e5953   1137 	.data.b	83,89,78,67,95,80,79,73,78,84,83,95,77,65,88,32,52,85,0
 00000285 494f505f 
 00000289 5f53544e 
 0000028d 2058414d 
 00000291 005534 
-00000294 04         1140 	.data.b	4
-00000295 03         1141 	.data.b	3
-00000296 33         1142 	.data.b	51
-00000297 1e         1143 	.data.b	30
-00000298 01         1144 	.data.b	1
-00000299 23         1145 	.data.b	35
-0000029a 5f474643   1146 	.data.b	67,70,71,95,77,69,77,79,82,89,95,80,82,79,84,69,67,84,73,79,78,95,69,78,65,66,76,69,32,70,65,76,83,69,0
+00000294 04         1138 	.data.b	4
+00000295 03         1139 	.data.b	3
+00000296 33         1140 	.data.b	51
+00000297 1e         1141 	.data.b	30
+00000298 01         1142 	.data.b	1
+00000299 23         1143 	.data.b	35
+0000029a 5f474643   1144 	.data.b	67,70,71,95,77,69,77,79,82,89,95,80,82,79,84,69,67,84,73,79,78,95,69,78,65,66,76,69,32,70,65,76,83,69,0
 0000029e 4f4d454d 
 000002a2 505f5952 
 000002a6 45544f52 
@@ -2160,13 +2145,13 @@ Release Date: Wed Feb 01 11:00:00 2023
 000002b2 454c4241 
 000002b6 4c414620 
 000002ba 004553 
-000002bd 04         1147 	.data.b	4
-000002be 03         1148 	.data.b	3
-000002bf 34         1149 	.data.b	52
-000002c0 1f         1150 	.data.b	31
-000002c1 01         1151 	.data.b	1
-000002c2 23         1152 	.data.b	35
-000002c3 5f474643   1153 	.data.b	67,70,71,95,70,65,85,76,84,95,77,65,78,65,71,69,77,69,78,84,95,69,78,65,66,76,69,32,70,65,76,83,69,0
+000002bd 04         1145 	.data.b	4
+000002be 03         1146 	.data.b	3
+000002bf 34         1147 	.data.b	52
+000002c0 1f         1148 	.data.b	31
+000002c1 01         1149 	.data.b	1
+000002c2 23         1150 	.data.b	35
+000002c3 5f474643   1151 	.data.b	67,70,71,95,70,65,85,76,84,95,77,65,78,65,71,69,77,69,78,84,95,69,78,65,66,76,69,32,70,65,76,83,69,0
 000002c7 4c554146 
 000002cb 414d5f54 
 000002cf 4547414e 
@@ -2175,25 +2160,25 @@ Release Date: Wed Feb 01 11:00:00 2023
 000002db 20454c42 
 000002df 534c4146 
 000002e3 0045 
-
-                                                                      Page 35
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-000002e5 04         1154 	.data.b	4
-000002e6 03         1155 	.data.b	3
-000002e7 35         1156 	.data.b	53
-000002e8 20         1157 	.data.b	32
-000002e9 01         1158 	.data.b	1
-000002ea 23         1159 	.data.b	35
-000002eb 5f474643   1160 	.data.b	67,70,71,95,79,83,95,77,79,78,73,84,79,82,95,69,78,65,66,76,69,32,70,65,76,83,69,0
+000002e5 04         1152 	.data.b	4
+000002e6 03         1153 	.data.b	3
+000002e7 35         1154 	.data.b	53
+000002e8 20         1155 	.data.b	32
+000002e9 01         1156 	.data.b	1
+000002ea 23         1157 	.data.b	35
+000002eb 5f474643   1158 	.data.b	67,70,71,95,79,83,95,77,79,78,73,84,79,82,95,69,78,65,66,76,69,32,70,65,76,83,69,0
 000002ef 4d5f534f 
 000002f3 54494e4f 
 000002f7 455f524f 
 000002fb 4c42414e 
 000002ff 41462045 
 00000303 0045534c 
-00000307 01         1161 	.data.b	1
-00000308 24         1162 	.data.b	36
-00000309 5f474643   1163 	.data.b	67,70,71,95,76,79,65,68,95,82,65,84,73,79,95,67,65,76,67,95,69,78,65,66,76,69,32,70,65,76,83,69,0
+00000307 01         1159 	.data.b	1
+00000308 24         1160 	.data.b	36
+
+                                                                      Page 35
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
+00000309 5f474643   1161 	.data.b	67,70,71,95,76,79,65,68,95,82,65,84,73,79,95,67,65,76,67,95,69,78,65,66,76,69,32,70,65,76,83,69,0
 0000030d 44414f4c 
 00000311 5441525f 
 00000315 435f4f49 
@@ -2202,9 +2187,9 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000321 4620454c 
 00000325 45534c41 
 00000329 00 
-0000032a 01         1164 	.data.b	1
-0000032b 25         1165 	.data.b	37
-0000032c 5f474643   1166 	.data.b	67,70,71,95,84,65,83,75,95,82,69,83,80,79,78,83,69,95,84,73,77,69,95,69,78,65,66,76,69,32,70,65,76,83,69,0
+0000032a 01         1162 	.data.b	1
+0000032b 25         1163 	.data.b	37
+0000032c 5f474643   1164 	.data.b	67,70,71,95,84,65,83,75,95,82,69,83,80,79,78,83,69,95,84,73,77,69,95,69,78,65,66,76,69,32,70,65,76,83,69,0
 00000330 4b534154 
 00000334 5345525f 
 00000338 534e4f50 
@@ -2213,9 +2198,9 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000344 4c42414e 
 00000348 41462045 
 0000034c 0045534c 
-00000350 01         1167 	.data.b	1
-00000351 26         1168 	.data.b	38
-00000352 5f474643   1169 	.data.b	67,70,71,95,83,67,72,69,68,85,76,69,95,67,79,85,78,84,95,77,79,78,73,84,79,82,32,70,65,76,83,69,0
+00000350 01         1165 	.data.b	1
+00000351 26         1166 	.data.b	38
+00000352 5f474643   1167 	.data.b	67,70,71,95,83,67,72,69,68,85,76,69,95,67,79,85,78,84,95,77,79,78,73,84,79,82,32,70,65,76,83,69,0
 00000356 45484353 
 0000035a 454c5544 
 0000035e 554f435f 
@@ -2224,9 +2209,9 @@ Release Date: Wed Feb 01 11:00:00 2023
 0000036a 4620524f 
 0000036e 45534c41 
 00000372 00 
-00000373 01         1170 	.data.b	1
-00000374 28         1171 	.data.b	40
-00000375 5f474643   1172 	.data.b	67,70,71,95,69,86,69,78,84,95,82,69,83,80,79,78,83,69,95,84,73,77,69,95,77,79,78,73,84,79,82,32,70,65,76,83,69,0
+00000373 01         1168 	.data.b	1
+00000374 28         1169 	.data.b	40
+00000375 5f474643   1170 	.data.b	67,70,71,95,69,86,69,78,84,95,82,69,83,80,79,78,83,69,95,84,73,77,69,95,77,79,78,73,84,79,82,32,70,65,76,83,69,0
 00000379 4e455645 
 0000037d 45525f54 
 00000381 4e4f5053 
@@ -2236,12 +2221,9 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000391 20524f54 
 00000395 534c4146 
 00000399 0045 
-0000039b 01         1173 	.data.b	1
-0000039c 2a         1174 	.data.b	42
-0000039d 5f474643   1175 	.data.b	67,70,71,95,69,86,69,78,84,95,82,69,83,80,79,78,83,69,95,82,65,84,69,95,77,79,78,73,84,79,82,32,70,65,76,83,69,0
-
-                                                                      Page 36
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
+0000039b 01         1171 	.data.b	1
+0000039c 2a         1172 	.data.b	42
+0000039d 5f474643   1173 	.data.b	67,70,71,95,69,86,69,78,84,95,82,69,83,80,79,78,83,69,95,82,65,84,69,95,77,79,78,73,84,79,82,32,70,65,76,83,69,0
 000003a1 4e455645 
 000003a5 45525f54 
 000003a9 4e4f5053 
@@ -2251,49 +2233,52 @@ Release Date: Wed Feb 01 11:00:00 2023
 000003b9 20524f54 
 000003bd 534c4146 
 000003c1 0045 
-000003c3 01         1176 	.data.b	1
-000003c4 30         1177 	.data.b	48
-000003c5 5f474643   1178 	.data.b	67,70,71,95,73,78,84,69,82,82,85,80,84,95,77,79,78,73,84,79,82,95,69,78,65,66,76,69,32,70,65,76,83,69,0
+000003c3 01         1174 	.data.b	1
+000003c4 30         1175 	.data.b	48
+000003c5 5f474643   1176 	.data.b	67,70,71,95,73,78,84,69,82,82,85,80,84,95,77,79,78,73,84,79,82,95,69,78,65,66,76,69,32,70,65,76,83,69,0
 000003c9 45544e49 
 000003cd 50555252 
 000003d1 4f4d5f54 
+
+                                                                      Page 36
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 000003d5 4f54494e 
 000003d9 4e455f52 
 000003dd 454c4241 
 000003e1 4c414620 
 000003e5 004553 
-000003e8 04         1179 	.data.b	4
-000003e9 01         1180 	.data.b	1
-000003ea 48         1181 	.data.b	72
-000003eb 415f534f   1182 	.data.b	79,83,95,65,85,84,79,83,65,82,95,67,79,82,69,83,32,40,49,85,41,0
+000003e8 04         1177 	.data.b	4
+000003e9 01         1178 	.data.b	1
+000003ea 48         1179 	.data.b	72
+000003eb 415f534f   1180 	.data.b	79,83,95,65,85,84,79,83,65,82,95,67,79,82,69,83,32,40,49,85,41,0
 000003ef 534f5455 
 000003f3 435f5241 
 000003f7 5345524f 
 000003fb 55312820 
 000003ff 0029 
-00000401 01         1183 	.data.b	1
-00000402 5b         1184 	.data.b	91
-00000403 5f474643   1185 	.data.b	67,70,71,95,83,67,32,79,83,95,83,67,49,0
+00000401 01         1181 	.data.b	1
+00000402 5b         1182 	.data.b	91
+00000403 5f474643   1183 	.data.b	67,70,71,95,83,67,32,79,83,95,83,67,49,0
 00000407 4f204353 
 0000040b 43535f53 
 0000040f 0031 
-00000411 01         1186 	.data.b	1
-00000412 5e         1187 	.data.b	94
-00000413 5f474643   1188 	.data.b	67,70,71,95,67,67,32,79,83,95,69,67,67,50,0
+00000411 01         1184 	.data.b	1
+00000412 5e         1185 	.data.b	94
+00000413 5f474643   1186 	.data.b	67,70,71,95,67,67,32,79,83,95,69,67,67,50,0
 00000417 4f204343 
 0000041b 43455f53 
 0000041f 003243 
-00000422 01         1189 	.data.b	1
-00000423 76         1190 	.data.b	118
-00000424 5f474643   1191 	.data.b	67,70,71,95,82,84,73,95,69,78,65,66,76,69,32,70,65,76,83,69,0
+00000422 01         1187 	.data.b	1
+00000423 76         1188 	.data.b	118
+00000424 5f474643   1189 	.data.b	67,70,71,95,82,84,73,95,69,78,65,66,76,69,32,70,65,76,83,69,0
 00000428 5f495452 
 0000042c 42414e45 
 00000430 4620454c 
 00000434 45534c41 
 00000438 00 
-00000439 01         1192 	.data.b	1
-0000043a 0181       1193 	.data.b	129,1
-0000043c 5f474643   1194 	.data.b	67,70,71,95,71,76,79,66,65,76,95,84,65,83,75,95,83,84,65,67,75,95,83,72,65,82,73,78,71,32,70,65,76,83,69,0
+00000439 01         1190 	.data.b	1
+0000043a 0181       1191 	.data.b	129,1
+0000043c 5f474643   1192 	.data.b	67,70,71,95,71,76,79,66,65,76,95,84,65,83,75,95,83,84,65,67,75,95,83,72,65,82,73,78,71,32,70,65,76,83,69,0
 00000440 424f4c47 
 00000444 545f4c41 
 00000448 5f4b5341 
@@ -2302,58 +2287,58 @@ Release Date: Wed Feb 01 11:00:00 2023
 00000454 4e495241 
 00000458 41462047 
 0000045c 0045534c 
-00000460 01         1195 	.data.b	1
-
-                                                                      Page 37
-                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
-00000461 0183       1196 	.data.b	131,1
-00000463 5f474643   1197 	.data.b	67,70,71,95,67,82,73,84,73,67,65,76,95,90,79,78,69,95,77,65,88,32,49,85,0
+00000460 01         1193 	.data.b	1
+00000461 0183       1194 	.data.b	131,1
+00000463 5f474643   1195 	.data.b	67,70,71,95,67,82,73,84,73,67,65,76,95,90,79,78,69,95,77,65,88,32,49,85,0
 00000467 54495243 
 0000046b 4c414349 
 0000046f 4e4f5a5f 
 00000473 414d5f45 
 00000477 55312058 
 0000047b 00 
-0000047c 01         1198 	.data.b	1
-0000047d 0189       1199 	.data.b	137,1
-0000047f 5f474643   1200 	.data.b	67,70,71,95,83,69,82,86,73,67,69,95,80,82,79,84,69,67,84,73,79,78,95,69,78,65,66,76,69,32,70,65,76,83,69,0
+0000047c 01         1196 	.data.b	1
+0000047d 0189       1197 	.data.b	137,1
+0000047f 5f474643   1198 	.data.b	67,70,71,95,83,69,82,86,73,67,69,95,80,82,79,84,69,67,84,73,79,78,95,69,78,65,66,76,69,32,70,65,76,83,69,0
 00000483 56524553 
 00000487 5f454349 
 0000048b 544f5250 
 0000048f 49544345 
+
+                                                                      Page 37
+                                                              z_Build_YJC501X-BASIC\output\Os_TrustedFunc_Cfg.s
 00000493 455f4e4f 
 00000497 4c42414e 
 0000049b 41462045 
 0000049f 0045534c 
-000004a3 04         1201 	.data.b	4
-000004a4 03         1202 	.data.b	3
-000004a5 26         1203 	.data.b	38
-000004a6 21         1204 	.data.b	33
-000004a7 04         1205 	.data.b	4
-000004a8 03         1206 	.data.b	3
-000004a9 27         1207 	.data.b	39
-000004aa 22         1208 	.data.b	34
-000004ab 04         1209 	.data.b	4
-000004ac 01         1210 	.data.b	1
-000004ad 0c9d       1211 	.data.b	157,12
-000004af 525f534f   1212 	.data.b	79,83,95,82,80,67,95,73,78,95,80,65,82,65,95,77,65,88,32,40,53,85,41,0
+000004a3 04         1199 	.data.b	4
+000004a4 03         1200 	.data.b	3
+000004a5 26         1201 	.data.b	38
+000004a6 21         1202 	.data.b	33
+000004a7 04         1203 	.data.b	4
+000004a8 03         1204 	.data.b	3
+000004a9 27         1205 	.data.b	39
+000004aa 22         1206 	.data.b	34
+000004ab 04         1207 	.data.b	4
+000004ac 01         1208 	.data.b	1
+000004ad 0c9d       1209 	.data.b	157,12
+000004af 525f534f   1210 	.data.b	79,83,95,82,80,67,95,73,78,95,80,65,82,65,95,77,65,88,32,40,53,85,41,0
 000004b3 495f4350 
 000004b7 41505f4e 
 000004bb 4d5f4152 
 000004bf 28205841 
 000004c3 00295535 
-000004c7 01         1213 	.data.b	1
-000004c8 0ca2       1214 	.data.b	162,12
-000004ca 525f534f   1215 	.data.b	79,83,95,82,80,67,95,77,65,88,95,78,79,68,69,32,40,49,48,85,41,0
+000004c7 01         1211 	.data.b	1
+000004c8 0ca2       1212 	.data.b	162,12
+000004ca 525f534f   1213 	.data.b	79,83,95,82,80,67,95,77,65,88,95,78,79,68,69,32,40,49,48,85,41,0
 000004ce 4d5f4350 
 000004d2 4e5f5841 
 000004d6 2045444f 
 000004da 55303128 
 000004de 0029 
-000004e0 04         1216 	.data.b	4
-000004e1 04         1217 	.data.b	4
-000004e2 04         1218 	.data.b	4
-000004e3 04         1219 	.data.b	4
-000004e4 00         1220 	.data.b	0
-                    1221 	.section	.debug_abbrev		;off: 77
-0000004d 00         1222 	.data.b	0
+000004e0 04         1214 	.data.b	4
+000004e1 04         1215 	.data.b	4
+000004e2 04         1216 	.data.b	4
+000004e3 04         1217 	.data.b	4
+000004e4 00         1218 	.data.b	0
+                    1219 	.section	.debug_abbrev		;off: 77
+0000004d 00         1220 	.data.b	0

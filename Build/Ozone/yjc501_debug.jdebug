@@ -22,8 +22,7 @@ void OnProjectLoad (void) {
   //
   // Dialog-generated settings
   //
-  Project.AddPathSubstitute ("E:/02_WuHanFD/02_GitLibrary/02_app_basic_git/06_DTF006(DFG)/yjc501-basic -Template/Build/Ozone", "$(ProjectDir)");
-  Project.AddPathSubstitute ("e:/02_wuhanfd/02_gitlibrary/02_app_basic_git/06_dtf006(dfg)/yjc501-basic -template/build/ozone", "$(ProjectDir)");
+  Project.AddPathSubstitute ("D:/2026/project/Yisheng/02/Build/Ozone", "$(ProjectDir)");
   Project.SetDevice ("FC7240F2MDSxXxxxT1A");
   Project.SetHostIF ("USB", "");
   Project.SetTargetIF ("JTAG");
@@ -32,7 +31,7 @@ void OnProjectLoad (void) {
   //
   // User settings
   //
-  File.Open ("E:/02_WuHanFD/02_GitLibrary/02_app_basic_git/06_DTF006(DFG)/yjc501-basic -Template/Build/z_Build_YJC501X-BASIC/bin/YJC501X-BASIC.elf");
+  File.Open ("D:/2026/project/Yisheng/02/Build/z_Build_YJC501X-BASIC/bin/YJC501X-BASIC.elf");
 }
 
 /*********************************************************************
